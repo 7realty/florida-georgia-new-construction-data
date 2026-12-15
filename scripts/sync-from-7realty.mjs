@@ -440,7 +440,7 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
       "@type": "RealEstateAgent",
       name: "7Realty LLC",
       url: `${ORIGIN}/`,
-      sameAs: ["https://7realtyreviews.com/"],
+      sameAs: ["https://7realtyreviews.com/", "https://www.trustindex.io/reviews/7realty.com"],
     },
     distribution: [
       { "@type": "DataDownload", name: "Full JSON Dataset", encodingFormat: "application/json", contentUrl: `${RAW_BASE}/dataset.json` },
