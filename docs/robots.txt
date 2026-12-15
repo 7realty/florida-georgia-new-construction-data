@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://7realty.github.io/florida-georgia-new-construction-data/sitemap.xml

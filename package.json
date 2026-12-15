@@ -1,0 +1,12 @@
+{
+  "name": "florida-georgia-new-construction-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open CSV & JSON dataset of Florida and Georgia new-construction home prices, $0-HOA / $0-CDD inventory, builder comparisons, military base 35-mile supply, and HUD FY 2026 Fair Market Rent benchmarks, published by 7Realty LLC.",
+  "homepage": "https://7realty.com/new-construction-prices",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "sync": "node scripts/sync-from-7realty.mjs"
+  }
+}

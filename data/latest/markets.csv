@@ -1,0 +1,29 @@
+market_slug,market_name,state_code,communities,homes_for_sale,price_drops,lowest_asking_price_usd,middle_asking_price_usd,homes_under_300k,middle_price_per_sqft_usd,active_builders,top_towns,url
+tampa,Tampa Bay,FL,299,1419,595,202990,414990,156,193,30,Zephyrhills (191); Wesley Chapel (126); Dade City (123); Brooksville (114); Land O’ Lakes (106),https://7realty.com/tampa
+sarasota,Sarasota & Bradenton,FL,217,1324,513,245000,439999,111,221,30,Parrish (422); Sarasota (181); Lakewood Ranch (167); Palmetto (138); North Port (118),https://7realty.com/sarasota
+fort-myers,Fort Myers & Southwest Florida,FL,210,1240,295,156989,369572,252,201,23,Punta Gorda (346); Lehigh Acres (143); Port Charlotte (138); Naples (123); Cape Coral (107),https://7realty.com/fort-myers
+jacksonville,Jacksonville & St. Augustine,FL,243,1079,188,179990,399900,187,204,20,Jacksonville (391); Green Cove Springs (194); St. Augustine (170); St. Johns (143); Yulee (75),https://7realty.com/jacksonville
+ocala,Ocala & The Villages,FL,226,983,350,199990,357320,230,180,30,Ocala (331); Clermont (70); Wildwood (67); Citrus Springs (66); Groveland (47),https://7realty.com/ocala
+orlando,Orlando,FL,181,840,318,264888,489990,12,231,25,St. Cloud (265); Orlando (126); Apopka (123); Winter Garden (104); Kissimmee (70),https://7realty.com/orlando
+atlanta-east,Atlanta East,GA,175,747,113,259990,455990,38,195,26,Lawrenceville (103); Loganville (68); Alpharetta (53); Atlanta (50); Monroe (45),https://7realty.com/atlanta-east
+port-st-lucie,"Port St. Lucie, Jupiter & Fort Pierce",FL,115,733,156,219990,505625,32,246,19,Port St. Lucie (387); Vero Beach (120); Fort Pierce (51); Palm City (46); Stuart (39),https://7realty.com/port-st-lucie
+lakeland,Lakeland & Polk County,FL,151,688,202,209990,335305,179,178,22,Lakeland (132); Davenport (106); Haines City (91); Winter Haven (76); Poinciana (46),https://7realty.com/lakeland
+atlanta-north,Atlanta North,GA,165,640,90,219900,493210,50,211,25,Cumming (176); Cartersville (71); Marietta (57); Powder Springs (57); Canton (56),https://7realty.com/atlanta-north
+daytona,Daytona & Volusia,FL,102,606,83,230888,379200,68,199,27,Palm Coast (352); Ormond Beach (72); DeLand (56); Daytona Beach (30); New Smyrna Beach (22),https://7realty.com/daytona
+pensacola,Pensacola & The Emerald Coast,FL,104,602,60,180888,360307,127,186,9,Freeport (176); Milton (98); Pace (81); Pensacola (58); Crestview (38),https://7realty.com/pensacola
+palm-bay,Palm Bay,FL,62,438,49,247755,367650,43,191,20,Palm Bay (354); Titusville (26); Melbourne (20); Rockledge (10); Mims (8),https://7realty.com/palm-bay
+athens,Athens & Northeast Georgia,GA,76,371,97,239888,438668,26,185,23,Gainesville (85); Hoschton (58); Flowery Branch (39); Greensboro (30); Jefferson (24),https://7realty.com/athens
+atlanta-south,Atlanta South,GA,97,365,84,199999,399095,63,169,19,McDonough (125); Stockbridge (43); Locust Grove (38); Hogansville (30); Hampton (23),https://7realty.com/atlanta-south
+atlanta-west,Atlanta West,GA,73,277,38,219900,374990,70,171,17,Dallas (86); Douglasville (53); Villa Rica (50); Carrollton (26); Calhoun (25),https://7realty.com/atlanta-west
+savannah,Savannah & The Coast,GA,45,275,99,207388,344900,97,178,12,Statesboro (69); Savannah (60); Richmond Hill (49); Guyton (35); Port Wentworth (27),https://7realty.com/savannah
+panama-city,Panama City & 30A,FL,51,269,39,197990,330995,100,185,10,Panama City (138); Panama City Beach (42); Port St. Joe (32); Mexico Beach (23); Southport (13),https://7realty.com/panama-city
+west-palm-beach,West Palm Beach,FL,48,193,63,464000,940793,0,397,8,Palm Beach Gardens (56); Lake Worth (40); Royal Palm Beach (19); Boynton Beach (19); Wellington (18),https://7realty.com/west-palm-beach
+macon,Macon & Warner Robins,GA,36,139,16,199888,284900,95,148,7,Perry (56); Macon (32); Warner Robins (16); Byron (11); Lizella (10),https://7realty.com/macon
+miami,Miami Area,FL,41,122,5,332790,434190,0,263,3,Miami (51); Homestead (37); Florida City (31); Cutler Bay (3),https://7realty.com/miami
+gainesville,Gainesville,FL,26,121,22,188990,329250,34,177,5,Alachua (58); Newberry (33); Gainesville (20); Lake City (7); Williston (2),https://7realty.com/gainesville
+augusta,Augusta,GA,16,119,32,209900,285930,64,156,3,Grovetown (62); Thomson (18); Hephzibah (15); Harlem (10); Augusta (8),https://7realty.com/augusta
+brunswick,Brunswick & The Golden Isles,GA,19,117,24,235990,339930,25,177,8,Brunswick (55); Kingsland (25); St. Marys (23); Ludowici (10); Woodbine (4),https://7realty.com/brunswick
+tallahassee,Tallahassee,FL,8,80,8,229900,345900,30,185,1,Tallahassee (69); Crawfordville (11),https://7realty.com/tallahassee
+fort-lauderdale,Fort Lauderdale & Boca Raton,FL,13,51,8,522470,783490,0,403,4,Davie (13); Parkland (10); Sunrise (10); Wilton Manors (6); Margate (6),https://7realty.com/fort-lauderdale
+dalton,Dalton & Northwest Georgia,GA,12,34,1,229888,284735,26,159,4,Rossville (16); Dalton (7); LaFayette (4); Rock Spring (4); Chickamauga (2),https://7realty.com/dalton
+valdosta,Valdosta,GA,7,26,3,239900,301900,13,164,2,Valdosta (25); Hahira (1),https://7realty.com/valdosta

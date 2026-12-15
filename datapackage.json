@@ -1,0 +1,77 @@
+{
+  "profile": "tabular-data-package",
+  "name": "florida-georgia-new-construction-data",
+  "title": "Florida & Georgia New Construction Home Prices, No-HOA Inventory, Builder Benchmarks & Military Commute Dataset",
+  "description": "Aggregate CSV and JSON benchmarks of active new-construction homes for sale across 28 Florida and Georgia metro markets and 50+ builders, compiled from published builder feeds by 7Realty LLC.",
+  "homepage": "https://7realty.com/new-construction-prices",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "7Realty LLC",
+      "role": "publisher",
+      "path": "https://7realty.com/"
+    }
+  ],
+  "keywords": [
+    "new-construction",
+    "real-estate",
+    "florida",
+    "georgia",
+    "home-prices",
+    "home-builders",
+    "no-hoa",
+    "cdd-fees",
+    "military-bah",
+    "hud-fair-market-rent"
+  ],
+  "resources": [
+    {
+      "name": "states",
+      "title": "Statewide New Construction Summary (FL & GA)",
+      "path": "data/latest/states.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "markets",
+      "title": "28 Florida & Georgia Metro Markets New Construction Summary",
+      "path": "data/latest/markets.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "builders",
+      "title": "Active Home Builders in Florida & Georgia",
+      "path": "data/latest/builders.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "no-hoa-markets",
+      "title": "$0-HOA and Florida $0-CDD New Construction Inventory by Market",
+      "path": "data/latest/no-hoa-markets.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "military-bases",
+      "title": "New Construction Within 35 Miles of 12 FL & GA Military Installations + 2026 E-5 BAH",
+      "path": "data/latest/military-bases.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "rent-vs-buy",
+      "title": "HUD FY 2026 3-Bedroom Fair Market Rent vs. New Construction Asking Prices",
+      "path": "data/latest/rent-vs-buy.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Florida & Georgia New Construction Housing Dataset (7Realty Open Data)
+
+> Open CSV and JSON dataset of active new-construction home asking prices, $0-HOA / $0-CDD inventory, builder comparisons, military base 35-mile supply, and HUD FY 2026 Fair Market Rent benchmarks across Florida and Georgia, published under CC BY 4.0 by 7Realty LLC (https://7realty.com).
+
+Snapshot date: 2026-12-15 (2026-12-15T00:36:15.888Z)
+Active homes tracked: 13,898 homes across 2,818 communities and 59 builders (Florida: 10,788 homes, middle asking price $399,900, $201/sq ft; Georgia: 3,110 homes, middle asking price $402,785, $182/sq ft).
+
+## Canonical Live Reports (Updated Daily on 7realty.com)
+- [Florida & Georgia New Construction Home Prices](https://7realty.com/new-construction-prices)
+- [New Construction Homes With No HOA or CDD Fee](https://7realty.com/no-hoa-new-homes)
+- [All Builders Compared](https://7realty.com/builders)
+- [Head-to-Head Builder Comparisons](https://7realty.com/builders/compare)
+- [New Construction Near FL & GA Military Bases](https://7realty.com/military-bases)
+- [Rent vs. Buying New Construction (HUD FY 2026 FMR)](https://7realty.com/rent-vs-buy-new-construction)
+- [Verified Client Reviews & Video Transcripts](https://7realtyreviews.com/)
+
+## Machine-Readable CSV & JSON Downloads
+- [Full JSON Dataset](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/dataset.json)
+- [Statewide Summary CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/states.csv)
+- [28 Metro Markets CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/markets.csv)
+- [Active Builders CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/builders.csv)
+- [$0-HOA & FL $0-CDD Markets CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/no-hoa-markets.csv)
+- [12 Military Bases (<=35 mi) & 2026 E-5 BAH CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/military-bases.csv)
+- [HUD FY 2026 3BR Fair Market Rent vs. New Builds CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/rent-vs-buy.csv)
