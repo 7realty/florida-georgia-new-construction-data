@@ -414,6 +414,12 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
   );
 
   // Build docs/index.html with Dataset JSON-LD + zero-JS static tables
+  const DATASET_ORGANIZATION = {
+    "@type": "Organization",
+    name: "7Realty LLC",
+    url: `${ORIGIN}/`,
+    sameAs: ["https://7realtyreviews.com/", "https://www.trustindex.io/reviews/7realty.com"],
+  };
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Dataset",
@@ -432,16 +438,14 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
     license: "https://creativecommons.org/licenses/by/4.0/",
     isAccessibleForFree: true,
     dateModified: snapshotDay,
+    // Google's Dataset check accepts Place (not State) for spatialCoverage and Organization or
+    // Person for creator/publisher; Search Console flagged State as "Invalid object type".
     spatialCoverage: [
-      { "@type": "State", name: "Florida" },
-      { "@type": "State", name: "Georgia" },
+      { "@type": "Place", name: "Florida" },
+      { "@type": "Place", name: "Georgia" },
     ],
-    creator: {
-      "@type": "RealEstateAgent",
-      name: "7Realty LLC",
-      url: `${ORIGIN}/`,
-      sameAs: ["https://7realtyreviews.com/", "https://www.trustindex.io/reviews/7realty.com"],
-    },
+    creator: DATASET_ORGANIZATION,
+    publisher: DATASET_ORGANIZATION,
     distribution: [
       { "@type": "DataDownload", name: "Full JSON Dataset", encodingFormat: "application/json", contentUrl: `${RAW_BASE}/dataset.json` },
       { "@type": "DataDownload", name: "Statewide Summary CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/states.csv` },
