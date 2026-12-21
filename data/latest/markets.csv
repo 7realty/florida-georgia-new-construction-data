@@ -1,29 +1,29 @@
 market_slug,market_name,state_code,communities,homes_for_sale,lowest_asking_price_usd,homes_under_300k,middle_price_per_sqft_usd,url
-sarasota,Sarasota & Bradenton,FL,176,1362,245000,110,223,https://7realty.com/sarasota
-orlando,Orlando,FL,241,1240,228499,99,218,https://7realty.com/orlando
-tampa,Tampa Bay,FL,197,1195,202990,134,196,https://7realty.com/tampa
-atlanta-east,Atlanta East,GA,144,763,259990,34,195,https://7realty.com/atlanta-east
-jacksonville,Jacksonville,FL,129,750,179990,154,190,https://7realty.com/jacksonville
-port-st-lucie,"Port St. Lucie, Jupiter & Fort Pierce",FL,87,734,219990,33,252,https://7realty.com/port-st-lucie
-atlanta-north,Atlanta North,GA,134,618,219900,45,211,https://7realty.com/atlanta-north
-fort-myers,Fort Myers & Southwest Florida,FL,68,553,156989,122,205,https://7realty.com/fort-myers
-lakeland,Lakeland & Polk County,FL,73,444,199990,103,178,https://7realty.com/lakeland
-palm-bay,Palm Bay,FL,43,437,247755,42,191,https://7realty.com/palm-bay
-athens,Athens & Northeast Georgia,GA,67,389,234888,29,186,https://7realty.com/athens
-atlanta-south,Atlanta South,GA,78,376,199999,66,170,https://7realty.com/atlanta-south
-pensacola,Pensacola,FL,50,350,224900,83,182,https://7realty.com/pensacola
-savannah,Savannah & The Coast,GA,37,286,208401,102,178,https://7realty.com/savannah
-panama-city,Panama City & 30A,FL,44,276,171888,104,184,https://7realty.com/panama-city
-ocala,Ocala,FL,40,272,209390,63,179,https://7realty.com/ocala
-atlanta-west,Atlanta West,GA,57,268,224900,63,171,https://7realty.com/atlanta-west
-west-palm-beach,West Palm Beach,FL,33,225,438900,0,389,https://7realty.com/west-palm-beach
-daytona,Daytona & Volusia,FL,39,217,239990,45,198,https://7realty.com/daytona
-macon,Macon & Warner Robins,GA,24,140,200190,92,150,https://7realty.com/macon
-brunswick,Brunswick & The Golden Isles,GA,18,127,235990,26,177,https://7realty.com/brunswick
-gainesville,Gainesville,FL,21,122,188990,36,176,https://7realty.com/gainesville
-miami,Miami Area,FL,35,122,332790,0,265,https://7realty.com/miami
-augusta,Augusta,GA,15,117,209900,65,156,https://7realty.com/augusta
-tallahassee,Tallahassee,FL,8,78,229900,30,186,https://7realty.com/tallahassee
+sarasota,Sarasota & Bradenton,FL,175,1355,245000,109,223,https://7realty.com/sarasota
+orlando,Orlando,FL,240,1225,228499,98,219,https://7realty.com/orlando
+tampa,Tampa Bay,FL,197,1183,202990,133,197,https://7realty.com/tampa
+atlanta-east,Atlanta East,GA,143,754,259990,33,195,https://7realty.com/atlanta-east
+jacksonville,Jacksonville,FL,129,746,179990,153,190,https://7realty.com/jacksonville
+port-st-lucie,"Port St. Lucie, Jupiter & Fort Pierce",FL,87,729,219990,33,250,https://7realty.com/port-st-lucie
+atlanta-north,Atlanta North,GA,135,618,219900,44,212,https://7realty.com/atlanta-north
+fort-myers,Fort Myers & Southwest Florida,FL,67,549,156989,119,205,https://7realty.com/fort-myers
+lakeland,Lakeland & Polk County,FL,73,451,199990,109,177,https://7realty.com/lakeland
+palm-bay,Palm Bay,FL,43,436,247755,41,191,https://7realty.com/palm-bay
+pensacola,Pensacola,FL,50,387,224900,85,182,https://7realty.com/pensacola
+athens,Athens & Northeast Georgia,GA,66,386,234888,29,187,https://7realty.com/athens
+atlanta-south,Atlanta South,GA,78,373,199999,66,170,https://7realty.com/atlanta-south
+panama-city,Panama City & 30A,FL,44,278,171888,104,184,https://7realty.com/panama-city
+savannah,Savannah & The Coast,GA,36,278,208401,98,180,https://7realty.com/savannah
+ocala,Ocala,FL,40,274,194390,66,179,https://7realty.com/ocala
+atlanta-west,Atlanta West,GA,57,267,224900,64,171,https://7realty.com/atlanta-west
+west-palm-beach,West Palm Beach,FL,33,224,438900,0,389,https://7realty.com/west-palm-beach
+daytona,Daytona & Volusia,FL,39,216,239990,46,198,https://7realty.com/daytona
+macon,Macon & Warner Robins,GA,24,139,200190,90,150,https://7realty.com/macon
+brunswick,Brunswick & The Golden Isles,GA,18,126,235990,26,177,https://7realty.com/brunswick
+gainesville,Gainesville,FL,22,120,173990,39,177,https://7realty.com/gainesville
+miami,Miami Area,FL,35,117,332790,0,264,https://7realty.com/miami
+augusta,Augusta,GA,15,115,210000,63,156,https://7realty.com/augusta
+tallahassee,Tallahassee,FL,8,77,229900,30,186,https://7realty.com/tallahassee
 fort-lauderdale,Fort Lauderdale & Boca Raton,FL,8,37,522470,0,408,https://7realty.com/fort-lauderdale
 dalton,Dalton & Northwest Georgia,GA,9,33,229888,25,159,https://7realty.com/dalton
 valdosta,Valdosta,GA,6,25,239900,12,164,https://7realty.com/valdosta
