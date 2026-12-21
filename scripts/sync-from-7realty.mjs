@@ -66,6 +66,13 @@ function parseFirstTbody(html) {
   return rows;
 }
 
+/** The rows of the price report's market table (the tbody inside id="market-prices"). */
+function parseMarketTable(html) {
+  const at = html.indexOf('id="market-prices"');
+  if (at < 0) throw new Error('No id="market-prices" table on the price report page; its layout changed.');
+  return parseFirstTbody(html.slice(at));
+}
+
 function toCsv(headers, rows) {
   const esc = (v) => {
     const s = v == null ? "" : String(v);
@@ -90,57 +97,65 @@ async function fetchText(url) {
 }
 
 async function main() {
-  const [indexRaw, buildersHtml, noHoaHtml, militaryHtml, rentHtml] = await Promise.all([
-    fetchText(`${ORIGIN}/data/index.json`),
+  // Every state and market figure is read from the price report page itself, so the CSVs match the page that
+  // links to them. (index.json counts markets by county and can be newer than the cached page, so it is not used.)
+  const priceHtml = await fetchText(`${ORIGIN}/new-construction-prices`);
+  const [buildersHtml, noHoaHtml, militaryHtml, rentHtml] = await Promise.all([
     fetchText(`${ORIGIN}/builders`),
     fetchText(`${ORIGIN}/no-hoa-new-homes`),
     fetchText(`${ORIGIN}/military-bases`),
     fetchText(`${ORIGIN}/rent-vs-buy-new-construction`),
   ]);
 
-  const idx = JSON.parse(indexRaw);
-  const generatedAt = idx.generatedAt || new Date().toISOString();
+  const updated = /Updated:?\s*<time[^>]*dateTime="([^"]+)"/i.exec(priceHtml);
+  if (!updated) throw new Error("No Updated <time> on /new-construction-prices; aborting sync.");
+  const generatedAt = updated[1];
   const snapshotDay = generatedAt.slice(0, 10);
   const snapshotMonth = generatedAt.slice(0, 7);
 
-  // 1. States (pure asking-price & inventory aggregates — zero mortgage payment fields)
-  const states = (idx.states || []).map((st) => ({
-    state_code: st.code,
-    state_name: st.name,
-    communities: st.communities ?? 0,
-    homes_for_sale: st.homes ?? 0,
-    under_contract: st.underContract ?? 0,
-    price_drops: st.priceDrops ?? 0,
-    lowest_asking_price_usd: st.fromPrice ?? null,
-    middle_asking_price_usd: st.prices?.median ?? null,
-    homes_under_300k: st.prices?.under300k ?? 0,
-    middle_price_per_sqft_usd: st.prices?.perSqft ?? null,
-    url: `${ORIGIN}/${st.code === "FL" ? "florida" : "georgia"}`,
-  }));
+  // 1. States: the page's state cards and its price questions (pure asking-price & inventory figures)
+  const pageText = stripTags(priceHtml);
+  const states = [
+    ["FL", "Florida", "florida"],
+    ["GA", "Georgia", "georgia"],
+  ].map(([code, name, path]) => {
+    const card = new RegExp(`${name} (?:Search )?Homes for sale ([0-9,]+) Communities ([0-9,]+) Lowest price \\$([0-9,]+) Middle price \\$([0-9,]+)`).exec(pageText);
+    const under = new RegExp(`In ${name}, the middle asking price of ([0-9,]+) new construction homes for sale is \\$[0-9,]+, and ([0-9,]+) of them ask under \\$300,000`).exec(pageText);
+    const sqft = new RegExp(`In ${name}, the middle new construction home asks \\$([0-9,]+) per square foot`).exec(pageText);
+    if (!card || !under || !sqft || parseIntCell(under[1]) !== parseIntCell(card[1])) {
+      throw new Error(`Could not read the ${name} figures from /new-construction-prices; aborting sync.`);
+    }
+    return {
+      state_code: code,
+      state_name: name,
+      communities: parseIntCell(card[2]),
+      homes_for_sale: parseIntCell(card[1]),
+      lowest_asking_price_usd: parseIntCell(card[3]),
+      middle_asking_price_usd: parseIntCell(card[4]),
+      homes_under_300k: parseIntCell(under[2]),
+      middle_price_per_sqft_usd: parseIntCell(sqft[1]),
+      url: `${ORIGIN}/${path}`,
+    };
+  });
 
-  // 2. 28 Metro Markets
-  const markets = [...(idx.markets || [])]
-    .sort((a, b) => (b.homes ?? 0) - (a.homes ?? 0))
-    .map((m) => ({
-      market_slug: m.slug,
-      market_name: m.label,
-      state_code: m.state,
-      communities: m.communities ?? 0,
-      homes_for_sale: m.homes ?? 0,
-      price_drops: m.priceDrops ?? 0,
-      lowest_asking_price_usd: m.fromPrice ?? null,
-      middle_asking_price_usd: m.prices?.median ?? null,
-      homes_under_300k: m.prices?.under300k ?? 0,
-      middle_price_per_sqft_usd: m.prices?.perSqft ?? null,
-      active_builders: Array.isArray(m.builders) ? m.builders.length : 0,
-      top_towns: Array.isArray(m.towns)
-        ? m.towns
-            .slice(0, 5)
-            .map((t) => `${t.name} (${t.homes})`)
-            .join("; ")
-        : "",
-      url: `${ORIGIN}/${m.slug}`,
-    }));
+  // 2. Metro markets: the price report's market table, row for row (homes inside each market page's map area)
+  const markets = parseMarketTable(priceHtml).map((cells) => {
+    const url = cells[0]?.href || "";
+    return {
+      market_slug: url.replace(/^https?:\/\/[^/]+\//, "").replace(/\/$/, ""),
+      market_name: cells[0]?.text || "",
+      state_code: cells[1]?.text || "",
+      communities: parseIntCell(cells[3]?.text),
+      homes_for_sale: parseIntCell(cells[2]?.text),
+      lowest_asking_price_usd: parseMoney(cells[4]?.text),
+      homes_under_300k: parseIntCell(cells[5]?.text),
+      middle_price_per_sqft_usd: parseMoney(cells[6]?.text),
+      url,
+    };
+  });
+  if (markets.some((m) => !m.market_slug || !m.market_name || !m.homes_for_sale)) {
+    throw new Error("A market row on /new-construction-prices is missing its link, name or home count; aborting sync.");
+  }
 
   // 3. Active Builders (from /builders SSR table)
   const builders = parseFirstTbody(buildersHtml).map((cells) => {
@@ -279,12 +294,12 @@ Open, machine-readable dataset of **active new-construction homes for sale acros
 
 Full interactive report: **[Florida & Georgia New Construction Home Prices](https://7realty.com/new-construction-prices)**
 
-| State | Homes for sale | Communities | Starting asking price | Middle asking price | Homes under \$300K | Middle \$/sq ft | Homes w/ price drops |
-|---|---:|---:|---:|---:|---:|---:|---:|
+| State | Homes for sale | Communities | Starting asking price | Middle asking price | Homes under \$300K | Middle \$/sq ft |
+|---|---:|---:|---:|---:|---:|---:|
 ${states
   .map(
     (s) =>
-      `| [${s.state_name}](${s.url}) | ${fmtInt(s.homes_for_sale)} | ${fmtInt(s.communities)} | ${fmtMoney(s.lowest_asking_price_usd)} | ${fmtMoney(s.middle_asking_price_usd)} | ${fmtInt(s.homes_under_300k)} | ${fmtMoney(s.middle_price_per_sqft_usd)} | ${fmtInt(s.price_drops)} |`,
+      `| [${s.state_name}](${s.url}) | ${fmtInt(s.homes_for_sale)} | ${fmtInt(s.communities)} | ${fmtMoney(s.lowest_asking_price_usd)} | ${fmtMoney(s.middle_asking_price_usd)} | ${fmtInt(s.homes_under_300k)} | ${fmtMoney(s.middle_price_per_sqft_usd)} |`,
   )
   .join("\n")}
 
@@ -292,12 +307,14 @@ ${states
 
 ## 2. All ${markets.length} Florida & Georgia Metro Markets (\`data/latest/markets.csv\`)
 
-| Metro market | State | Homes for sale | Communities | Starting price | Middle asking price | Under \$300K | Middle \$/sq ft | Builders |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
+Each market is the map area on its own 7realty.com page, and its figures match that page and the [price report](https://7realty.com/new-construction-prices) table. The state totals above count every home in the state, including homes outside every market's map area, so these rows add up to ${fmtInt(markets.reduce((s, m) => s + m.homes_for_sale, 0))} homes, not ${fmtInt(totalHomes)}.
+
+| Metro market | State | Homes for sale | Communities | Starting price | Under \$300K | Middle \$/sq ft |
+|---|---|---:|---:|---:|---:|---:|
 ${markets
   .map(
     (m) =>
-      `| [${m.market_name}](${m.url}) | ${m.state_code} | ${fmtInt(m.homes_for_sale)} | ${fmtInt(m.communities)} | ${fmtMoney(m.lowest_asking_price_usd)} | ${fmtMoney(m.middle_asking_price_usd)} | ${fmtInt(m.homes_under_300k)} | ${fmtMoney(m.middle_price_per_sqft_usd)} | ${fmtInt(m.active_builders)} |`,
+      `| [${m.market_name}](${m.url}) | ${m.state_code} | ${fmtInt(m.homes_for_sale)} | ${fmtInt(m.communities)} | ${fmtMoney(m.lowest_asking_price_usd)} | ${fmtInt(m.homes_under_300k)} | ${fmtMoney(m.middle_price_per_sqft_usd)} |`,
   )
   .join("\n")}
 
@@ -510,19 +527,20 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
   <p>Live daily breakdown: <a href="https://7realty.com/new-construction-prices">Florida &amp; Georgia New Construction Home Prices</a></p>
   <div class="table-wrap">
     <table>
-      <thead><tr><th>State</th><th class="num">Homes for sale</th><th class="num">Communities</th><th class="num">Starting price</th><th class="num">Middle asking price</th><th class="num">Under $300K</th><th class="num">Middle $/sq ft</th><th class="num">Price drops</th></tr></thead>
+      <thead><tr><th>State</th><th class="num">Homes for sale</th><th class="num">Communities</th><th class="num">Starting price</th><th class="num">Middle asking price</th><th class="num">Under $300K</th><th class="num">Middle $/sq ft</th></tr></thead>
       <tbody>
-        ${states.map((s) => `<tr><th scope="row"><a href="${escHtml(s.url)}">${escHtml(s.state_name)}</a></th><td class="num">${fmtInt(s.homes_for_sale)}</td><td class="num">${fmtInt(s.communities)}</td><td class="num">${fmtMoney(s.lowest_asking_price_usd)}</td><td class="num">${fmtMoney(s.middle_asking_price_usd)}</td><td class="num">${fmtInt(s.homes_under_300k)}</td><td class="num">${fmtMoney(s.middle_price_per_sqft_usd)}</td><td class="num">${fmtInt(s.price_drops)}</td></tr>`).join("")}
+        ${states.map((s) => `<tr><th scope="row"><a href="${escHtml(s.url)}">${escHtml(s.state_name)}</a></th><td class="num">${fmtInt(s.homes_for_sale)}</td><td class="num">${fmtInt(s.communities)}</td><td class="num">${fmtMoney(s.lowest_asking_price_usd)}</td><td class="num">${fmtMoney(s.middle_asking_price_usd)}</td><td class="num">${fmtInt(s.homes_under_300k)}</td><td class="num">${fmtMoney(s.middle_price_per_sqft_usd)}</td></tr>`).join("")}
       </tbody>
     </table>
   </div>
 
   <h2>2. All ${markets.length} Florida &amp; Georgia Metro Markets</h2>
+  <p>Each market is the map area on its own 7realty.com page, and its figures match that page and the <a href="https://7realty.com/new-construction-prices">price report</a> table. State totals include homes outside every market's map area, so these rows add up to ${fmtInt(markets.reduce((s, m) => s + m.homes_for_sale, 0))} homes, not ${fmtInt(totalHomes)}.</p>
   <div class="table-wrap">
     <table>
-      <thead><tr><th>Market</th><th>State</th><th class="num">Homes</th><th class="num">Communities</th><th class="num">Starting price</th><th class="num">Middle asking</th><th class="num">Under $300K</th><th class="num">Middle $/sq ft</th><th class="num">Builders</th></tr></thead>
+      <thead><tr><th>Market</th><th>State</th><th class="num">Homes</th><th class="num">Communities</th><th class="num">Starting price</th><th class="num">Under $300K</th><th class="num">Middle $/sq ft</th></tr></thead>
       <tbody>
-        ${markets.map((m) => `<tr><th scope="row"><a href="${escHtml(m.url)}">${escHtml(m.market_name)}</a></th><td>${escHtml(m.state_code)}</td><td class="num">${fmtInt(m.homes_for_sale)}</td><td class="num">${fmtInt(m.communities)}</td><td class="num">${fmtMoney(m.lowest_asking_price_usd)}</td><td class="num">${fmtMoney(m.middle_asking_price_usd)}</td><td class="num">${fmtInt(m.homes_under_300k)}</td><td class="num">${fmtMoney(m.middle_price_per_sqft_usd)}</td><td class="num">${fmtInt(m.active_builders)}</td></tr>`).join("")}
+        ${markets.map((m) => `<tr><th scope="row"><a href="${escHtml(m.url)}">${escHtml(m.market_name)}</a></th><td>${escHtml(m.state_code)}</td><td class="num">${fmtInt(m.homes_for_sale)}</td><td class="num">${fmtInt(m.communities)}</td><td class="num">${fmtMoney(m.lowest_asking_price_usd)}</td><td class="num">${fmtInt(m.homes_under_300k)}</td><td class="num">${fmtMoney(m.middle_price_per_sqft_usd)}</td></tr>`).join("")}
       </tbody>
     </table>
   </div>

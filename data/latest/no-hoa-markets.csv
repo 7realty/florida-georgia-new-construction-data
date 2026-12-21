@@ -1,16 +1,16 @@
 market_name,state_code,no_hoa_homes,fl_no_hoa_and_no_cdd_homes,lowest_no_hoa_asking_price_usd,top_no_hoa_towns,url
-Fort Myers & Southwest Florida,FL,63,5,269999,Cape Coral (33); Labelle (15); Port Charlotte (6); Lake Suzy (5),https://7realty.com/fort-myers
-Palm Bay,FL,59,29,305655,Palm Bay (59),https://7realty.com/palm-bay
-Tampa Bay,FL,43,28,325000,St. Petersburg (18); Spring Hill (9); Tampa (8); Weeki Wachee (8),https://7realty.com/tampa
-"Port St. Lucie, Jupiter & Fort Pierce",FL,24,0,279000,Port St Lucie (12); Vero Beach (8); Sebastian (3); Okeechobee (1),https://7realty.com/port-st-lucie
-Ocala & The Villages,FL,20,13,244990,Ocala (15); Dunnellon (5),https://7realty.com/ocala
-Miami Area,FL,12,3,680990,Miami (5); Homestead (4); Cutler Bay (3),https://7realty.com/miami
-Daytona & Volusia,FL,10,0,269440,Deltona (9); Palm Coast (1),https://7realty.com/daytona
-Lakeland & Polk County,FL,6,0,274400,Sebring (6),https://7realty.com/lakeland
-Panama City & 30A,FL,6,0,246984,Chipley (3); Southport (2); Port St. Joe (1),https://7realty.com/panama-city
-Pensacola & The Emerald Coast,FL,1,0,969900,Santa Rosa Beach (1),https://7realty.com/pensacola
-Fort Lauderdale & Boca Raton,FL,0,0,,—,https://7realty.com/fort-lauderdale
-Gainesville,FL,0,0,,—,https://7realty.com/gainesville
-Jacksonville & St. Augustine,FL,0,0,,—,https://7realty.com/jacksonville
-Orlando,FL,0,0,,—,https://7realty.com/orlando
-Sarasota & Bradenton,FL,0,0,,—,https://7realty.com/sarasota
+"Fort Myers & Southwest Florida, FL",61,8,5,269999,Cape Coral 32 Labelle 15 Lake Suzy 5 Port Charlotte 5,https://7realty.com/fort-myers
+"Palm Bay, FL",56,41,29,299000,Palm Bay 56,https://7realty.com/palm-bay
+"Tampa Bay, FL",41,178,27,325000,St. Petersburg 18 Spring Hill 8 Tampa 8 Weeki Wachee 7,https://7realty.com/tampa
+"Port St. Lucie, Jupiter & Fort Pierce, FL",22,9,0,279000,Port St Lucie 11 Vero Beach 7 Sebastian 3 Okeechobee 1,https://7realty.com/port-st-lucie
+"Ocala & The Villages, FL",21,41,14,244990,Ocala 16 Dunnellon 5,https://7realty.com/ocala
+"Miami Area, FL",13,3,3,680990,Homestead 5 Miami 5 Cutler Bay 3,https://7realty.com/miami
+"Daytona & Volusia, FL",11,5,0,269440,Deltona 10 Palm Coast 1,https://7realty.com/daytona
+"Panama City & 30A, FL",7,0,0,246984,Chipley 3 Port St. Joe 2 Southport 2,https://7realty.com/panama-city
+"Lakeland & Polk County, FL",5,39,0,269400,Sebring 5,https://7realty.com/lakeland
+"Pensacola & The Emerald Coast, FL",1,0,0,969900,Santa Rosa Beach 1,https://7realty.com/pensacola
+"Fort Lauderdale & Boca Raton, FL",0,5,0,,—,https://7realty.com/fort-lauderdale
+"Gainesville, FL",0,15,0,,—,https://7realty.com/gainesville
+"Jacksonville & St. Augustine, FL",0,93,0,,—,https://7realty.com/jacksonville
+"Orlando, FL",0,62,0,,—,https://7realty.com/orlando
+"Sarasota & Bradenton, FL",0,55,0,,—,https://7realty.com/sarasota
