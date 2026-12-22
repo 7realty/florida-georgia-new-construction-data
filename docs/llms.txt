@@ -2,8 +2,8 @@
 
 > Open CSV and JSON dataset of active new-construction home asking prices, $0-HOA / $0-CDD inventory, builder comparisons, military base 35-mile supply, and HUD FY 2026 Fair Market Rent benchmarks across Florida and Georgia, published under CC BY 4.0 by 7Realty LLC (https://7realty.com).
 
-Snapshot date: 2026-12-21 (2026-12-21T18:57:48.594Z)
-Active homes tracked: 14,055 homes across 2,827 communities and 58 builders (Florida: 10,938 homes, middle asking price $399,900, $202/sq ft; Georgia: 3,117 homes, middle asking price $404,205, $183/sq ft).
+Snapshot date: 2026-12-22 (2026-12-22T16:31:11.034Z)
+Active homes tracked: 14,162 homes across 2,834 communities and 58 builders (Florida: 11,037 homes, middle asking price $399,850, $202/sq ft; Georgia: 3,125 homes, middle asking price $404,793, $183/sq ft).
 
 ## Canonical Live Reports (Updated Daily on 7realty.com)
 - [Florida & Georgia New Construction Home Prices](https://7realty.com/new-construction-prices)
