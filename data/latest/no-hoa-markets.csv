@@ -1,9 +1,9 @@
 market_name,state_code,no_hoa_homes,fl_no_hoa_and_no_cdd_homes,lowest_no_hoa_asking_price_usd,top_no_hoa_towns,url
 "Fort Myers & Southwest Florida, FL",63,8,5,269990,Cape Coral 35 Labelle 14 Lake Suzy 5 Port Charlotte 5,https://7realty.com/fort-myers
-"Palm Bay, FL",54,41,29,299000,Palm Bay 54,https://7realty.com/palm-bay
-"Tampa Bay, FL",41,175,27,325000,St. Petersburg 18 Spring Hill 8 Tampa 8 Weeki Wachee 7,https://7realty.com/tampa
+"Palm Bay, FL",56,41,29,299000,Palm Bay 56,https://7realty.com/palm-bay
+"Tampa Bay, FL",42,175,28,325000,St. Petersburg 18 Tampa 9 Spring Hill 8 Weeki Wachee 7,https://7realty.com/tampa
 "Port St. Lucie, Jupiter & Fort Pierce, FL",23,9,0,279000,Port St Lucie 11 Vero Beach 8 Sebastian 3 Okeechobee 1,https://7realty.com/port-st-lucie
-"Ocala & The Villages, FL",20,41,13,244990,Ocala 15 Dunnellon 5,https://7realty.com/ocala
+"Ocala & The Villages, FL",20,48,13,244990,Ocala 15 Dunnellon 5,https://7realty.com/ocala
 "Miami Area, FL",13,3,3,695990,Miami 6 Homestead 4 Cutler Bay 3,https://7realty.com/miami
 "Daytona & Volusia, FL",11,5,0,269440,Deltona 10 Palm Coast 1,https://7realty.com/daytona
 "Lakeland & Polk County, FL",8,39,0,269400,Sebring 8,https://7realty.com/lakeland
@@ -11,6 +11,6 @@ market_name,state_code,no_hoa_homes,fl_no_hoa_and_no_cdd_homes,lowest_no_hoa_ask
 "Pensacola & The Emerald Coast, FL",1,0,0,969900,Santa Rosa Beach 1,https://7realty.com/pensacola
 "Fort Lauderdale & Boca Raton, FL",0,5,0,,—,https://7realty.com/fort-lauderdale
 "Gainesville, FL",0,14,0,,—,https://7realty.com/gainesville
-"Jacksonville & St. Augustine, FL",0,94,0,,—,https://7realty.com/jacksonville
-"Orlando, FL",0,64,0,,—,https://7realty.com/orlando
-"Sarasota & Bradenton, FL",0,55,0,,—,https://7realty.com/sarasota
+"Jacksonville & St. Augustine, FL",0,97,0,,—,https://7realty.com/jacksonville
+"Orlando, FL",0,65,0,,—,https://7realty.com/orlando
+"Sarasota & Bradenton, FL",0,54,0,,—,https://7realty.com/sarasota
