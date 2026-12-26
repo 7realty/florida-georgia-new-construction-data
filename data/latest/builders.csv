@@ -1,20 +1,20 @@
 builder_name,communities,homes_for_sale,metro_areas,lowest_asking_price_usd,highest_asking_price_usd,price_range_text,url
-Lennar,1569893363215,1461,466,,,24,https://7realty.com/builders/lennar/homes
-D.R. Horton,1999901649900,2779,437,,,28,https://7realty.com/builders/dr-horton/homes
+Lennar,1569893363215,1459,466,,,24,https://7realty.com/builders/lennar/homes
+D.R. Horton,1999901649900,2785,438,,,28,https://7realty.com/builders/dr-horton/homes
 Pulte,2533901974830,756,176,,,20,https://7realty.com/builders/pulte/homes
-Dream Finders Homes,1799902419000,668,131,,,15,https://7realty.com/builders/dream-finders-homes/homes
-Toll Brothers,3240004583900,398,122,,,14,https://7realty.com/builders/toll-brothers/homes
+Dream Finders Homes,1799902419000,669,131,,,15,https://7realty.com/builders/dream-finders-homes/homes
+Toll Brothers,3240004583900,411,122,,,14,https://7realty.com/builders/toll-brothers/homes
 Adams Homes,232400707937,790,110,,,20,https://7realty.com/builders/adams-homes/homes
-Century Communities,1718881562215,489,99,,,21,https://7realty.com/builders/century-communities/homes
+Century Communities,1718881562215,488,99,,,21,https://7realty.com/builders/century-communities/homes
 David Weekley Homes,2499951828268,319,98,,,12,https://7realty.com/builders/david-weekley-homes/homes
 Meritage Homes,232990669260,536,96,,,14,https://7realty.com/builders/meritage-homes/homes
-Taylor Morrison,2350001533792,455,86,,,14,https://7realty.com/builders/taylor-morrison/homes
+Taylor Morrison,2350001533792,456,86,,,14,https://7realty.com/builders/taylor-morrison/homes
 Ryan Homes,226990699990,83,72,,,17,https://7realty.com/builders/ryan-homes/homes
 DRB Homes,274990938243,208,67,,,11,https://7realty.com/builders/drb-homes/homes
 Maronda Homes,2499001299900,374,65,,,12,https://7realty.com/builders/maronda-homes/homes
 KB Home,229695599256,69,65,,,9,https://7realty.com/builders/kb-home/homes
-Mattamy Homes,2325001958859,601,48,,,8,https://7realty.com/builders/mattamy-homes/homes
-Smith Douglas Homes,200190473990,173,46,,,7,https://7realty.com/builders/smith-douglas-homes/homes
+Mattamy Homes,2325001958859,600,48,,,8,https://7realty.com/builders/mattamy-homes/homes
+Smith Douglas Homes,200190473990,172,46,,,7,https://7realty.com/builders/smith-douglas-homes/homes
 M/I Homes,2799902099990,484,45,,,5,https://7realty.com/builders/m-i-homes/homes
 LGI Homes,223900959900,0,45,,,14,https://7realty.com/builders/lgi-homes/homes
 Holiday Builders,219990689538,612,40,,,11,https://7realty.com/builders/holiday-builders/homes
@@ -25,15 +25,16 @@ Starlight Homes,219900479740,189,26,,,12,https://7realty.com/builders/starlight-
 Traton Homes,2799001700000,79,24,,,6,https://7realty.com/builders/traton-homes/homes
 K. Hovnanian Homes,2499901349990,120,23,,,8,https://7realty.com/builders/k-hovnanian-homes/homes
 Homes by WestBay,3849903500000,59,20,,,2,https://7realty.com/builders/homes-by-westbay/homes
-Kolter Homes,3999993799990,82,19,,,9,https://7realty.com/builders/kolter-homes/homes
+Kolter Homes,3999993799990,81,19,,,9,https://7realty.com/builders/kolter-homes/homes
 The Providence Group,4343001884940,118,18,,,3,https://7realty.com/builders/the-providence-group/homes
 Valor Communities,282231909850,98,18,,,4,https://7realty.com/builders/valor-communities/homes
-Perry Homes,4579002914900,137,17,,,7,https://7realty.com/builders/perry-homes/homes
+Perry Homes,4579002914900,136,17,,,7,https://7realty.com/builders/perry-homes/homes
 Casa Fresca Homes,228499589990,119,17,,,3,https://7realty.com/builders/casa-fresca-homes/homes
 DSLD Homes,2977701014437,97,16,,,2,https://7realty.com/builders/dsld-homes/homes
 Park Square Homes,2869901174310,46,16,,,7,https://7realty.com/builders/park-square-homes/homes
 Davidson Homes,289900749990,42,15,,,4,https://7realty.com/builders/davidson-homes/homes
 Kerley Family Homes,254990959900,47,14,,,2,https://7realty.com/builders/kerley-family-homes/homes
+Southern Homes,223270508900,32,14,,,1,https://7realty.com/builders/southern-homes/homes
 Neal Communities,2999901534990,168,13,,,2,https://7realty.com/builders/neal-communities/homes
 GL Homes,3819003529900,163,13,,,4,https://7realty.com/builders/gl-homes/homes
 Rockhaven Homes,259990651990,73,13,,,4,https://7realty.com/builders/rockhaven-homes/homes
@@ -43,16 +44,23 @@ Fischer Homes,279990989990,51,12,,,3,https://7realty.com/builders/fischer-homes/
 GHO Homes,4570993295000,35,12,,,1,https://7realty.com/builders/gho-homes/homes
 Trinity Family Builders,269999675219,62,11,,,4,https://7realty.com/builders/trinity-family-builders/homes
 Centex,294990482990,32,10,,,6,https://7realty.com/builders/centex/homes
+Drees Homes,229990924990,30,10,,,1,https://7realty.com/builders/drees-homes/homes
+Medallion Home,4249906295990,23,10,,,1,https://7realty.com/builders/medallion-home/homes
 William Ryan Homes,299990849990,23,9,,,3,https://7realty.com/builders/william-ryan-homes/homes
-Christopher Alan Homes,259500529990,97,8,,,5,https://7realty.com/builders/christopher-alan-homes/homes
+Christopher Alan Homes,259900529990,93,8,,,5,https://7realty.com/builders/christopher-alan-homes/homes
 Summit Homes Florida,299900599900,65,8,,,4,https://7realty.com/builders/summit-homes-florida/homes
 Estela Living,297900492400,92,7,,,2,https://7realty.com/builders/estela-living/homes
+Cardel Homes,384990774986,28,7,,,3,https://7realty.com/builders/cardel-homes/homes
+Homes by Deltona,265698389900,96,6,,,3,https://7realty.com/builders/homes-by-deltona/homes
 Mungo Homes,229900529900,56,6,,,2,https://7realty.com/builders/mungo-homes/homes
 Hartizen Homes,259999589490,20,6,,,3,https://7realty.com/builders/hartizen-homes/homes
 Ivey Homes,210000474900,50,5,,,2,https://7realty.com/builders/ivey-homes/homes
 SeaGate Homes,3449001065900,30,5,,,2,https://7realty.com/builders/seagate-homes/homes
+Bluenest,478900924900,15,5,,,1,https://7realty.com/builders/bluenest/homes
+Coaston Homes,261990449990,113,4,,,1,https://7realty.com/builders
 Paran Homes,367900620604,13,4,,,3,https://7realty.com/builders
 Ernest Homes,229000499900,8,4,,,1,https://7realty.com/builders
+SimplyDwell Homes,289819462238,26,3,,,1,https://7realty.com/builders
 Building Valdosta,269000559000,3,3,,,1,https://7realty.com/builders
 Colen Built Development,365000733440,58,2,,,1,https://7realty.com/builders
 Domain Homes,3999901347590,41,2,,,1,https://7realty.com/builders
