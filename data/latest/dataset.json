@@ -10,7 +10,7 @@
     ]
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generatedAt": "2026-12-27T09:40:00.791Z",
+  "generatedAt": "2026-12-27T16:43:01.500Z",
   "snapshotDate": "2026-12-27",
   "canonicalReports": {
     "priceReport": "https://7realty.com/new-construction-prices",
@@ -24,32 +24,32 @@
   "totals": {
     "states": 2,
     "metroMarkets": 28,
-    "activeBuilders": 80,
-    "communities": 2946,
-    "homesForSale": 14728,
-    "homesUnder300k": 2317,
+    "activeBuilders": 128,
+    "communities": 3300,
+    "homesForSale": 16364,
+    "homesUnder300k": 2535,
     "listedNoHoaHomes": 353
   },
   "states": [
     {
       "state_code": "FL",
       "state_name": "Florida",
-      "communities": 2221,
-      "homes_for_sale": 11572,
+      "communities": 2315,
+      "homes_for_sale": 12009,
       "lowest_asking_price_usd": 156989,
-      "middle_asking_price_usd": 399000,
-      "homes_under_300k": 1750,
-      "middle_price_per_sqft_usd": 202,
+      "middle_asking_price_usd": 399900,
+      "homes_under_300k": 1777,
+      "middle_price_per_sqft_usd": 203,
       "url": "https://7realty.com/florida"
     },
     {
       "state_code": "GA",
       "state_name": "Georgia",
-      "communities": 725,
-      "homes_for_sale": 3156,
+      "communities": 985,
+      "homes_for_sale": 4355,
       "lowest_asking_price_usd": 199000,
-      "middle_asking_price_usd": 404787,
-      "homes_under_300k": 567,
+      "middle_asking_price_usd": 402990,
+      "homes_under_300k": 758,
       "middle_price_per_sqft_usd": 183,
       "url": "https://7realty.com/georgia"
     }
@@ -59,221 +59,243 @@
       "market_slug": "sarasota",
       "market_name": "Sarasota & Bradenton",
       "state_code": "FL",
-      "communities": 194,
-      "homes_for_sale": 1496,
+      "communities": 199,
+      "homes_for_sale": 1525,
       "lowest_asking_price_usd": 245000,
       "homes_under_300k": 114,
-      "middle_price_per_sqft_usd": 223,
+      "middle_price_per_sqft_usd": 222,
       "url": "https://7realty.com/sarasota"
     },
     {
       "market_slug": "orlando",
       "market_name": "Orlando",
       "state_code": "FL",
-      "communities": 251,
-      "homes_for_sale": 1307,
+      "communities": 258,
+      "homes_for_sale": 1348,
       "lowest_asking_price_usd": 228499,
-      "homes_under_300k": 96,
-      "middle_price_per_sqft_usd": 219,
+      "homes_under_300k": 98,
+      "middle_price_per_sqft_usd": 220,
       "url": "https://7realty.com/orlando"
     },
     {
       "market_slug": "tampa",
       "market_name": "Tampa Bay",
       "state_code": "FL",
-      "communities": 199,
-      "homes_for_sale": 1195,
+      "communities": 206,
+      "homes_for_sale": 1222,
       "lowest_asking_price_usd": 202990,
-      "homes_under_300k": 129,
-      "middle_price_per_sqft_usd": 197,
+      "homes_under_300k": 134,
+      "middle_price_per_sqft_usd": 198,
       "url": "https://7realty.com/tampa"
-    },
-    {
-      "market_slug": "jacksonville",
-      "market_name": "Jacksonville",
-      "state_code": "FL",
-      "communities": 142,
-      "homes_for_sale": 794,
-      "lowest_asking_price_usd": 179990,
-      "homes_under_300k": 161,
-      "middle_price_per_sqft_usd": 190,
-      "url": "https://7realty.com/jacksonville"
     },
     {
       "market_slug": "atlanta-east",
       "market_name": "Atlanta East",
       "state_code": "GA",
-      "communities": 144,
-      "homes_for_sale": 747,
+      "communities": 185,
+      "homes_for_sale": 977,
       "lowest_asking_price_usd": 259990,
-      "homes_under_300k": 29,
+      "homes_under_300k": 77,
       "middle_price_per_sqft_usd": 195,
       "url": "https://7realty.com/atlanta-east"
+    },
+    {
+      "market_slug": "jacksonville",
+      "market_name": "Jacksonville",
+      "state_code": "FL",
+      "communities": 156,
+      "homes_for_sale": 861,
+      "lowest_asking_price_usd": 179990,
+      "homes_under_300k": 161,
+      "middle_price_per_sqft_usd": 192,
+      "url": "https://7realty.com/jacksonville"
+    },
+    {
+      "market_slug": "atlanta-north",
+      "market_name": "Atlanta North",
+      "state_code": "GA",
+      "communities": 179,
+      "homes_for_sale": 796,
+      "lowest_asking_price_usd": 219900,
+      "homes_under_300k": 45,
+      "middle_price_per_sqft_usd": 214,
+      "url": "https://7realty.com/atlanta-north"
     },
     {
       "market_slug": "port-st-lucie",
       "market_name": "Port St. Lucie, Jupiter & Fort Pierce",
       "state_code": "FL",
-      "communities": 87,
-      "homes_for_sale": 720,
+      "communities": 89,
+      "homes_for_sale": 753,
       "lowest_asking_price_usd": 219990,
       "homes_under_300k": 32,
-      "middle_price_per_sqft_usd": 250,
+      "middle_price_per_sqft_usd": 253,
       "url": "https://7realty.com/port-st-lucie"
     },
     {
       "market_slug": "fort-myers",
       "market_name": "Fort Myers & Southwest Florida",
       "state_code": "FL",
-      "communities": 69,
-      "homes_for_sale": 641,
+      "communities": 70,
+      "homes_for_sale": 651,
       "lowest_asking_price_usd": 156989,
       "homes_under_300k": 161,
-      "middle_price_per_sqft_usd": 205,
+      "middle_price_per_sqft_usd": 206,
       "url": "https://7realty.com/fort-myers"
     },
     {
-      "market_slug": "atlanta-north",
-      "market_name": "Atlanta North",
+      "market_slug": "athens",
+      "market_name": "Athens & Northeast Georgia",
       "state_code": "GA",
-      "communities": 140,
-      "homes_for_sale": 621,
-      "lowest_asking_price_usd": 219900,
-      "homes_under_300k": 44,
-      "middle_price_per_sqft_usd": 214,
-      "url": "https://7realty.com/atlanta-north"
+      "communities": 103,
+      "homes_for_sale": 616,
+      "lowest_asking_price_usd": 234888,
+      "homes_under_300k": 40,
+      "middle_price_per_sqft_usd": 187,
+      "url": "https://7realty.com/athens"
+    },
+    {
+      "market_slug": "atlanta-south",
+      "market_name": "Atlanta South",
+      "state_code": "GA",
+      "communities": 124,
+      "homes_for_sale": 527,
+      "lowest_asking_price_usd": 240490,
+      "homes_under_300k": 85,
+      "middle_price_per_sqft_usd": 172,
+      "url": "https://7realty.com/atlanta-south"
     },
     {
       "market_slug": "lakeland",
       "market_name": "Lakeland & Polk County",
       "state_code": "FL",
-      "communities": 82,
-      "homes_for_sale": 492,
+      "communities": 85,
+      "homes_for_sale": 513,
       "lowest_asking_price_usd": 199990,
-      "homes_under_300k": 127,
-      "middle_price_per_sqft_usd": 179,
+      "homes_under_300k": 129,
+      "middle_price_per_sqft_usd": 177,
       "url": "https://7realty.com/lakeland"
+    },
+    {
+      "market_slug": "savannah",
+      "market_name": "Savannah & The Coast",
+      "state_code": "GA",
+      "communities": 62,
+      "homes_for_sale": 475,
+      "lowest_asking_price_usd": 208266,
+      "homes_under_300k": 158,
+      "middle_price_per_sqft_usd": 177,
+      "url": "https://7realty.com/savannah"
     },
     {
       "market_slug": "palm-bay",
       "market_name": "Palm Bay",
       "state_code": "FL",
-      "communities": 42,
-      "homes_for_sale": 438,
+      "communities": 43,
+      "homes_for_sale": 458,
       "lowest_asking_price_usd": 247755,
       "homes_under_300k": 43,
       "middle_price_per_sqft_usd": 191,
       "url": "https://7realty.com/palm-bay"
     },
     {
-      "market_slug": "athens",
-      "market_name": "Athens & Northeast Georgia",
-      "state_code": "GA",
-      "communities": 68,
-      "homes_for_sale": 395,
-      "lowest_asking_price_usd": 234888,
-      "homes_under_300k": 29,
-      "middle_price_per_sqft_usd": 187,
-      "url": "https://7realty.com/athens"
-    },
-    {
       "market_slug": "pensacola",
       "market_name": "Pensacola",
       "state_code": "FL",
-      "communities": 51,
-      "homes_for_sale": 393,
+      "communities": 63,
+      "homes_for_sale": 437,
       "lowest_asking_price_usd": 238900,
-      "homes_under_300k": 83,
-      "middle_price_per_sqft_usd": 183,
+      "homes_under_300k": 86,
+      "middle_price_per_sqft_usd": 186,
       "url": "https://7realty.com/pensacola"
     },
     {
-      "market_slug": "atlanta-south",
-      "market_name": "Atlanta South",
+      "market_slug": "atlanta-west",
+      "market_name": "Atlanta West",
       "state_code": "GA",
       "communities": 79,
-      "homes_for_sale": 381,
-      "lowest_asking_price_usd": 240490,
-      "homes_under_300k": 66,
-      "middle_price_per_sqft_usd": 170,
-      "url": "https://7realty.com/atlanta-south"
+      "homes_for_sale": 337,
+      "lowest_asking_price_usd": 224900,
+      "homes_under_300k": 78,
+      "middle_price_per_sqft_usd": 176,
+      "url": "https://7realty.com/atlanta-west"
     },
     {
       "market_slug": "panama-city",
       "market_name": "Panama City & 30A",
       "state_code": "FL",
-      "communities": 51,
-      "homes_for_sale": 326,
+      "communities": 52,
+      "homes_for_sale": 333,
       "lowest_asking_price_usd": 171888,
       "homes_under_300k": 116,
-      "middle_price_per_sqft_usd": 186,
+      "middle_price_per_sqft_usd": 187,
       "url": "https://7realty.com/panama-city"
     },
     {
       "market_slug": "ocala",
       "market_name": "Ocala",
       "state_code": "FL",
-      "communities": 41,
-      "homes_for_sale": 287,
+      "communities": 44,
+      "homes_for_sale": 301,
       "lowest_asking_price_usd": 194390,
-      "homes_under_300k": 74,
+      "homes_under_300k": 76,
       "middle_price_per_sqft_usd": 179,
       "url": "https://7realty.com/ocala"
-    },
-    {
-      "market_slug": "savannah",
-      "market_name": "Savannah & The Coast",
-      "state_code": "GA",
-      "communities": 37,
-      "homes_for_sale": 286,
-      "lowest_asking_price_usd": 208266,
-      "homes_under_300k": 106,
-      "middle_price_per_sqft_usd": 178,
-      "url": "https://7realty.com/savannah"
-    },
-    {
-      "market_slug": "atlanta-west",
-      "market_name": "Atlanta West",
-      "state_code": "GA",
-      "communities": 57,
-      "homes_for_sale": 268,
-      "lowest_asking_price_usd": 224900,
-      "homes_under_300k": 64,
-      "middle_price_per_sqft_usd": 171,
-      "url": "https://7realty.com/atlanta-west"
     },
     {
       "market_slug": "daytona",
       "market_name": "Daytona & Volusia",
       "state_code": "FL",
-      "communities": 45,
-      "homes_for_sale": 232,
+      "communities": 46,
+      "homes_for_sale": 238,
       "lowest_asking_price_usd": 249994,
       "homes_under_300k": 49,
-      "middle_price_per_sqft_usd": 199,
+      "middle_price_per_sqft_usd": 198,
       "url": "https://7realty.com/daytona"
     },
     {
       "market_slug": "west-palm-beach",
       "market_name": "West Palm Beach",
       "state_code": "FL",
-      "communities": 33,
-      "homes_for_sale": 227,
+      "communities": 36,
+      "homes_for_sale": 234,
       "lowest_asking_price_usd": 426800,
       "homes_under_300k": 0,
       "middle_price_per_sqft_usd": 389,
       "url": "https://7realty.com/west-palm-beach"
     },
     {
+      "market_slug": "brunswick",
+      "market_name": "Brunswick & The Golden Isles",
+      "state_code": "GA",
+      "communities": 26,
+      "homes_for_sale": 195,
+      "lowest_asking_price_usd": 235990,
+      "homes_under_300k": 58,
+      "middle_price_per_sqft_usd": 170,
+      "url": "https://7realty.com/brunswick"
+    },
+    {
       "market_slug": "macon",
       "market_name": "Macon & Warner Robins",
       "state_code": "GA",
-      "communities": 25,
-      "homes_for_sale": 147,
+      "communities": 34,
+      "homes_for_sale": 183,
       "lowest_asking_price_usd": 199888,
-      "homes_under_300k": 96,
+      "homes_under_300k": 111,
       "middle_price_per_sqft_usd": 150,
       "url": "https://7realty.com/macon"
+    },
+    {
+      "market_slug": "augusta",
+      "market_name": "Augusta",
+      "state_code": "GA",
+      "communities": 25,
+      "homes_for_sale": 151,
+      "lowest_asking_price_usd": 199000,
+      "homes_under_300k": 67,
+      "middle_price_per_sqft_usd": 159,
+      "url": "https://7realty.com/augusta"
     },
     {
       "market_slug": "miami",
@@ -285,28 +307,6 @@
       "homes_under_300k": 0,
       "middle_price_per_sqft_usd": 273,
       "url": "https://7realty.com/miami"
-    },
-    {
-      "market_slug": "brunswick",
-      "market_name": "Brunswick & The Golden Isles",
-      "state_code": "GA",
-      "communities": 18,
-      "homes_for_sale": 126,
-      "lowest_asking_price_usd": 235990,
-      "homes_under_300k": 27,
-      "middle_price_per_sqft_usd": 178,
-      "url": "https://7realty.com/brunswick"
-    },
-    {
-      "market_slug": "augusta",
-      "market_name": "Augusta",
-      "state_code": "GA",
-      "communities": 16,
-      "homes_for_sale": 118,
-      "lowest_asking_price_usd": 199000,
-      "homes_under_300k": 67,
-      "middle_price_per_sqft_usd": 154,
-      "url": "https://7realty.com/augusta"
     },
     {
       "market_slug": "gainesville",
@@ -334,11 +334,11 @@
       "market_slug": "dalton",
       "market_name": "Dalton & Northwest Georgia",
       "state_code": "GA",
-      "communities": 9,
-      "homes_for_sale": 38,
+      "communities": 11,
+      "homes_for_sale": 51,
       "lowest_asking_price_usd": 229888,
       "homes_under_300k": 27,
-      "middle_price_per_sqft_usd": 159,
+      "middle_price_per_sqft_usd": 168,
       "url": "https://7realty.com/dalton"
     },
     {
@@ -368,7 +368,7 @@
     {
       "builder_name": "Lennar",
       "communities": 466,
-      "homes_for_sale": 1453,
+      "homes_for_sale": 1455,
       "metro_areas": 24,
       "lowest_asking_price_usd": 156989,
       "highest_asking_price_usd": 3363215,
@@ -378,7 +378,7 @@
     {
       "builder_name": "D.R. Horton",
       "communities": 438,
-      "homes_for_sale": 2780,
+      "homes_for_sale": 2779,
       "metro_areas": 28,
       "lowest_asking_price_usd": 199990,
       "highest_asking_price_usd": 1649900,
@@ -398,7 +398,7 @@
     {
       "builder_name": "Dream Finders Homes",
       "communities": 131,
-      "homes_for_sale": 667,
+      "homes_for_sale": 666,
       "metro_areas": 15,
       "lowest_asking_price_usd": 179990,
       "highest_asking_price_usd": 2419000,
@@ -458,7 +458,7 @@
     {
       "builder_name": "Taylor Morrison",
       "communities": 86,
-      "homes_for_sale": 453,
+      "homes_for_sale": 452,
       "metro_areas": 14,
       "lowest_asking_price_usd": 235000,
       "highest_asking_price_usd": 1533792,
@@ -566,6 +566,16 @@
       "url": "https://7realty.com/builders/stanley-martin-homes/homes"
     },
     {
+      "builder_name": "Trademark Quality Homes",
+      "communities": 38,
+      "homes_for_sale": 31,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 367914,
+      "highest_asking_price_usd": 769914,
+      "price_range_text": "$367,914 to $769,914",
+      "url": "https://7realty.com/builders/trademark-quality-homes/homes"
+    },
+    {
       "builder_name": "Highland Homes",
       "communities": 34,
       "homes_for_sale": 166,
@@ -574,6 +584,16 @@
       "highest_asking_price_usd": 511205,
       "price_range_text": "$229,900 to $511,205",
       "url": "https://7realty.com/builders/highland-homes/homes"
+    },
+    {
+      "builder_name": "Richmond American Homes",
+      "communities": 32,
+      "homes_for_sale": 147,
+      "metro_areas": 7,
+      "lowest_asking_price_usd": 279999,
+      "highest_asking_price_usd": 679999,
+      "price_range_text": "$279,999 to $679,999",
+      "url": "https://7realty.com/builders/richmond-american-homes/homes"
     },
     {
       "builder_name": "Ashton Woods",
@@ -676,6 +696,16 @@
       "url": "https://7realty.com/builders/casa-fresca-homes/homes"
     },
     {
+      "builder_name": "Peachtree Building Group",
+      "communities": 17,
+      "homes_for_sale": 84,
+      "metro_areas": 6,
+      "lowest_asking_price_usd": 259990,
+      "highest_asking_price_usd": 1399990,
+      "price_range_text": "$259,990 to $1,399,990",
+      "url": "https://7realty.com/builders/peachtree-building-group/homes"
+    },
+    {
       "builder_name": "DSLD Homes",
       "communities": 16,
       "homes_for_sale": 97,
@@ -684,6 +714,16 @@
       "highest_asking_price_usd": 1014437,
       "price_range_text": "$297,770 to $1,014,437",
       "url": "https://7realty.com/builders/dsld-homes/homes"
+    },
+    {
+      "builder_name": "Chafin Communities",
+      "communities": 16,
+      "homes_for_sale": 92,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 289990,
+      "highest_asking_price_usd": 678688,
+      "price_range_text": "$289,990 to $678,688",
+      "url": "https://7realty.com/builders/chafin-communities/homes"
     },
     {
       "builder_name": "Fischer Homes",
@@ -738,7 +778,7 @@
     {
       "builder_name": "Neal Communities",
       "communities": 13,
-      "homes_for_sale": 166,
+      "homes_for_sale": 165,
       "metro_areas": 2,
       "lowest_asking_price_usd": 299990,
       "highest_asking_price_usd": 1534990,
@@ -756,6 +796,26 @@
       "url": "https://7realty.com/builders/gl-homes/homes"
     },
     {
+      "builder_name": "Landmark 24 Homes",
+      "communities": 13,
+      "homes_for_sale": 108,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 310705,
+      "highest_asking_price_usd": 682925,
+      "price_range_text": "$310,705 to $682,925",
+      "url": "https://7realty.com/builders/landmark-24-homes/homes"
+    },
+    {
+      "builder_name": "McKinley Homes",
+      "communities": 13,
+      "homes_for_sale": 105,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 272900,
+      "highest_asking_price_usd": 658232,
+      "price_range_text": "$272,900 to $658,232",
+      "url": "https://7realty.com/builders/mckinley-homes/homes"
+    },
+    {
       "builder_name": "Rockhaven Homes",
       "communities": 13,
       "homes_for_sale": 72,
@@ -764,6 +824,16 @@
       "highest_asking_price_usd": 651990,
       "price_range_text": "$259,990 to $651,990",
       "url": "https://7realty.com/builders/rockhaven-homes/homes"
+    },
+    {
+      "builder_name": "Hughston Homes",
+      "communities": 13,
+      "homes_for_sale": 50,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 249900,
+      "highest_asking_price_usd": 614900,
+      "price_range_text": "$249,900 to $614,900",
+      "url": "https://7realty.com/builders/hughston-homes/homes"
     },
     {
       "builder_name": "Smith Family Homes",
@@ -794,6 +864,16 @@
       "highest_asking_price_usd": 3295000,
       "price_range_text": "$457,099 to $3,295,000",
       "url": "https://7realty.com/builders/gho-homes/homes"
+    },
+    {
+      "builder_name": "CJL Homes",
+      "communities": 12,
+      "homes_for_sale": 26,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 246300,
+      "highest_asking_price_usd": 405000,
+      "price_range_text": "$246,300 to $405,000",
+      "url": "https://7realty.com/builders/cjl-homes/homes"
     },
     {
       "builder_name": "Trinity Family Builders",
@@ -836,6 +916,36 @@
       "url": "https://7realty.com/builders/medallion-home/homes"
     },
     {
+      "builder_name": "Direct Residential Communities",
+      "communities": 9,
+      "homes_for_sale": 59,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 269900,
+      "highest_asking_price_usd": 417100,
+      "price_range_text": "$269,900 to $417,100",
+      "url": "https://7realty.com/builders/direct-residential-communities/homes"
+    },
+    {
+      "builder_name": "Piedmont Residential",
+      "communities": 9,
+      "homes_for_sale": 58,
+      "metro_areas": 4,
+      "lowest_asking_price_usd": 269900,
+      "highest_asking_price_usd": 496040,
+      "price_range_text": "$269,900 to $496,040",
+      "url": "https://7realty.com/builders/piedmont-residential/homes"
+    },
+    {
+      "builder_name": "Empire Homes",
+      "communities": 9,
+      "homes_for_sale": 37,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 299900,
+      "highest_asking_price_usd": 1128215,
+      "price_range_text": "$299,900 to $1,128,215",
+      "url": "https://7realty.com/builders/empire-homes/homes"
+    },
+    {
       "builder_name": "William Ryan Homes",
       "communities": 9,
       "homes_for_sale": 23,
@@ -844,6 +954,16 @@
       "highest_asking_price_usd": 849990,
       "price_range_text": "$299,990 to $849,990",
       "url": "https://7realty.com/builders/william-ryan-homes/homes"
+    },
+    {
+      "builder_name": "Jeff Lindsey Communities",
+      "communities": 9,
+      "homes_for_sale": 12,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 674900,
+      "highest_asking_price_usd": 1129900,
+      "price_range_text": "$674,900 to $1,129,900",
+      "url": "https://7realty.com/builders/jeff-lindsey-communities/homes"
     },
     {
       "builder_name": "Christopher Alan Homes",
@@ -856,6 +976,16 @@
       "url": "https://7realty.com/builders/christopher-alan-homes/homes"
     },
     {
+      "builder_name": "RTS Homes",
+      "communities": 8,
+      "homes_for_sale": 67,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 246900,
+      "highest_asking_price_usd": 374975,
+      "price_range_text": "$246,900 to $374,975",
+      "url": "https://7realty.com/builders/rts-homes/homes"
+    },
+    {
       "builder_name": "Summit Homes Florida",
       "communities": 8,
       "homes_for_sale": 65,
@@ -864,6 +994,26 @@
       "highest_asking_price_usd": 599900,
       "price_range_text": "$299,900 to $599,900",
       "url": "https://7realty.com/builders/summit-homes-florida/homes"
+    },
+    {
+      "builder_name": "Artisan Built Communities",
+      "communities": 8,
+      "homes_for_sale": 21,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 309950,
+      "highest_asking_price_usd": 692225,
+      "price_range_text": "$309,950 to $692,225",
+      "url": "https://7realty.com/builders/artisan-built-communities/homes"
+    },
+    {
+      "builder_name": "Riverside Homes",
+      "communities": 8,
+      "homes_for_sale": 17,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 599900,
+      "highest_asking_price_usd": 1225900,
+      "price_range_text": "$599,900 to $1,225,900",
+      "url": "https://7realty.com/builders/riverside-homes/homes"
     },
     {
       "builder_name": "Jones Homes USA",
@@ -886,6 +1036,56 @@
       "url": "https://7realty.com/builders/estela-living/homes"
     },
     {
+      "builder_name": "Dryden Homes",
+      "communities": 7,
+      "homes_for_sale": 52,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 229900,
+      "highest_asking_price_usd": 541900,
+      "price_range_text": "$229,900 to $541,900",
+      "url": "https://7realty.com/builders/dryden-homes/homes"
+    },
+    {
+      "builder_name": "My Home Communities",
+      "communities": 7,
+      "homes_for_sale": 47,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 279700,
+      "highest_asking_price_usd": 549900,
+      "price_range_text": "$279,700 to $549,900",
+      "url": "https://7realty.com/builders/my-home-communities/homes"
+    },
+    {
+      "builder_name": "Eastwood Homes",
+      "communities": 7,
+      "homes_for_sale": 35,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 369900,
+      "highest_asking_price_usd": 699900,
+      "price_range_text": "$369,900 to $699,900",
+      "url": "https://7realty.com/builders/eastwood-homes/homes"
+    },
+    {
+      "builder_name": "Rocklyn Homes",
+      "communities": 7,
+      "homes_for_sale": 32,
+      "metro_areas": 4,
+      "lowest_asking_price_usd": 243900,
+      "highest_asking_price_usd": 379900,
+      "price_range_text": "$243,900 to $379,900",
+      "url": "https://7realty.com/builders/rocklyn-homes/homes"
+    },
+    {
+      "builder_name": "D. Erickson Homes",
+      "communities": 7,
+      "homes_for_sale": 30,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 250871,
+      "highest_asking_price_usd": 425331,
+      "price_range_text": "$250,871 to $425,331",
+      "url": "https://7realty.com/builders/d-erickson-homes/homes"
+    },
+    {
       "builder_name": "Cardel Homes",
       "communities": 7,
       "homes_for_sale": 28,
@@ -894,6 +1094,26 @@
       "highest_asking_price_usd": 774986,
       "price_range_text": "$384,990 to $774,986",
       "url": "https://7realty.com/builders/cardel-homes/homes"
+    },
+    {
+      "builder_name": "JW Collection",
+      "communities": 7,
+      "homes_for_sale": 26,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 399900,
+      "highest_asking_price_usd": 1579900,
+      "price_range_text": "$399,900 to $1,579,900",
+      "url": "https://7realty.com/builders/jw-collection/homes"
+    },
+    {
+      "builder_name": "Keystone Homes",
+      "communities": 7,
+      "homes_for_sale": 24,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 244900,
+      "highest_asking_price_usd": 364900,
+      "price_range_text": "$244,900 to $364,900",
+      "url": "https://7realty.com/builders/keystone-homes/homes"
     },
     {
       "builder_name": "Epcon Communities",
@@ -936,6 +1156,26 @@
       "url": "https://7realty.com/builders/mungo-homes/homes"
     },
     {
+      "builder_name": "Venture Communities",
+      "communities": 6,
+      "homes_for_sale": 35,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 259900,
+      "highest_asking_price_usd": 620900,
+      "price_range_text": "$259,900 to $620,900",
+      "url": "https://7realty.com/builders/venture-communities/homes"
+    },
+    {
+      "builder_name": "FD Builds",
+      "communities": 6,
+      "homes_for_sale": 26,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 254900,
+      "highest_asking_price_usd": 799990,
+      "price_range_text": "$254,900 to $799,990",
+      "url": "https://7realty.com/builders/fd-builds/homes"
+    },
+    {
       "builder_name": "Hartizen Homes",
       "communities": 6,
       "homes_for_sale": 20,
@@ -966,6 +1206,56 @@
       "url": "https://7realty.com/builders/seagate-homes/homes"
     },
     {
+      "builder_name": "LUIH Luxury Homes",
+      "communities": 5,
+      "homes_for_sale": 29,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 1539000,
+      "highest_asking_price_usd": 3800000,
+      "price_range_text": "$1,539,000 to $3,800,000",
+      "url": "https://7realty.com/builders/luih-luxury-homes/homes"
+    },
+    {
+      "builder_name": "KM Homes",
+      "communities": 5,
+      "homes_for_sale": 26,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 326486,
+      "highest_asking_price_usd": 1054779,
+      "price_range_text": "$326,486 to $1,054,779",
+      "url": "https://7realty.com/builders/km-homes/homes"
+    },
+    {
+      "builder_name": "Windsong Properties",
+      "communities": 5,
+      "homes_for_sale": 23,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 308730,
+      "highest_asking_price_usd": 1198827,
+      "price_range_text": "$308,730 to $1,198,827",
+      "url": "https://7realty.com/builders/windsong-properties/homes"
+    },
+    {
+      "builder_name": "UnionMain Homes",
+      "communities": 5,
+      "homes_for_sale": 21,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 265000,
+      "highest_asking_price_usd": 749000,
+      "price_range_text": "$265,000 to $749,000",
+      "url": "https://7realty.com/builders/unionmain-homes/homes"
+    },
+    {
+      "builder_name": "Peachtree Residential",
+      "communities": 5,
+      "homes_for_sale": 16,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 599900,
+      "highest_asking_price_usd": 1250000,
+      "price_range_text": "$599,900 to $1,250,000",
+      "url": "https://7realty.com/builders/peachtree-residential/homes"
+    },
+    {
       "builder_name": "Coaston Homes",
       "communities": 4,
       "homes_for_sale": 113,
@@ -973,6 +1263,16 @@
       "lowest_asking_price_usd": 261990,
       "highest_asking_price_usd": 449990,
       "price_range_text": "$261,990 to $449,990",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Stock Development",
+      "communities": 4,
+      "homes_for_sale": 24,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 1857785,
+      "highest_asking_price_usd": 6995000,
+      "price_range_text": "$1,857,785 to $6,995,000",
       "url": "https://7realty.com/builders"
     },
     {
@@ -986,6 +1286,36 @@
       "url": "https://7realty.com/builders"
     },
     {
+      "builder_name": "Spire Homes",
+      "communities": 4,
+      "homes_for_sale": 17,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 475000,
+      "highest_asking_price_usd": 740000,
+      "price_range_text": "$475,000 to $740,000",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "First Choice Home Builders",
+      "communities": 4,
+      "homes_for_sale": 16,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 429900,
+      "highest_asking_price_usd": 799900,
+      "price_range_text": "$429,900 to $799,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Mobley Homes Custom",
+      "communities": 4,
+      "homes_for_sale": 14,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 1099000,
+      "highest_asking_price_usd": 4200000,
+      "price_range_text": "$1,099,000 to $4,200,000",
+      "url": "https://7realty.com/builders"
+    },
+    {
       "builder_name": "Paran Homes",
       "communities": 4,
       "homes_for_sale": 13,
@@ -993,6 +1323,26 @@
       "lowest_asking_price_usd": 367900,
       "highest_asking_price_usd": 620604,
       "price_range_text": "$367,900 to $620,604",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "BC Stone Homes",
+      "communities": 4,
+      "homes_for_sale": 12,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 299999,
+      "highest_asking_price_usd": 599999,
+      "price_range_text": "$299,999 to $599,999",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Synergy Homes",
+      "communities": 4,
+      "homes_for_sale": 12,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 420000,
+      "highest_asking_price_usd": 722900,
+      "price_range_text": "$420,000 to $722,900",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1006,6 +1356,16 @@
       "url": "https://7realty.com/builders"
     },
     {
+      "builder_name": "O'Dwyer Homes",
+      "communities": 4,
+      "homes_for_sale": 10,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 499900,
+      "highest_asking_price_usd": 1121900,
+      "price_range_text": "$499,900 to $1,121,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
       "builder_name": "Ernest Homes",
       "communities": 4,
       "homes_for_sale": 8,
@@ -1013,6 +1373,16 @@
       "lowest_asking_price_usd": 229000,
       "highest_asking_price_usd": 499900,
       "price_range_text": "$229,000 to $499,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Providence Homes",
+      "communities": 3,
+      "homes_for_sale": 29,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 369900,
+      "highest_asking_price_usd": 1049900,
+      "price_range_text": "$369,900 to $1,049,900",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1026,6 +1396,16 @@
       "url": "https://7realty.com/builders"
     },
     {
+      "builder_name": "Walker Anderson Homes",
+      "communities": 3,
+      "homes_for_sale": 22,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 454900,
+      "highest_asking_price_usd": 623890,
+      "price_range_text": "$454,900 to $623,890",
+      "url": "https://7realty.com/builders"
+    },
+    {
       "builder_name": "MasterCraft Builder Group",
       "communities": 3,
       "homes_for_sale": 17,
@@ -1033,6 +1413,36 @@
       "lowest_asking_price_usd": 522900,
       "highest_asking_price_usd": 1407900,
       "price_range_text": "$522,900 to $1,407,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Aspen Building Co",
+      "communities": 3,
+      "homes_for_sale": 14,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 429990,
+      "highest_asking_price_usd": 669990,
+      "price_range_text": "$429,990 to $669,990",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Stephen Elliott Homes",
+      "communities": 3,
+      "homes_for_sale": 14,
+      "metro_areas": 3,
+      "lowest_asking_price_usd": 276990,
+      "highest_asking_price_usd": 369990,
+      "price_range_text": "$276,990 to $369,990",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "BluScape Homes",
+      "communities": 3,
+      "homes_for_sale": 8,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 369900,
+      "highest_asking_price_usd": 1089000,
+      "price_range_text": "$369,900 to $1,089,000",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1076,6 +1486,16 @@
       "url": "https://7realty.com/builders"
     },
     {
+      "builder_name": "Akel Homes",
+      "communities": 2,
+      "homes_for_sale": 30,
+      "metro_areas": 2,
+      "lowest_asking_price_usd": 389122,
+      "highest_asking_price_usd": 2103823,
+      "price_range_text": "$389,122 to $2,103,823",
+      "url": "https://7realty.com/builders"
+    },
+    {
       "builder_name": "Craft Homes",
       "communities": 2,
       "homes_for_sale": 19,
@@ -1083,6 +1503,26 @@
       "lowest_asking_price_usd": 459990,
       "highest_asking_price_usd": 1125709,
       "price_range_text": "$459,990 to $1,125,709",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Beacon New Homes",
+      "communities": 2,
+      "homes_for_sale": 15,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 242600,
+      "highest_asking_price_usd": 470000,
+      "price_range_text": "$242,600 to $470,000",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Herbst Homes",
+      "communities": 2,
+      "homes_for_sale": 14,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 444900,
+      "highest_asking_price_usd": 589900,
+      "price_range_text": "$444,900 to $589,900",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1103,6 +1543,16 @@
       "lowest_asking_price_usd": 409900,
       "highest_asking_price_usd": 899900,
       "price_range_text": "$409,900 to $899,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Pratt Home Builders",
+      "communities": 2,
+      "homes_for_sale": 13,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 350000,
+      "highest_asking_price_usd": 469000,
+      "price_range_text": "$350,000 to $469,000",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1133,6 +1583,36 @@
       "lowest_asking_price_usd": 509990,
       "highest_asking_price_usd": 681472,
       "price_range_text": "$509,990 to $681,472",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Gibraltar Builders",
+      "communities": 1,
+      "homes_for_sale": 20,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 349900,
+      "highest_asking_price_usd": 669900,
+      "price_range_text": "$349,900 to $669,900",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "GulfStar Homes",
+      "communities": 1,
+      "homes_for_sale": 11,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 317500,
+      "highest_asking_price_usd": 350000,
+      "price_range_text": "$317,500 to $350,000",
+      "url": "https://7realty.com/builders"
+    },
+    {
+      "builder_name": "Minto Communities",
+      "communities": 1,
+      "homes_for_sale": 7,
+      "metro_areas": 1,
+      "lowest_asking_price_usd": 374973,
+      "highest_asking_price_usd": 1842731,
+      "price_range_text": "$374,973 to $1,842,731",
       "url": "https://7realty.com/builders"
     },
     {
@@ -1307,63 +1787,63 @@
     {
       "installation_name": "MacDill Air Force Base",
       "metro_area": "Tampa, FL",
-      "homes_within_35_miles": 1979,
+      "homes_within_35_miles": 2017,
       "lowest_asking_price_usd": 202990,
-      "middle_asking_price_usd": 449000,
+      "middle_asking_price_usd": 449890,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2709,
       "url": "https://7realty.com/military-bases/macdill-afb"
     },
     {
       "installation_name": "Naval Air Station Jacksonville",
       "metro_area": "Jacksonville, FL",
-      "homes_within_35_miles": 1149,
+      "homes_within_35_miles": 1239,
       "lowest_asking_price_usd": 179990,
-      "middle_asking_price_usd": 411990,
+      "middle_asking_price_usd": 418990,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2181,
       "url": "https://7realty.com/military-bases/nas-jacksonville"
     },
     {
       "installation_name": "Naval Station Mayport",
       "metro_area": "Jacksonville, FL",
-      "homes_within_35_miles": 1166,
+      "homes_within_35_miles": 1259,
       "lowest_asking_price_usd": 179990,
-      "middle_asking_price_usd": 409995,
+      "middle_asking_price_usd": 417000,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2181,
       "url": "https://7realty.com/military-bases/naval-station-mayport"
     },
     {
       "installation_name": "Eglin Air Force Base",
       "metro_area": "Fort Walton Beach, FL",
-      "homes_within_35_miles": 441,
+      "homes_within_35_miles": 488,
       "lowest_asking_price_usd": 179888,
-      "middle_asking_price_usd": 364900,
+      "middle_asking_price_usd": 365945,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2433,
       "url": "https://7realty.com/military-bases/eglin-afb"
     },
     {
       "installation_name": "Naval Air Station Pensacola",
       "metro_area": "Pensacola, FL",
-      "homes_within_35_miles": 390,
+      "homes_within_35_miles": 434,
       "lowest_asking_price_usd": 238900,
-      "middle_asking_price_usd": 341175,
+      "middle_asking_price_usd": 353066,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 1863,
       "url": "https://7realty.com/military-bases/nas-pensacola"
     },
     {
       "installation_name": "Tyndall Air Force Base",
       "metro_area": "Panama City, FL",
-      "homes_within_35_miles": 328,
+      "homes_within_35_miles": 337,
       "lowest_asking_price_usd": 171888,
-      "middle_asking_price_usd": 332211,
+      "middle_asking_price_usd": 335950,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2163,
       "url": "https://7realty.com/military-bases/tyndall-afb"
     },
     {
       "installation_name": "Patrick Space Force Base",
       "metro_area": "Cocoa Beach & Melbourne, FL",
-      "homes_within_35_miles": 543,
+      "homes_within_35_miles": 563,
       "lowest_asking_price_usd": 247755,
-      "middle_asking_price_usd": 374990,
+      "middle_asking_price_usd": 375768,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2502,
       "url": "https://7realty.com/military-bases/patrick-sfb"
     },
@@ -1379,36 +1859,36 @@
     {
       "installation_name": "Fort Stewart & Hunter Army Airfield",
       "metro_area": "Hinesville & Savannah, GA",
-      "homes_within_35_miles": 202,
+      "homes_within_35_miles": 432,
       "lowest_asking_price_usd": 224900,
-      "middle_asking_price_usd": 355696,
+      "middle_asking_price_usd": 340937,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2310,
       "url": "https://7realty.com/military-bases/fort-stewart"
     },
     {
       "installation_name": "Robins Air Force Base",
       "metro_area": "Warner Robins & Macon, GA",
-      "homes_within_35_miles": 140,
+      "homes_within_35_miles": 176,
       "lowest_asking_price_usd": 199888,
-      "middle_asking_price_usd": 290695,
+      "middle_asking_price_usd": 294118,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 1800,
       "url": "https://7realty.com/military-bases/robins-afb"
     },
     {
       "installation_name": "Naval Submarine Base Kings Bay",
       "metro_area": "St. Marys & Brunswick, GA",
-      "homes_within_35_miles": 463,
+      "homes_within_35_miles": 495,
       "lowest_asking_price_usd": 179990,
-      "middle_asking_price_usd": 348985,
+      "middle_asking_price_usd": 351990,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 2133,
       "url": "https://7realty.com/military-bases/kings-bay"
     },
     {
       "installation_name": "Fort Eisenhower",
       "metro_area": "Augusta, GA",
-      "homes_within_35_miles": 118,
+      "homes_within_35_miles": 151,
       "lowest_asking_price_usd": 199000,
-      "middle_asking_price_usd": 275115,
+      "middle_asking_price_usd": 320750,
       "dod_2026_e5_with_dependents_bah_monthly_usd": 1890,
       "url": "https://7realty.com/military-bases/fort-eisenhower"
     }
@@ -1418,7 +1898,7 @@
       "market_name": "Sarasota & Bradenton, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2537,
       "annual_12mo_rent_outlay_usd": 30444,
-      "new_homes_for_sale": 1496,
+      "new_homes_for_sale": 1525,
       "lowest_asking_price_usd": 245000,
       "homes_under_300k": 114,
       "url": "https://7realty.com/sarasota"
@@ -1427,43 +1907,52 @@
       "market_name": "Orlando, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2476,
       "annual_12mo_rent_outlay_usd": 29712,
-      "new_homes_for_sale": 1307,
+      "new_homes_for_sale": 1348,
       "lowest_asking_price_usd": 228499,
-      "homes_under_300k": 96,
+      "homes_under_300k": 98,
       "url": "https://7realty.com/orlando"
     },
     {
       "market_name": "Tampa Bay, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2527,
       "annual_12mo_rent_outlay_usd": 30324,
-      "new_homes_for_sale": 1195,
+      "new_homes_for_sale": 1222,
       "lowest_asking_price_usd": 202990,
-      "homes_under_300k": 129,
+      "homes_under_300k": 134,
       "url": "https://7realty.com/tampa"
-    },
-    {
-      "market_name": "Jacksonville, FL",
-      "hud_fy2026_3br_fmr_monthly_usd": 2043,
-      "annual_12mo_rent_outlay_usd": 24516,
-      "new_homes_for_sale": 794,
-      "lowest_asking_price_usd": 179990,
-      "homes_under_300k": 161,
-      "url": "https://7realty.com/jacksonville"
     },
     {
       "market_name": "Atlanta East, GA",
       "hud_fy2026_3br_fmr_monthly_usd": 2182,
       "annual_12mo_rent_outlay_usd": 26184,
-      "new_homes_for_sale": 747,
+      "new_homes_for_sale": 977,
       "lowest_asking_price_usd": 259990,
-      "homes_under_300k": 29,
+      "homes_under_300k": 77,
       "url": "https://7realty.com/atlanta-east"
+    },
+    {
+      "market_name": "Jacksonville, FL",
+      "hud_fy2026_3br_fmr_monthly_usd": 2043,
+      "annual_12mo_rent_outlay_usd": 24516,
+      "new_homes_for_sale": 861,
+      "lowest_asking_price_usd": 179990,
+      "homes_under_300k": 161,
+      "url": "https://7realty.com/jacksonville"
+    },
+    {
+      "market_name": "Atlanta North, GA",
+      "hud_fy2026_3br_fmr_monthly_usd": 2182,
+      "annual_12mo_rent_outlay_usd": 26184,
+      "new_homes_for_sale": 796,
+      "lowest_asking_price_usd": 219900,
+      "homes_under_300k": 45,
+      "url": "https://7realty.com/atlanta-north"
     },
     {
       "market_name": "Port St. Lucie, Jupiter & Fort Pierce, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2421,
       "annual_12mo_rent_outlay_usd": 29052,
-      "new_homes_for_sale": 720,
+      "new_homes_for_sale": 753,
       "lowest_asking_price_usd": 219990,
       "homes_under_300k": 32,
       "url": "https://7realty.com/port-st-lucie"
@@ -1472,70 +1961,79 @@
       "market_name": "Fort Myers & Southwest Florida, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2560,
       "annual_12mo_rent_outlay_usd": 30720,
-      "new_homes_for_sale": 641,
+      "new_homes_for_sale": 651,
       "lowest_asking_price_usd": 156989,
       "homes_under_300k": 161,
       "url": "https://7realty.com/fort-myers"
     },
     {
-      "market_name": "Atlanta North, GA",
-      "hud_fy2026_3br_fmr_monthly_usd": 2182,
-      "annual_12mo_rent_outlay_usd": 26184,
-      "new_homes_for_sale": 621,
-      "lowest_asking_price_usd": 219900,
-      "homes_under_300k": 44,
-      "url": "https://7realty.com/atlanta-north"
-    },
-    {
-      "market_name": "Lakeland & Polk County, FL",
-      "hud_fy2026_3br_fmr_monthly_usd": 2023,
-      "annual_12mo_rent_outlay_usd": 24276,
-      "new_homes_for_sale": 492,
-      "lowest_asking_price_usd": 199990,
-      "homes_under_300k": 127,
-      "url": "https://7realty.com/lakeland"
-    },
-    {
-      "market_name": "Palm Bay, FL",
-      "hud_fy2026_3br_fmr_monthly_usd": 2330,
-      "annual_12mo_rent_outlay_usd": 27960,
-      "new_homes_for_sale": 438,
-      "lowest_asking_price_usd": 247755,
-      "homes_under_300k": 43,
-      "url": "https://7realty.com/palm-bay"
-    },
-    {
       "market_name": "Athens & Northeast Georgia, GA",
       "hud_fy2026_3br_fmr_monthly_usd": 1734,
       "annual_12mo_rent_outlay_usd": 20808,
-      "new_homes_for_sale": 395,
+      "new_homes_for_sale": 616,
       "lowest_asking_price_usd": 234888,
-      "homes_under_300k": 29,
+      "homes_under_300k": 40,
       "url": "https://7realty.com/athens"
-    },
-    {
-      "market_name": "Pensacola, FL",
-      "hud_fy2026_3br_fmr_monthly_usd": 1952,
-      "annual_12mo_rent_outlay_usd": 23424,
-      "new_homes_for_sale": 393,
-      "lowest_asking_price_usd": 238900,
-      "homes_under_300k": 83,
-      "url": "https://7realty.com/pensacola"
     },
     {
       "market_name": "Atlanta South, GA",
       "hud_fy2026_3br_fmr_monthly_usd": 2182,
       "annual_12mo_rent_outlay_usd": 26184,
-      "new_homes_for_sale": 381,
+      "new_homes_for_sale": 527,
       "lowest_asking_price_usd": 240490,
-      "homes_under_300k": 66,
+      "homes_under_300k": 85,
       "url": "https://7realty.com/atlanta-south"
+    },
+    {
+      "market_name": "Lakeland & Polk County, FL",
+      "hud_fy2026_3br_fmr_monthly_usd": 2023,
+      "annual_12mo_rent_outlay_usd": 24276,
+      "new_homes_for_sale": 513,
+      "lowest_asking_price_usd": 199990,
+      "homes_under_300k": 129,
+      "url": "https://7realty.com/lakeland"
+    },
+    {
+      "market_name": "Savannah & The Coast, GA",
+      "hud_fy2026_3br_fmr_monthly_usd": 2235,
+      "annual_12mo_rent_outlay_usd": 26820,
+      "new_homes_for_sale": 475,
+      "lowest_asking_price_usd": 208266,
+      "homes_under_300k": 158,
+      "url": "https://7realty.com/savannah"
+    },
+    {
+      "market_name": "Palm Bay, FL",
+      "hud_fy2026_3br_fmr_monthly_usd": 2330,
+      "annual_12mo_rent_outlay_usd": 27960,
+      "new_homes_for_sale": 458,
+      "lowest_asking_price_usd": 247755,
+      "homes_under_300k": 43,
+      "url": "https://7realty.com/palm-bay"
+    },
+    {
+      "market_name": "Pensacola, FL",
+      "hud_fy2026_3br_fmr_monthly_usd": 1952,
+      "annual_12mo_rent_outlay_usd": 23424,
+      "new_homes_for_sale": 437,
+      "lowest_asking_price_usd": 238900,
+      "homes_under_300k": 86,
+      "url": "https://7realty.com/pensacola"
+    },
+    {
+      "market_name": "Atlanta West, GA",
+      "hud_fy2026_3br_fmr_monthly_usd": 2182,
+      "annual_12mo_rent_outlay_usd": 26184,
+      "new_homes_for_sale": 337,
+      "lowest_asking_price_usd": 224900,
+      "homes_under_300k": 78,
+      "url": "https://7realty.com/atlanta-west"
     },
     {
       "market_name": "Panama City & 30A, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2169,
       "annual_12mo_rent_outlay_usd": 26028,
-      "new_homes_for_sale": 326,
+      "new_homes_for_sale": 333,
       "lowest_asking_price_usd": 171888,
       "homes_under_300k": 116,
       "url": "https://7realty.com/panama-city"
@@ -1544,34 +2042,16 @@
       "market_name": "Ocala, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 1772,
       "annual_12mo_rent_outlay_usd": 21264,
-      "new_homes_for_sale": 287,
+      "new_homes_for_sale": 301,
       "lowest_asking_price_usd": 194390,
-      "homes_under_300k": 74,
+      "homes_under_300k": 76,
       "url": "https://7realty.com/ocala"
-    },
-    {
-      "market_name": "Savannah & The Coast, GA",
-      "hud_fy2026_3br_fmr_monthly_usd": 2235,
-      "annual_12mo_rent_outlay_usd": 26820,
-      "new_homes_for_sale": 286,
-      "lowest_asking_price_usd": 208266,
-      "homes_under_300k": 106,
-      "url": "https://7realty.com/savannah"
-    },
-    {
-      "market_name": "Atlanta West, GA",
-      "hud_fy2026_3br_fmr_monthly_usd": 2182,
-      "annual_12mo_rent_outlay_usd": 26184,
-      "new_homes_for_sale": 268,
-      "lowest_asking_price_usd": 224900,
-      "homes_under_300k": 64,
-      "url": "https://7realty.com/atlanta-west"
     },
     {
       "market_name": "Daytona & Volusia, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2241,
       "annual_12mo_rent_outlay_usd": 26892,
-      "new_homes_for_sale": 232,
+      "new_homes_for_sale": 238,
       "lowest_asking_price_usd": 249994,
       "homes_under_300k": 49,
       "url": "https://7realty.com/daytona"
@@ -1580,19 +2060,37 @@
       "market_name": "West Palm Beach, FL",
       "hud_fy2026_3br_fmr_monthly_usd": 2920,
       "annual_12mo_rent_outlay_usd": 35040,
-      "new_homes_for_sale": 227,
+      "new_homes_for_sale": 234,
       "lowest_asking_price_usd": 426800,
       "homes_under_300k": 0,
       "url": "https://7realty.com/west-palm-beach"
     },
     {
+      "market_name": "Brunswick & The Golden Isles, GA",
+      "hud_fy2026_3br_fmr_monthly_usd": 1550,
+      "annual_12mo_rent_outlay_usd": 18600,
+      "new_homes_for_sale": 195,
+      "lowest_asking_price_usd": 235990,
+      "homes_under_300k": 58,
+      "url": "https://7realty.com/brunswick"
+    },
+    {
       "market_name": "Macon & Warner Robins, GA",
       "hud_fy2026_3br_fmr_monthly_usd": 1567,
       "annual_12mo_rent_outlay_usd": 18804,
-      "new_homes_for_sale": 147,
+      "new_homes_for_sale": 183,
       "lowest_asking_price_usd": 199888,
-      "homes_under_300k": 96,
+      "homes_under_300k": 111,
       "url": "https://7realty.com/macon"
+    },
+    {
+      "market_name": "Augusta, GA",
+      "hud_fy2026_3br_fmr_monthly_usd": 1627,
+      "annual_12mo_rent_outlay_usd": 19524,
+      "new_homes_for_sale": 151,
+      "lowest_asking_price_usd": 199000,
+      "homes_under_300k": 67,
+      "url": "https://7realty.com/augusta"
     },
     {
       "market_name": "Miami Area, FL",
@@ -1602,24 +2100,6 @@
       "lowest_asking_price_usd": 332790,
       "homes_under_300k": 0,
       "url": "https://7realty.com/miami"
-    },
-    {
-      "market_name": "Brunswick & The Golden Isles, GA",
-      "hud_fy2026_3br_fmr_monthly_usd": 1550,
-      "annual_12mo_rent_outlay_usd": 18600,
-      "new_homes_for_sale": 126,
-      "lowest_asking_price_usd": 235990,
-      "homes_under_300k": 27,
-      "url": "https://7realty.com/brunswick"
-    },
-    {
-      "market_name": "Augusta, GA",
-      "hud_fy2026_3br_fmr_monthly_usd": 1627,
-      "annual_12mo_rent_outlay_usd": 19524,
-      "new_homes_for_sale": 118,
-      "lowest_asking_price_usd": 199000,
-      "homes_under_300k": 67,
-      "url": "https://7realty.com/augusta"
     },
     {
       "market_name": "Gainesville, FL",
@@ -1643,7 +2123,7 @@
       "market_name": "Dalton & Northwest Georgia, GA",
       "hud_fy2026_3br_fmr_monthly_usd": 1461,
       "annual_12mo_rent_outlay_usd": 17532,
-      "new_homes_for_sale": 38,
+      "new_homes_for_sale": 51,
       "lowest_asking_price_usd": 229888,
       "homes_under_300k": 27,
       "url": "https://7realty.com/dalton"
@@ -1724,7 +2204,7 @@
       "smallest_sqft": 1418,
       "largest_sqft": 1468,
       "lowest_asking_price_usd": 199990,
-      "homes_for_sale": 69,
+      "homes_for_sale": 70,
       "communities": 13,
       "url": "https://7realty.com/builders/dr-horton/plans/pearson"
     },
@@ -1778,7 +2258,7 @@
     },
     {
       "builder_name": "D.R. Horton",
-      "floor_plan": "Pearson Interior Unit",
+      "floor_plan": "Pearson - Interior Unit",
       "bedrooms": "3",
       "baths": "2.5",
       "smallest_sqft": 1458,
@@ -2162,18 +2642,6 @@
     },
     {
       "builder_name": "D.R. Horton",
-      "floor_plan": "Embry",
-      "bedrooms": "5",
-      "baths": "3.5",
-      "smallest_sqft": 2890,
-      "largest_sqft": 2995,
-      "lowest_asking_price_usd": 359900,
-      "homes_for_sale": 12,
-      "communities": 18,
-      "url": "https://7realty.com/builders/dr-horton/plans/embry"
-    },
-    {
-      "builder_name": "D.R. Horton",
       "floor_plan": "Hawthorne",
       "bedrooms": "4",
       "baths": "3",
@@ -2222,15 +2690,15 @@
     },
     {
       "builder_name": "D.R. Horton",
-      "floor_plan": "Creekside",
+      "floor_plan": "Embry",
       "bedrooms": "5",
-      "baths": "3",
-      "smallest_sqft": 2043,
-      "largest_sqft": 2107,
-      "lowest_asking_price_usd": 315900,
+      "baths": "3.5",
+      "smallest_sqft": 2890,
+      "largest_sqft": 2995,
+      "lowest_asking_price_usd": 364900,
       "homes_for_sale": 11,
-      "communities": 16,
-      "url": "https://7realty.com/builders/dr-horton/plans/creekside"
+      "communities": 18,
+      "url": "https://7realty.com/builders/dr-horton/plans/embry"
     },
     {
       "builder_name": "D.R. Horton",
@@ -2255,6 +2723,18 @@
       "homes_for_sale": 11,
       "communities": 8,
       "url": "https://7realty.com/builders/dr-horton/plans/shelby"
+    },
+    {
+      "builder_name": "D.R. Horton",
+      "floor_plan": "Creekside",
+      "bedrooms": "5",
+      "baths": "3",
+      "smallest_sqft": 2043,
+      "largest_sqft": 2107,
+      "lowest_asking_price_usd": 319900,
+      "homes_for_sale": 10,
+      "communities": 16,
+      "url": "https://7realty.com/builders/dr-horton/plans/creekside"
     },
     {
       "builder_name": "D.R. Horton",
@@ -2462,7 +2942,7 @@
     },
     {
       "builder_name": "D.R. Horton",
-      "floor_plan": "McKenzie",
+      "floor_plan": "Mckenzie",
       "bedrooms": "5",
       "baths": "3",
       "smallest_sqft": 3010,
@@ -2570,6 +3050,18 @@
     },
     {
       "builder_name": "Lennar",
+      "floor_plan": "Hendrix",
+      "bedrooms": "4",
+      "baths": "3",
+      "smallest_sqft": 2142,
+      "largest_sqft": 2207,
+      "lowest_asking_price_usd": 317999,
+      "homes_for_sale": 19,
+      "communities": 26,
+      "url": "https://7realty.com/builders/lennar/plans/hendrix"
+    },
+    {
+      "builder_name": "Lennar",
       "floor_plan": "Mccartney",
       "bedrooms": "4",
       "baths": "3",
@@ -2579,18 +3071,6 @@
       "homes_for_sale": 19,
       "communities": 25,
       "url": "https://7realty.com/builders/lennar/plans/mccartney"
-    },
-    {
-      "builder_name": "Lennar",
-      "floor_plan": "Hendrix",
-      "bedrooms": "4",
-      "baths": "3",
-      "smallest_sqft": 2142,
-      "largest_sqft": 2207,
-      "lowest_asking_price_usd": 317999,
-      "homes_for_sale": 18,
-      "communities": 26,
-      "url": "https://7realty.com/builders/lennar/plans/hendrix"
     },
     {
       "builder_name": "Lennar",
@@ -2786,6 +3266,18 @@
     },
     {
       "builder_name": "Lennar",
+      "floor_plan": "Summit",
+      "bedrooms": "3–6",
+      "baths": "2–3",
+      "smallest_sqft": 1423,
+      "largest_sqft": 2950,
+      "lowest_asking_price_usd": 213990,
+      "homes_for_sale": 10,
+      "communities": 15,
+      "url": "https://7realty.com/builders/lennar/plans/summit"
+    },
+    {
+      "builder_name": "Lennar",
       "floor_plan": "Celeste II",
       "bedrooms": "4",
       "baths": "2",
@@ -2819,18 +3311,6 @@
       "homes_for_sale": 10,
       "communities": 9,
       "url": "https://7realty.com/builders/lennar/plans/columbus-ii"
-    },
-    {
-      "builder_name": "Lennar",
-      "floor_plan": "Summit",
-      "bedrooms": "3–6",
-      "baths": "2–3",
-      "smallest_sqft": 1423,
-      "largest_sqft": 2950,
-      "lowest_asking_price_usd": 213990,
-      "homes_for_sale": 9,
-      "communities": 15,
-      "url": "https://7realty.com/builders/lennar/plans/summit"
     },
     {
       "builder_name": "Lennar",
@@ -4670,18 +5150,6 @@
     },
     {
       "builder_name": "Taylor Morrison",
-      "floor_plan": "Pallazio",
-      "bedrooms": "3",
-      "baths": "3",
-      "smallest_sqft": 3004,
-      "largest_sqft": 3025,
-      "lowest_asking_price_usd": 745519,
-      "homes_for_sale": 5,
-      "communities": 10,
-      "url": "https://7realty.com/builders/taylor-morrison/plans/pallazio"
-    },
-    {
-      "builder_name": "Taylor Morrison",
       "floor_plan": "Florence",
       "bedrooms": "3",
       "baths": "3",
@@ -4787,6 +5255,18 @@
       "homes_for_sale": 4,
       "communities": 10,
       "url": "https://7realty.com/builders/taylor-morrison/plans/montauk"
+    },
+    {
+      "builder_name": "Taylor Morrison",
+      "floor_plan": "Pallazio",
+      "bedrooms": "3",
+      "baths": "3",
+      "smallest_sqft": 3004,
+      "largest_sqft": 3025,
+      "lowest_asking_price_usd": 745519,
+      "homes_for_sale": 4,
+      "communities": 10,
+      "url": "https://7realty.com/builders/taylor-morrison/plans/pallazio"
     },
     {
       "builder_name": "Taylor Morrison",
@@ -7115,6 +7595,42 @@
       "homes_for_sale": 2,
       "communities": 10,
       "url": "https://7realty.com/builders/southern-homes/plans/cambridge"
+    },
+    {
+      "builder_name": "Richmond American Homes",
+      "floor_plan": "Slate",
+      "bedrooms": "4",
+      "baths": "3",
+      "smallest_sqft": 2070,
+      "largest_sqft": 2080,
+      "lowest_asking_price_usd": 319999,
+      "homes_for_sale": 13,
+      "communities": 9,
+      "url": "https://7realty.com/builders/richmond-american-homes/plans/slate"
+    },
+    {
+      "builder_name": "Richmond American Homes",
+      "floor_plan": "Lynwood",
+      "bedrooms": "4",
+      "baths": "2.5–3",
+      "smallest_sqft": 2110,
+      "largest_sqft": 2130,
+      "lowest_asking_price_usd": 299999,
+      "homes_for_sale": 13,
+      "communities": 8,
+      "url": "https://7realty.com/builders/richmond-american-homes/plans/lynwood"
+    },
+    {
+      "builder_name": "Richmond American Homes",
+      "floor_plan": "Ammolite",
+      "bedrooms": "4–5",
+      "baths": "3–3.5",
+      "smallest_sqft": 3030,
+      "largest_sqft": 3037,
+      "lowest_asking_price_usd": 359999,
+      "homes_for_sale": 12,
+      "communities": 10,
+      "url": "https://7realty.com/builders/richmond-american-homes/plans/ammolite"
     }
   ],
   "cddFees": [

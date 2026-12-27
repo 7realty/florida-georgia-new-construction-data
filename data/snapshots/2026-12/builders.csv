@@ -1,14 +1,14 @@
 builder_name,communities,homes_for_sale,metro_areas,lowest_asking_price_usd,highest_asking_price_usd,price_range_text,url
-Lennar,466,1453,24,156989,3363215,"$156,989 to $3,363,215",https://7realty.com/builders/lennar/homes
-D.R. Horton,438,2780,28,199990,1649900,"$199,990 to $1,649,900",https://7realty.com/builders/dr-horton/homes
+Lennar,466,1455,24,156989,3363215,"$156,989 to $3,363,215",https://7realty.com/builders/lennar/homes
+D.R. Horton,438,2779,28,199990,1649900,"$199,990 to $1,649,900",https://7realty.com/builders/dr-horton/homes
 Pulte,176,756,20,253390,1974830,"$253,390 to $1,974,830",https://7realty.com/builders/pulte/homes
-Dream Finders Homes,131,667,15,179990,2419000,"$179,990 to $2,419,000",https://7realty.com/builders/dream-finders-homes/homes
+Dream Finders Homes,131,666,15,179990,2419000,"$179,990 to $2,419,000",https://7realty.com/builders/dream-finders-homes/homes
 Toll Brothers,122,411,14,324000,4583900,"$324,000 to $4,583,900",https://7realty.com/builders/toll-brothers/homes
 Adams Homes,110,790,20,232400,707937,"$232,400 to $707,937",https://7realty.com/builders/adams-homes/homes
 Century Communities,99,486,21,171888,1562215,"$171,888 to $1,562,215",https://7realty.com/builders/century-communities/homes
 David Weekley Homes,98,319,12,249995,1828268,"$249,995 to $1,828,268",https://7realty.com/builders/david-weekley-homes/homes
 Meritage Homes,96,535,14,232990,669260,"$232,990 to $669,260",https://7realty.com/builders/meritage-homes/homes
-Taylor Morrison,86,453,14,235000,1533792,"$235,000 to $1,533,792",https://7realty.com/builders/taylor-morrison/homes
+Taylor Morrison,86,452,14,235000,1533792,"$235,000 to $1,533,792",https://7realty.com/builders/taylor-morrison/homes
 Ryan Homes,72,83,17,226990,699990,"$226,990 to $699,990",https://7realty.com/builders/ryan-homes/homes
 DRB Homes,67,207,11,274990,938243,"$274,990 to $938,243",https://7realty.com/builders/drb-homes/homes
 Maronda Homes,65,373,12,249900,1299900,"$249,900 to $1,299,900",https://7realty.com/builders/maronda-homes/homes
@@ -19,7 +19,9 @@ M/I Homes,45,484,5,279990,2099990,"$279,990 to $2,099,990",https://7realty.com/b
 LGI Homes,45,0,14,223900,959900,"$223,900 to $959,900",https://7realty.com/builders/lgi-homes/homes
 Holiday Builders,40,612,11,219990,689538,"$219,990 to $689,538",https://7realty.com/builders/holiday-builders/homes
 Stanley Martin Homes,38,208,11,224900,554990,"$224,900 to $554,990",https://7realty.com/builders/stanley-martin-homes/homes
+Trademark Quality Homes,38,31,3,367914,769914,"$367,914 to $769,914",https://7realty.com/builders/trademark-quality-homes/homes
 Highland Homes,34,166,6,229900,511205,"$229,900 to $511,205",https://7realty.com/builders/highland-homes/homes
+Richmond American Homes,32,147,7,279999,679999,"$279,999 to $679,999",https://7realty.com/builders/richmond-american-homes/homes
 Ashton Woods,29,76,11,279900,989900,"$279,900 to $989,900",https://7realty.com/builders/ashton-woods/homes
 Starlight Homes,26,189,12,219900,479740,"$219,900 to $479,740",https://7realty.com/builders/starlight-homes/homes
 Traton Homes,24,78,6,279900,1700000,"$279,900 to $1,700,000",https://7realty.com/builders/traton-homes/homes
@@ -30,52 +32,98 @@ The Providence Group,18,119,3,434300,1884940,"$434,300 to $1,884,940",https://7r
 Valor Communities,18,97,4,282231,909850,"$282,231 to $909,850",https://7realty.com/builders/valor-communities/homes
 Perry Homes,17,136,7,457900,2914900,"$457,900 to $2,914,900",https://7realty.com/builders/perry-homes/homes
 Casa Fresca Homes,17,119,3,228499,589990,"$228,499 to $589,990",https://7realty.com/builders/casa-fresca-homes/homes
+Peachtree Building Group,17,84,6,259990,1399990,"$259,990 to $1,399,990",https://7realty.com/builders/peachtree-building-group/homes
 DSLD Homes,16,97,2,297770,1014437,"$297,770 to $1,014,437",https://7realty.com/builders/dsld-homes/homes
+Chafin Communities,16,92,3,289990,678688,"$289,990 to $678,688",https://7realty.com/builders/chafin-communities/homes
 Fischer Homes,16,73,5,279990,1079995,"$279,990 to $1,079,995",https://7realty.com/builders/fischer-homes/homes
 Park Square Homes,16,45,7,286990,1174310,"$286,990 to $1,174,310",https://7realty.com/builders/park-square-homes/homes
 Davidson Homes,15,42,4,289900,749990,"$289,900 to $749,990",https://7realty.com/builders/davidson-homes/homes
 Kerley Family Homes,14,45,2,254990,959900,"$254,990 to $959,900",https://7realty.com/builders/kerley-family-homes/homes
 Southern Homes,14,32,1,223270,508900,"$223,270 to $508,900",https://7realty.com/builders/southern-homes/homes
-Neal Communities,13,166,2,299990,1534990,"$299,990 to $1,534,990",https://7realty.com/builders/neal-communities/homes
+Neal Communities,13,165,2,299990,1534990,"$299,990 to $1,534,990",https://7realty.com/builders/neal-communities/homes
 GL Homes,13,162,4,381900,3529900,"$381,900 to $3,529,900",https://7realty.com/builders/gl-homes/homes
+Landmark 24 Homes,13,108,2,310705,682925,"$310,705 to $682,925",https://7realty.com/builders/landmark-24-homes/homes
+McKinley Homes,13,105,3,272900,658232,"$272,900 to $658,232",https://7realty.com/builders/mckinley-homes/homes
 Rockhaven Homes,13,72,4,259990,651990,"$259,990 to $651,990",https://7realty.com/builders/rockhaven-homes/homes
+Hughston Homes,13,50,3,249900,614900,"$249,900 to $614,900",https://7realty.com/builders/hughston-homes/homes
 Smith Family Homes,13,46,2,269740,599900,"$269,740 to $599,900",https://7realty.com/builders/smith-family-homes/homes
 Reliant Homes,12,79,2,386661,872569,"$386,661 to $872,569",https://7realty.com/builders/reliant-homes/homes
 GHO Homes,12,35,1,457099,3295000,"$457,099 to $3,295,000",https://7realty.com/builders/gho-homes/homes
+CJL Homes,12,26,1,246300,405000,"$246,300 to $405,000",https://7realty.com/builders/cjl-homes/homes
 Trinity Family Builders,11,62,4,269999,675219,"$269,999 to $675,219",https://7realty.com/builders/trinity-family-builders/homes
 Centex,10,32,6,294990,482990,"$294,990 to $482,990",https://7realty.com/builders/centex/homes
 Drees Homes,10,30,1,229990,924990,"$229,990 to $924,990",https://7realty.com/builders/drees-homes/homes
 Medallion Home,10,23,1,424990,6295990,"$424,990 to $6,295,990",https://7realty.com/builders/medallion-home/homes
+Direct Residential Communities,9,59,3,269900,417100,"$269,900 to $417,100",https://7realty.com/builders/direct-residential-communities/homes
+Piedmont Residential,9,58,4,269900,496040,"$269,900 to $496,040",https://7realty.com/builders/piedmont-residential/homes
+Empire Homes,9,37,2,299900,1128215,"$299,900 to $1,128,215",https://7realty.com/builders/empire-homes/homes
 William Ryan Homes,9,23,3,299990,849990,"$299,990 to $849,990",https://7realty.com/builders/william-ryan-homes/homes
+Jeff Lindsey Communities,9,12,1,674900,1129900,"$674,900 to $1,129,900",https://7realty.com/builders/jeff-lindsey-communities/homes
 Christopher Alan Homes,8,93,5,259900,529990,"$259,900 to $529,990",https://7realty.com/builders/christopher-alan-homes/homes
+RTS Homes,8,67,2,246900,374975,"$246,900 to $374,975",https://7realty.com/builders/rts-homes/homes
 Summit Homes Florida,8,65,4,299900,599900,"$299,900 to $599,900",https://7realty.com/builders/summit-homes-florida/homes
+Artisan Built Communities,8,21,2,309950,692225,"$309,950 to $692,225",https://7realty.com/builders/artisan-built-communities/homes
+Riverside Homes,8,17,1,599900,1225900,"$599,900 to $1,225,900",https://7realty.com/builders/riverside-homes/homes
 Jones Homes USA,8,12,2,370000,719450,"$370,000 to $719,450",https://7realty.com/builders/jones-homes-usa/homes
 Estela Living,7,92,2,297900,492400,"$297,900 to $492,400",https://7realty.com/builders/estela-living/homes
+Dryden Homes,7,52,2,229900,541900,"$229,900 to $541,900",https://7realty.com/builders/dryden-homes/homes
+My Home Communities,7,47,3,279700,549900,"$279,700 to $549,900",https://7realty.com/builders/my-home-communities/homes
+Eastwood Homes,7,35,3,369900,699900,"$369,900 to $699,900",https://7realty.com/builders/eastwood-homes/homes
+Rocklyn Homes,7,32,4,243900,379900,"$243,900 to $379,900",https://7realty.com/builders/rocklyn-homes/homes
+D. Erickson Homes,7,30,1,250871,425331,"$250,871 to $425,331",https://7realty.com/builders/d-erickson-homes/homes
 Cardel Homes,7,28,3,384990,774986,"$384,990 to $774,986",https://7realty.com/builders/cardel-homes/homes
+JW Collection,7,26,2,399900,1579900,"$399,900 to $1,579,900",https://7realty.com/builders/jw-collection/homes
+Keystone Homes,7,24,2,244900,364900,"$244,900 to $364,900",https://7realty.com/builders/keystone-homes/homes
 Epcon Communities,7,14,3,575423,1256595,"$575,423 to $1,256,595",https://7realty.com/builders/epcon-communities/homes
 Ashley Homes,7,6,1,579990,1063990,"$579,990 to $1,063,990",https://7realty.com/builders/ashley-homes/homes
 Homes by Deltona,6,96,3,265698,389900,"$265,698 to $389,900",https://7realty.com/builders/homes-by-deltona/homes
 Mungo Homes,6,56,2,229900,529900,"$229,900 to $529,900",https://7realty.com/builders/mungo-homes/homes
+Venture Communities,6,35,3,259900,620900,"$259,900 to $620,900",https://7realty.com/builders/venture-communities/homes
+FD Builds,6,26,1,254900,799990,"$254,900 to $799,990",https://7realty.com/builders/fd-builds/homes
 Hartizen Homes,6,20,3,259999,589490,"$259,999 to $589,490",https://7realty.com/builders/hartizen-homes/homes
 Ivey Homes,5,50,2,210000,474900,"$210,000 to $474,900",https://7realty.com/builders/ivey-homes/homes
 SeaGate Homes,5,30,2,344900,1065900,"$344,900 to $1,065,900",https://7realty.com/builders/seagate-homes/homes
+LUIH Luxury Homes,5,29,2,1539000,3800000,"$1,539,000 to $3,800,000",https://7realty.com/builders/luih-luxury-homes/homes
+KM Homes,5,26,3,326486,1054779,"$326,486 to $1,054,779",https://7realty.com/builders/km-homes/homes
+Windsong Properties,5,23,2,308730,1198827,"$308,730 to $1,198,827",https://7realty.com/builders/windsong-properties/homes
+UnionMain Homes,5,21,3,265000,749000,"$265,000 to $749,000",https://7realty.com/builders/unionmain-homes/homes
+Peachtree Residential,5,16,1,599900,1250000,"$599,900 to $1,250,000",https://7realty.com/builders/peachtree-residential/homes
 Coaston Homes,4,113,1,261990,449990,"$261,990 to $449,990",https://7realty.com/builders
+Stock Development,4,24,2,1857785,6995000,"$1,857,785 to $6,995,000",https://7realty.com/builders
 RockWell Homes,4,18,1,324000,840000,"$324,000 to $840,000",https://7realty.com/builders
+Spire Homes,4,17,2,475000,740000,"$475,000 to $740,000",https://7realty.com/builders
+First Choice Home Builders,4,16,1,429900,799900,"$429,900 to $799,900",https://7realty.com/builders
+Mobley Homes Custom,4,14,1,1099000,4200000,"$1,099,000 to $4,200,000",https://7realty.com/builders
 Paran Homes,4,13,3,367900,620604,"$367,900 to $620,604",https://7realty.com/builders
+BC Stone Homes,4,12,2,299999,599999,"$299,999 to $599,999",https://7realty.com/builders
+Synergy Homes,4,12,3,420000,722900,"$420,000 to $722,900",https://7realty.com/builders
 Bluenest,4,11,1,478900,924900,"$478,900 to $924,900",https://7realty.com/builders
+O'Dwyer Homes,4,10,3,499900,1121900,"$499,900 to $1,121,900",https://7realty.com/builders
 Ernest Homes,4,8,1,229000,499900,"$229,000 to $499,900",https://7realty.com/builders
+Providence Homes,3,29,1,369900,1049900,"$369,900 to $1,049,900",https://7realty.com/builders
 SimplyDwell Homes,3,26,1,289819,462238,"$289,819 to $462,238",https://7realty.com/builders
+Walker Anderson Homes,3,22,2,454900,623890,"$454,900 to $623,890",https://7realty.com/builders
 MasterCraft Builder Group,3,17,1,522900,1407900,"$522,900 to $1,407,900",https://7realty.com/builders
+Aspen Building Co,3,14,2,429990,669990,"$429,990 to $669,990",https://7realty.com/builders
+Stephen Elliott Homes,3,14,3,276990,369990,"$276,990 to $369,990",https://7realty.com/builders
+BluScape Homes,3,8,1,369900,1089000,"$369,900 to $1,089,000",https://7realty.com/builders
 Paytas Homes,3,7,1,459800,1499500,"$459,800 to $1,499,500",https://7realty.com/builders
 Building Valdosta,3,3,1,269000,559000,"$269,000 to $559,000",https://7realty.com/builders
 Colen Built Development,2,58,1,365000,733440,"$365,000 to $733,440",https://7realty.com/builders
 Domain Homes,2,41,1,399990,1347590,"$399,990 to $1,347,590",https://7realty.com/builders
+Akel Homes,2,30,2,389122,2103823,"$389,122 to $2,103,823",https://7realty.com/builders
 Craft Homes,2,19,1,459990,1125709,"$459,990 to $1,125,709",https://7realty.com/builders
+Beacon New Homes,2,15,1,242600,470000,"$242,600 to $470,000",https://7realty.com/builders
+Herbst Homes,2,14,1,444900,589900,"$444,900 to $589,900",https://7realty.com/builders
 McGuinn Homes,2,14,2,199000,239490,"$199,000 to $239,490",https://7realty.com/builders
 Brock Built,2,13,1,409900,899900,"$409,900 to $899,900",https://7realty.com/builders
+Pratt Home Builders,2,13,1,350000,469000,"$350,000 to $469,000",https://7realty.com/builders
 Harris Doyle Homes,2,12,1,420186,896718,"$420,186 to $896,718",https://7realty.com/builders
 Homes by Towne,2,12,1,474900,1479900,"$474,900 to $1,479,900",https://7realty.com/builders
 Tri Pointe Homes,2,5,1,509990,681472,"$509,990 to $681,472",https://7realty.com/builders
+Gibraltar Builders,1,20,1,349900,669900,"$349,900 to $669,900",https://7realty.com/builders
+GulfStar Homes,1,11,1,317500,350000,"$317,500 to $350,000",https://7realty.com/builders
+Minto Communities,1,7,1,374973,1842731,"$374,973 to $1,842,731",https://7realty.com/builders
 Shea Homes,1,7,1,293000,525000,"$293,000 to $525,000",https://7realty.com/builders
 Stone Martin Builders,1,5,1,441574,537924,"$441,574 to $537,924",https://7realty.com/builders
 Hunter Quinn Homes,1,3,1,399000,449900,"$399,000 to $449,900",https://7realty.com/builders

@@ -1,9 +1,9 @@
 # Florida & Georgia New Construction Housing Dataset (Open CSV & JSON)
 
-Open, machine-readable dataset of **active new-construction homes for sale across 28 Florida and Georgia metro markets and 80 home builders**, published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by **[7Realty](https://7realty.com/)** (Florida licensed real estate brokerage `CQ1075172`, Georgia firm license `83007`).
+Open, machine-readable dataset of **active new-construction homes for sale across 28 Florida and Georgia metro markets and 128 home builders**, published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by **[7Realty](https://7realty.com/)** (Florida licensed real estate brokerage `CQ1075172`, Georgia firm license `83007`).
 
-- **Snapshot date:** `2026-12-27` (`2026-12-27T09:40:00.791Z`)
-- **Active inventory tracked:** **14,728** new-construction homes for sale across **2,946** communities (**2,317** priced under $300,000)
+- **Snapshot date:** `2026-12-27` (`2026-12-27T16:43:01.500Z`)
+- **Active inventory tracked:** **16,364** new-construction homes for sale across **3,300** communities (**2,535** priced under $300,000)
 - **Primary live source & daily updates:** [7realty.com/new-construction-prices](https://7realty.com/new-construction-prices)
 - **Downloadable files:** [`dataset.json`](data/latest/dataset.json) · [`states.csv`](data/latest/states.csv) · [`markets.csv`](data/latest/markets.csv) · [`builders.csv`](data/latest/builders.csv) · [`no-hoa-markets.csv`](data/latest/no-hoa-markets.csv) · [`military-bases.csv`](data/latest/military-bases.csv) · [`rent-vs-buy.csv`](data/latest/rent-vs-buy.csv) · [`floor-plans.csv`](data/latest/floor-plans.csv) · [`cdd-fees.csv`](data/latest/cdd-fees.csv)
 - **Figures that do not change:** [`data/snapshots`](data/snapshots) keeps the same files for each month. A month's files are last written on its last day, so cite those when a figure has to stay put.
@@ -16,43 +16,43 @@ Full interactive report: **[Florida & Georgia New Construction Home Prices](http
 
 | State | Homes for sale | Communities | Starting asking price | Middle asking price | Homes under $300K | Middle $/sq ft |
 |---|---:|---:|---:|---:|---:|---:|
-| [Florida](https://7realty.com/florida) | 11,572 | 2,221 | $156,989 | $399,000 | 1,750 | $202 |
-| [Georgia](https://7realty.com/georgia) | 3,156 | 725 | $199,000 | $404,787 | 567 | $183 |
+| [Florida](https://7realty.com/florida) | 12,009 | 2,315 | $156,989 | $399,900 | 1,777 | $203 |
+| [Georgia](https://7realty.com/georgia) | 4,355 | 985 | $199,000 | $402,990 | 758 | $183 |
 
 ---
 
 ## 2. All 28 Florida & Georgia Metro Markets (`data/latest/markets.csv`)
 
-Each market is the map area on its own 7realty.com page, and its figures match that page and the [price report](https://7realty.com/new-construction-prices) table. The state totals above count every home in the state, including homes outside every market's map area, so these rows add up to 12,072 homes, not 14,728.
+Each market is the map area on its own 7realty.com page, and its figures match that page and the [price report](https://7realty.com/new-construction-prices) table. The state totals above count every home in the state, including homes outside every market's map area, so these rows add up to 13,579 homes, not 16,364.
 
 | Metro market | State | Homes for sale | Communities | Starting price | Under $300K | Middle $/sq ft |
 |---|---|---:|---:|---:|---:|---:|
-| [Sarasota & Bradenton](https://7realty.com/sarasota) | FL | 1,496 | 194 | $245,000 | 114 | $223 |
-| [Orlando](https://7realty.com/orlando) | FL | 1,307 | 251 | $228,499 | 96 | $219 |
-| [Tampa Bay](https://7realty.com/tampa) | FL | 1,195 | 199 | $202,990 | 129 | $197 |
-| [Jacksonville](https://7realty.com/jacksonville) | FL | 794 | 142 | $179,990 | 161 | $190 |
-| [Atlanta East](https://7realty.com/atlanta-east) | GA | 747 | 144 | $259,990 | 29 | $195 |
-| [Port St. Lucie, Jupiter & Fort Pierce](https://7realty.com/port-st-lucie) | FL | 720 | 87 | $219,990 | 32 | $250 |
-| [Fort Myers & Southwest Florida](https://7realty.com/fort-myers) | FL | 641 | 69 | $156,989 | 161 | $205 |
-| [Atlanta North](https://7realty.com/atlanta-north) | GA | 621 | 140 | $219,900 | 44 | $214 |
-| [Lakeland & Polk County](https://7realty.com/lakeland) | FL | 492 | 82 | $199,990 | 127 | $179 |
-| [Palm Bay](https://7realty.com/palm-bay) | FL | 438 | 42 | $247,755 | 43 | $191 |
-| [Athens & Northeast Georgia](https://7realty.com/athens) | GA | 395 | 68 | $234,888 | 29 | $187 |
-| [Pensacola](https://7realty.com/pensacola) | FL | 393 | 51 | $238,900 | 83 | $183 |
-| [Atlanta South](https://7realty.com/atlanta-south) | GA | 381 | 79 | $240,490 | 66 | $170 |
-| [Panama City & 30A](https://7realty.com/panama-city) | FL | 326 | 51 | $171,888 | 116 | $186 |
-| [Ocala](https://7realty.com/ocala) | FL | 287 | 41 | $194,390 | 74 | $179 |
-| [Savannah & The Coast](https://7realty.com/savannah) | GA | 286 | 37 | $208,266 | 106 | $178 |
-| [Atlanta West](https://7realty.com/atlanta-west) | GA | 268 | 57 | $224,900 | 64 | $171 |
-| [Daytona & Volusia](https://7realty.com/daytona) | FL | 232 | 45 | $249,994 | 49 | $199 |
-| [West Palm Beach](https://7realty.com/west-palm-beach) | FL | 227 | 33 | $426,800 | 0 | $389 |
-| [Macon & Warner Robins](https://7realty.com/macon) | GA | 147 | 25 | $199,888 | 96 | $150 |
+| [Sarasota & Bradenton](https://7realty.com/sarasota) | FL | 1,525 | 199 | $245,000 | 114 | $222 |
+| [Orlando](https://7realty.com/orlando) | FL | 1,348 | 258 | $228,499 | 98 | $220 |
+| [Tampa Bay](https://7realty.com/tampa) | FL | 1,222 | 206 | $202,990 | 134 | $198 |
+| [Atlanta East](https://7realty.com/atlanta-east) | GA | 977 | 185 | $259,990 | 77 | $195 |
+| [Jacksonville](https://7realty.com/jacksonville) | FL | 861 | 156 | $179,990 | 161 | $192 |
+| [Atlanta North](https://7realty.com/atlanta-north) | GA | 796 | 179 | $219,900 | 45 | $214 |
+| [Port St. Lucie, Jupiter & Fort Pierce](https://7realty.com/port-st-lucie) | FL | 753 | 89 | $219,990 | 32 | $253 |
+| [Fort Myers & Southwest Florida](https://7realty.com/fort-myers) | FL | 651 | 70 | $156,989 | 161 | $206 |
+| [Athens & Northeast Georgia](https://7realty.com/athens) | GA | 616 | 103 | $234,888 | 40 | $187 |
+| [Atlanta South](https://7realty.com/atlanta-south) | GA | 527 | 124 | $240,490 | 85 | $172 |
+| [Lakeland & Polk County](https://7realty.com/lakeland) | FL | 513 | 85 | $199,990 | 129 | $177 |
+| [Savannah & The Coast](https://7realty.com/savannah) | GA | 475 | 62 | $208,266 | 158 | $177 |
+| [Palm Bay](https://7realty.com/palm-bay) | FL | 458 | 43 | $247,755 | 43 | $191 |
+| [Pensacola](https://7realty.com/pensacola) | FL | 437 | 63 | $238,900 | 86 | $186 |
+| [Atlanta West](https://7realty.com/atlanta-west) | GA | 337 | 79 | $224,900 | 78 | $176 |
+| [Panama City & 30A](https://7realty.com/panama-city) | FL | 333 | 52 | $171,888 | 116 | $187 |
+| [Ocala](https://7realty.com/ocala) | FL | 301 | 44 | $194,390 | 76 | $179 |
+| [Daytona & Volusia](https://7realty.com/daytona) | FL | 238 | 46 | $249,994 | 49 | $198 |
+| [West Palm Beach](https://7realty.com/west-palm-beach) | FL | 234 | 36 | $426,800 | 0 | $389 |
+| [Brunswick & The Golden Isles](https://7realty.com/brunswick) | GA | 195 | 26 | $235,990 | 58 | $170 |
+| [Macon & Warner Robins](https://7realty.com/macon) | GA | 183 | 34 | $199,888 | 111 | $150 |
+| [Augusta](https://7realty.com/augusta) | GA | 151 | 25 | $199,000 | 67 | $159 |
 | [Miami Area](https://7realty.com/miami) | FL | 128 | 39 | $332,790 | 0 | $273 |
-| [Brunswick & The Golden Isles](https://7realty.com/brunswick) | GA | 126 | 18 | $235,990 | 27 | $178 |
-| [Augusta](https://7realty.com/augusta) | GA | 118 | 16 | $199,000 | 67 | $154 |
 | [Gainesville](https://7realty.com/gainesville) | FL | 116 | 22 | $173,990 | 36 | $177 |
 | [Tallahassee](https://7realty.com/tallahassee) | FL | 91 | 10 | $229,900 | 29 | $187 |
-| [Dalton & Northwest Georgia](https://7realty.com/dalton) | GA | 38 | 9 | $229,888 | 27 | $159 |
+| [Dalton & Northwest Georgia](https://7realty.com/dalton) | GA | 51 | 11 | $229,888 | 27 | $168 |
 | [Fort Lauderdale & Boca Raton](https://7realty.com/fort-lauderdale) | FL | 38 | 9 | $522,470 | 0 | $407 |
 | [Valdosta](https://7realty.com/valdosta) | GA | 24 | 6 | $239,900 | 12 | $164 |
 
@@ -84,20 +84,20 @@ Full interactive report: **[New Construction Homes With No HOA or CDD Fee](https
 
 ## 4. Top 25 Home Builders by Active Homes for Sale (`data/latest/builders.csv`)
 
-Full directory & head-to-head comparisons: **[All 80 Builders Compared](https://7realty.com/builders)** · **[Head-to-Head Builder Comparisons](https://7realty.com/builders/compare)** (e.g., [D.R. Horton vs. Lennar](https://7realty.com/builders/compare/dr-horton-vs-lennar), [Adams Homes vs. D.R. Horton](https://7realty.com/builders/compare/adams-homes-vs-dr-horton)).
+Full directory & head-to-head comparisons: **[All 128 Builders Compared](https://7realty.com/builders)** · **[Head-to-Head Builder Comparisons](https://7realty.com/builders/compare)** (e.g., [D.R. Horton vs. Lennar](https://7realty.com/builders/compare/dr-horton-vs-lennar), [Adams Homes vs. D.R. Horton](https://7realty.com/builders/compare/adams-homes-vs-dr-horton)).
 
 | Builder | Communities | Homes for sale | Metro areas | Published asking-price range |
 |---|---:|---:|---:|---|
-| [Lennar](https://7realty.com/builders/lennar/homes) | 466 | 1,453 | 24 | $156,989 to $3,363,215 |
-| [D.R. Horton](https://7realty.com/builders/dr-horton/homes) | 438 | 2,780 | 28 | $199,990 to $1,649,900 |
+| [Lennar](https://7realty.com/builders/lennar/homes) | 466 | 1,455 | 24 | $156,989 to $3,363,215 |
+| [D.R. Horton](https://7realty.com/builders/dr-horton/homes) | 438 | 2,779 | 28 | $199,990 to $1,649,900 |
 | [Pulte](https://7realty.com/builders/pulte/homes) | 176 | 756 | 20 | $253,390 to $1,974,830 |
-| [Dream Finders Homes](https://7realty.com/builders/dream-finders-homes/homes) | 131 | 667 | 15 | $179,990 to $2,419,000 |
+| [Dream Finders Homes](https://7realty.com/builders/dream-finders-homes/homes) | 131 | 666 | 15 | $179,990 to $2,419,000 |
 | [Toll Brothers](https://7realty.com/builders/toll-brothers/homes) | 122 | 411 | 14 | $324,000 to $4,583,900 |
 | [Adams Homes](https://7realty.com/builders/adams-homes/homes) | 110 | 790 | 20 | $232,400 to $707,937 |
 | [Century Communities](https://7realty.com/builders/century-communities/homes) | 99 | 486 | 21 | $171,888 to $1,562,215 |
 | [David Weekley Homes](https://7realty.com/builders/david-weekley-homes/homes) | 98 | 319 | 12 | $249,995 to $1,828,268 |
 | [Meritage Homes](https://7realty.com/builders/meritage-homes/homes) | 96 | 535 | 14 | $232,990 to $669,260 |
-| [Taylor Morrison](https://7realty.com/builders/taylor-morrison/homes) | 86 | 453 | 14 | $235,000 to $1,533,792 |
+| [Taylor Morrison](https://7realty.com/builders/taylor-morrison/homes) | 86 | 452 | 14 | $235,000 to $1,533,792 |
 | [Ryan Homes](https://7realty.com/builders/ryan-homes/homes) | 72 | 83 | 17 | $226,990 to $699,990 |
 | [DRB Homes](https://7realty.com/builders/drb-homes/homes) | 67 | 207 | 11 | $274,990 to $938,243 |
 | [Maronda Homes](https://7realty.com/builders/maronda-homes/homes) | 65 | 373 | 12 | $249,900 to $1,299,900 |
@@ -108,13 +108,13 @@ Full directory & head-to-head comparisons: **[All 80 Builders Compared](https://
 | [LGI Homes](https://7realty.com/builders/lgi-homes/homes) | 45 | 0 | 14 | $223,900 to $959,900 |
 | [Holiday Builders](https://7realty.com/builders/holiday-builders/homes) | 40 | 612 | 11 | $219,990 to $689,538 |
 | [Stanley Martin Homes](https://7realty.com/builders/stanley-martin-homes/homes) | 38 | 208 | 11 | $224,900 to $554,990 |
+| [Trademark Quality Homes](https://7realty.com/builders/trademark-quality-homes/homes) | 38 | 31 | 3 | $367,914 to $769,914 |
 | [Highland Homes](https://7realty.com/builders/highland-homes/homes) | 34 | 166 | 6 | $229,900 to $511,205 |
+| [Richmond American Homes](https://7realty.com/builders/richmond-american-homes/homes) | 32 | 147 | 7 | $279,999 to $679,999 |
 | [Ashton Woods](https://7realty.com/builders/ashton-woods/homes) | 29 | 76 | 11 | $279,900 to $989,900 |
 | [Starlight Homes](https://7realty.com/builders/starlight-homes/homes) | 26 | 189 | 12 | $219,900 to $479,740 |
-| [Traton Homes](https://7realty.com/builders/traton-homes/homes) | 24 | 78 | 6 | $279,900 to $1,700,000 |
-| [K. Hovnanian Homes](https://7realty.com/builders/k-hovnanian-homes/homes) | 23 | 120 | 8 | $249,990 to $1,349,990 |
 
-*(All 80 builders are included in [`data/latest/builders.csv`](data/latest/builders.csv).)*
+*(All 128 builders are included in [`data/latest/builders.csv`](data/latest/builders.csv).)*
 
 ---
 
@@ -124,18 +124,18 @@ Full PCS & VA-eligible base guides: **[New Construction Near Florida & Georgia M
 
 | Military installation | Area | New homes (<=35 mi) | Lowest asking price | Middle asking price | 2026 E-5 w/ dep. BAH |
 |---|---|---:|---:|---:|---:|
-| [MacDill Air Force Base](https://7realty.com/military-bases/macdill-afb) | Tampa, FL | 1,979 | $202,990 | $449,000 | $2,709/mo |
-| [Naval Air Station Jacksonville](https://7realty.com/military-bases/nas-jacksonville) | Jacksonville, FL | 1,149 | $179,990 | $411,990 | $2,181/mo |
-| [Naval Station Mayport](https://7realty.com/military-bases/naval-station-mayport) | Jacksonville, FL | 1,166 | $179,990 | $409,995 | $2,181/mo |
-| [Eglin Air Force Base](https://7realty.com/military-bases/eglin-afb) | Fort Walton Beach, FL | 441 | $179,888 | $364,900 | $2,433/mo |
-| [Naval Air Station Pensacola](https://7realty.com/military-bases/nas-pensacola) | Pensacola, FL | 390 | $238,900 | $341,175 | $1,863/mo |
-| [Tyndall Air Force Base](https://7realty.com/military-bases/tyndall-afb) | Panama City, FL | 328 | $171,888 | $332,211 | $2,163/mo |
-| [Patrick Space Force Base](https://7realty.com/military-bases/patrick-sfb) | Cocoa Beach & Melbourne, FL | 543 | $247,755 | $374,990 | $2,502/mo |
+| [MacDill Air Force Base](https://7realty.com/military-bases/macdill-afb) | Tampa, FL | 2,017 | $202,990 | $449,890 | $2,709/mo |
+| [Naval Air Station Jacksonville](https://7realty.com/military-bases/nas-jacksonville) | Jacksonville, FL | 1,239 | $179,990 | $418,990 | $2,181/mo |
+| [Naval Station Mayport](https://7realty.com/military-bases/naval-station-mayport) | Jacksonville, FL | 1,259 | $179,990 | $417,000 | $2,181/mo |
+| [Eglin Air Force Base](https://7realty.com/military-bases/eglin-afb) | Fort Walton Beach, FL | 488 | $179,888 | $365,945 | $2,433/mo |
+| [Naval Air Station Pensacola](https://7realty.com/military-bases/nas-pensacola) | Pensacola, FL | 434 | $238,900 | $353,066 | $1,863/mo |
+| [Tyndall Air Force Base](https://7realty.com/military-bases/tyndall-afb) | Panama City, FL | 337 | $171,888 | $335,950 | $2,163/mo |
+| [Patrick Space Force Base](https://7realty.com/military-bases/patrick-sfb) | Cocoa Beach & Melbourne, FL | 563 | $247,755 | $375,768 | $2,502/mo |
 | [Moody Air Force Base](https://7realty.com/military-bases/moody-afb) | Valdosta, GA | 24 | $239,900 | $301,900 | $1,524/mo |
-| [Fort Stewart & Hunter Army Airfield](https://7realty.com/military-bases/fort-stewart) | Hinesville & Savannah, GA | 202 | $224,900 | $355,696 | $2,310/mo |
-| [Robins Air Force Base](https://7realty.com/military-bases/robins-afb) | Warner Robins & Macon, GA | 140 | $199,888 | $290,695 | $1,800/mo |
-| [Naval Submarine Base Kings Bay](https://7realty.com/military-bases/kings-bay) | St. Marys & Brunswick, GA | 463 | $179,990 | $348,985 | $2,133/mo |
-| [Fort Eisenhower](https://7realty.com/military-bases/fort-eisenhower) | Augusta, GA | 118 | $199,000 | $275,115 | $1,890/mo |
+| [Fort Stewart & Hunter Army Airfield](https://7realty.com/military-bases/fort-stewart) | Hinesville & Savannah, GA | 432 | $224,900 | $340,937 | $2,310/mo |
+| [Robins Air Force Base](https://7realty.com/military-bases/robins-afb) | Warner Robins & Macon, GA | 176 | $199,888 | $294,118 | $1,800/mo |
+| [Naval Submarine Base Kings Bay](https://7realty.com/military-bases/kings-bay) | St. Marys & Brunswick, GA | 495 | $179,990 | $351,990 | $2,133/mo |
+| [Fort Eisenhower](https://7realty.com/military-bases/fort-eisenhower) | Augusta, GA | 151 | $199,000 | $320,750 | $1,890/mo |
 
 ---
 
@@ -145,32 +145,32 @@ Full report: **[Rent vs. Buying New Construction in Florida & Georgia](https://7
 
 | Metro market | HUD FY26 3BR FMR | 12-month rent outlay | New homes for sale | Lowest asking price | Homes under $300K |
 |---|---:|---:|---:|---:|---:|
-| [Sarasota & Bradenton, FL](https://7realty.com/sarasota) | $2,537/mo | $30,444/yr | 1,496 | $245,000 | 114 |
-| [Orlando, FL](https://7realty.com/orlando) | $2,476/mo | $29,712/yr | 1,307 | $228,499 | 96 |
-| [Tampa Bay, FL](https://7realty.com/tampa) | $2,527/mo | $30,324/yr | 1,195 | $202,990 | 129 |
-| [Jacksonville, FL](https://7realty.com/jacksonville) | $2,043/mo | $24,516/yr | 794 | $179,990 | 161 |
-| [Atlanta East, GA](https://7realty.com/atlanta-east) | $2,182/mo | $26,184/yr | 747 | $259,990 | 29 |
-| [Port St. Lucie, Jupiter & Fort Pierce, FL](https://7realty.com/port-st-lucie) | $2,421/mo | $29,052/yr | 720 | $219,990 | 32 |
-| [Fort Myers & Southwest Florida, FL](https://7realty.com/fort-myers) | $2,560/mo | $30,720/yr | 641 | $156,989 | 161 |
-| [Atlanta North, GA](https://7realty.com/atlanta-north) | $2,182/mo | $26,184/yr | 621 | $219,900 | 44 |
-| [Lakeland & Polk County, FL](https://7realty.com/lakeland) | $2,023/mo | $24,276/yr | 492 | $199,990 | 127 |
-| [Palm Bay, FL](https://7realty.com/palm-bay) | $2,330/mo | $27,960/yr | 438 | $247,755 | 43 |
-| [Athens & Northeast Georgia, GA](https://7realty.com/athens) | $1,734/mo | $20,808/yr | 395 | $234,888 | 29 |
-| [Pensacola, FL](https://7realty.com/pensacola) | $1,952/mo | $23,424/yr | 393 | $238,900 | 83 |
-| [Atlanta South, GA](https://7realty.com/atlanta-south) | $2,182/mo | $26,184/yr | 381 | $240,490 | 66 |
-| [Panama City & 30A, FL](https://7realty.com/panama-city) | $2,169/mo | $26,028/yr | 326 | $171,888 | 116 |
-| [Ocala, FL](https://7realty.com/ocala) | $1,772/mo | $21,264/yr | 287 | $194,390 | 74 |
-| [Savannah & The Coast, GA](https://7realty.com/savannah) | $2,235/mo | $26,820/yr | 286 | $208,266 | 106 |
-| [Atlanta West, GA](https://7realty.com/atlanta-west) | $2,182/mo | $26,184/yr | 268 | $224,900 | 64 |
-| [Daytona & Volusia, FL](https://7realty.com/daytona) | $2,241/mo | $26,892/yr | 232 | $249,994 | 49 |
-| [West Palm Beach, FL](https://7realty.com/west-palm-beach) | $2,920/mo | $35,040/yr | 227 | $426,800 | 0 |
-| [Macon & Warner Robins, GA](https://7realty.com/macon) | $1,567/mo | $18,804/yr | 147 | $199,888 | 96 |
+| [Sarasota & Bradenton, FL](https://7realty.com/sarasota) | $2,537/mo | $30,444/yr | 1,525 | $245,000 | 114 |
+| [Orlando, FL](https://7realty.com/orlando) | $2,476/mo | $29,712/yr | 1,348 | $228,499 | 98 |
+| [Tampa Bay, FL](https://7realty.com/tampa) | $2,527/mo | $30,324/yr | 1,222 | $202,990 | 134 |
+| [Atlanta East, GA](https://7realty.com/atlanta-east) | $2,182/mo | $26,184/yr | 977 | $259,990 | 77 |
+| [Jacksonville, FL](https://7realty.com/jacksonville) | $2,043/mo | $24,516/yr | 861 | $179,990 | 161 |
+| [Atlanta North, GA](https://7realty.com/atlanta-north) | $2,182/mo | $26,184/yr | 796 | $219,900 | 45 |
+| [Port St. Lucie, Jupiter & Fort Pierce, FL](https://7realty.com/port-st-lucie) | $2,421/mo | $29,052/yr | 753 | $219,990 | 32 |
+| [Fort Myers & Southwest Florida, FL](https://7realty.com/fort-myers) | $2,560/mo | $30,720/yr | 651 | $156,989 | 161 |
+| [Athens & Northeast Georgia, GA](https://7realty.com/athens) | $1,734/mo | $20,808/yr | 616 | $234,888 | 40 |
+| [Atlanta South, GA](https://7realty.com/atlanta-south) | $2,182/mo | $26,184/yr | 527 | $240,490 | 85 |
+| [Lakeland & Polk County, FL](https://7realty.com/lakeland) | $2,023/mo | $24,276/yr | 513 | $199,990 | 129 |
+| [Savannah & The Coast, GA](https://7realty.com/savannah) | $2,235/mo | $26,820/yr | 475 | $208,266 | 158 |
+| [Palm Bay, FL](https://7realty.com/palm-bay) | $2,330/mo | $27,960/yr | 458 | $247,755 | 43 |
+| [Pensacola, FL](https://7realty.com/pensacola) | $1,952/mo | $23,424/yr | 437 | $238,900 | 86 |
+| [Atlanta West, GA](https://7realty.com/atlanta-west) | $2,182/mo | $26,184/yr | 337 | $224,900 | 78 |
+| [Panama City & 30A, FL](https://7realty.com/panama-city) | $2,169/mo | $26,028/yr | 333 | $171,888 | 116 |
+| [Ocala, FL](https://7realty.com/ocala) | $1,772/mo | $21,264/yr | 301 | $194,390 | 76 |
+| [Daytona & Volusia, FL](https://7realty.com/daytona) | $2,241/mo | $26,892/yr | 238 | $249,994 | 49 |
+| [West Palm Beach, FL](https://7realty.com/west-palm-beach) | $2,920/mo | $35,040/yr | 234 | $426,800 | 0 |
+| [Brunswick & The Golden Isles, GA](https://7realty.com/brunswick) | $1,550/mo | $18,600/yr | 195 | $235,990 | 58 |
+| [Macon & Warner Robins, GA](https://7realty.com/macon) | $1,567/mo | $18,804/yr | 183 | $199,888 | 111 |
+| [Augusta, GA](https://7realty.com/augusta) | $1,627/mo | $19,524/yr | 151 | $199,000 | 67 |
 | [Miami Area, FL](https://7realty.com/miami) | $3,127/mo | $37,524/yr | 128 | $332,790 | 0 |
-| [Brunswick & The Golden Isles, GA](https://7realty.com/brunswick) | $1,550/mo | $18,600/yr | 126 | $235,990 | 27 |
-| [Augusta, GA](https://7realty.com/augusta) | $1,627/mo | $19,524/yr | 118 | $199,000 | 67 |
 | [Gainesville, FL](https://7realty.com/gainesville) | $1,868/mo | $22,416/yr | 116 | $173,990 | 36 |
 | [Tallahassee, FL](https://7realty.com/tallahassee) | $1,674/mo | $20,088/yr | 91 | $229,900 | 29 |
-| [Dalton & Northwest Georgia, GA](https://7realty.com/dalton) | $1,461/mo | $17,532/yr | 38 | $229,888 | 27 |
+| [Dalton & Northwest Georgia, GA](https://7realty.com/dalton) | $1,461/mo | $17,532/yr | 51 | $229,888 | 27 |
 | [Fort Lauderdale & Boca Raton, FL](https://7realty.com/fort-lauderdale) | $3,216/mo | $38,592/yr | 38 | $522,470 | 0 |
 | [Valdosta, GA](https://7realty.com/valdosta) | $1,583/mo | $18,996/yr | 24 | $239,900 | 12 |
 
@@ -208,7 +208,7 @@ Each plan has its own page on 7realty.com with every community that sells it, st
 | [Renown](https://7realty.com/builders/pulte/plans/renown) | Pulte | 3–4 | 3–5.5 | 2,712–2,808 | $566,770 | 7 | 33 |
 | [1755](https://7realty.com/builders/adams-homes/plans/1755) | Adams Homes | 4 | 2 | 1,755 | $285,000 | 38 | 32 |
 
-*(All 454 plans are included in [`data/latest/floor-plans.csv`](data/latest/floor-plans.csv).)*
+*(All 457 plans are included in [`data/latest/floor-plans.csv`](data/latest/floor-plans.csv).)*
 
 ---
 
