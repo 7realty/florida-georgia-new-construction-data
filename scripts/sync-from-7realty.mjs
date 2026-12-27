@@ -55,15 +55,37 @@ function parseFirstTbody(html) {
   for (const trMatch of tbody.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
     const tr = trMatch[1];
     const cells = [];
-    for (const cellMatch of tr.matchAll(/<(th|td)[^>]*>([\s\S]*?)<\/\1>/gi)) {
+    for (const cellMatch of tr.matchAll(/<(th|td)([^>]*)>([\s\S]*?)<\/\1>/gi)) {
       cells.push({
-        text: stripTags(cellMatch[2]),
-        href: firstHref(cellMatch[2]),
+        text: stripTags(cellMatch[3]),
+        html: cellMatch[3],
+        href: firstHref(cellMatch[3]),
+        label: decodeEntities((/data-label="([^"]*)"/i.exec(cellMatch[2]) || [])[1] || ""),
       });
     }
     if (cells.length) rows.push(cells);
   }
   return rows;
+}
+
+/**
+ * A row's cells by the heading each one carries on the page. Columns were read by position until 2026-12-27: the site
+ * had reordered them on December 20, and a week of files said Lennar had 1,569,893,363,215 communities.
+ */
+function byLabel(cells, page) {
+  return (label) => {
+    const cell = cells.find((c) => c.label === label);
+    if (!cell) throw new Error(`No "${label}" column on ${page}; its table changed. Aborting sync.`);
+    return cell;
+  };
+}
+
+/** Stops the sync on a figure no page of ours could show, before it reaches a public file. */
+function within(rows, field, max, page) {
+  for (const row of rows) {
+    const n = row[field];
+    if (n !== "" && n !== null && !(Number.isFinite(n) && n >= 0 && n <= max)) throw new Error(`${field} is ${n} on ${page}; aborting sync.`);
+  }
 }
 
 /** The rows of the price report's market table (the tbody inside id="market-prices"). */
@@ -141,15 +163,16 @@ async function main() {
   // 2. Metro markets: the price report's market table, row for row (homes inside each market page's map area)
   const markets = parseMarketTable(priceHtml).map((cells) => {
     const url = cells[0]?.href || "";
+    const cell = byLabel(cells, "/new-construction-prices");
     return {
       market_slug: url.replace(/^https?:\/\/[^/]+\//, "").replace(/\/$/, ""),
       market_name: cells[0]?.text || "",
-      state_code: cells[1]?.text || "",
-      communities: parseIntCell(cells[3]?.text),
-      homes_for_sale: parseIntCell(cells[2]?.text),
-      lowest_asking_price_usd: parseMoney(cells[4]?.text),
-      homes_under_300k: parseIntCell(cells[5]?.text),
-      middle_price_per_sqft_usd: parseMoney(cells[6]?.text),
+      state_code: cell("State").text,
+      communities: parseIntCell(cell("Communities").text),
+      homes_for_sale: parseIntCell(cell("Homes for sale").text),
+      lowest_asking_price_usd: parseMoney(cell("Lowest price").text),
+      homes_under_300k: parseIntCell(cell("Under $300,000").text),
+      middle_price_per_sqft_usd: parseMoney(cell("Price per sq ft").text),
       url,
     };
   });
@@ -159,52 +182,77 @@ async function main() {
 
   // 3. Active Builders (from /builders SSR table)
   const builders = parseFirstTbody(buildersHtml).map((cells) => {
-    const pricesText = cells[4]?.text || "";
-    const moneyMatches = [...pricesText.matchAll(/\$([0-9,]+)/g)].map((m) => Number(m[1].replace(/,/g, "")));
+    const cell = byLabel(cells, "/builders");
+    const prices = [...cell("Price range").text.matchAll(/\$([0-9,]+)/g)].map((m) => Number(m[1].replace(/,/g, "")));
+    const [low = null, high = low] = prices;
     return {
       builder_name: cells[0]?.text || "",
-      communities: parseIntCell(cells[1]?.text),
-      homes_for_sale: parseIntCell(cells[2]?.text),
-      metro_areas: parseIntCell(cells[3]?.text),
-      lowest_asking_price_usd: moneyMatches[0] ?? null,
-      highest_asking_price_usd: moneyMatches[1] ?? moneyMatches[0] ?? null,
-      price_range_text: pricesText,
+      communities: parseIntCell(cell("Communities").text),
+      homes_for_sale: parseIntCell(cell("Homes for sale").text),
+      metro_areas: parseIntCell(cell("Markets").text),
+      lowest_asking_price_usd: low,
+      highest_asking_price_usd: high,
+      price_range_text: low == null ? "" : low === high ? fmtMoney(low) : `${fmtMoney(low)} to ${fmtMoney(high)}`,
       url: cells[0]?.href || `${ORIGIN}/builders`,
     };
   });
 
-  // 4. $0-HOA & FL $0-CDD Markets (from /no-hoa-new-homes SSR table)
-  const noHoaMarkets = parseFirstTbody(noHoaHtml).map((cells) => ({
-    market_name: cells[0]?.text || "",
-    state_code: cells[1]?.text || "",
-    no_hoa_homes: parseIntCell(cells[2]?.text),
-    fl_no_hoa_and_no_cdd_homes: cells[3]?.text === "—" ? "" : parseIntCell(cells[3]?.text),
-    lowest_no_hoa_asking_price_usd: parseMoney(cells[4]?.text),
-    top_no_hoa_towns: (cells[5]?.text || "").replace(/\s*,\s*/g, "; "),
-    url: cells[0]?.href || `${ORIGIN}/no-hoa-new-homes`,
-  }));
+  // 4. $0-HOA & FL $0-CDD Markets (from /no-hoa-new-homes SSR table). The market's state is the end of its name.
+  const noHoaMarkets = parseFirstTbody(noHoaHtml).map((cells) => {
+    const cell = byLabel(cells, "/no-hoa-new-homes");
+    const [, name, state] = /^(.*?), ([A-Z]{2})$/.exec(cells[0]?.text || "") || [];
+    if (!state) throw new Error(`No state in "${cells[0]?.text}" on /no-hoa-new-homes; aborting sync.`);
+    const both = cell("$0 HOA & $0 CDD").text;
+    const towns = [...cell("Towns with no HOA homes").html.matchAll(/<a[^>]*>([^<]+)<span[^>]*>([0-9,]+)<\/span>/gi)];
+    return {
+      market_name: name,
+      state_code: state,
+      no_hoa_homes: parseIntCell(cell("$0 HOA homes").text),
+      fl_no_hoa_and_no_cdd_homes: state === "FL" && /[0-9]/.test(both) ? parseIntCell(both) : "",
+      lowest_no_hoa_asking_price_usd: parseMoney(cell("From (no HOA)").text),
+      top_no_hoa_towns: towns.map(([, town, homes]) => `${stripTags(town)} (${homes})`).join("; "),
+      url: cells[0]?.href || `${ORIGIN}/no-hoa-new-homes`,
+    };
+  });
 
   // 5. Military Installations <=35 miles + 2026 DoD E-5 w/ dependents BAH (from /military-bases SSR table)
-  const militaryBases = parseFirstTbody(militaryHtml).map((cells) => ({
-    installation_name: cells[0]?.text || "",
-    metro_area: cells[1]?.text || "",
-    homes_within_35_miles: parseIntCell(cells[2]?.text),
-    lowest_asking_price_usd: parseMoney(cells[3]?.text),
-    middle_asking_price_usd: parseMoney(cells[4]?.text),
-    dod_2026_e5_with_dependents_bah_monthly_usd: parseMoney(cells[5]?.text),
-    url: cells[0]?.href || `${ORIGIN}/military-bases`,
-  }));
+  const militaryBases = parseFirstTbody(militaryHtml).map((cells) => {
+    const cell = byLabel(cells, "/military-bases");
+    const [, name, about] = /<a[^>]*>([\s\S]*?)<\/a>\s*<div[^>]*>([\s\S]*?)<\/div>/i.exec(cells[0]?.html || "") || [];
+    if (!name) throw new Error(`No name in "${cells[0]?.text}" on /military-bases; aborting sync.`);
+    return {
+      installation_name: stripTags(name),
+      metro_area: stripTags(about).split(" · ")[0],
+      homes_within_35_miles: parseIntCell(cell("Homes within 35 mi").text),
+      lowest_asking_price_usd: parseMoney(cell("Lowest price").text),
+      middle_asking_price_usd: parseMoney(cell("Middle price").text),
+      dod_2026_e5_with_dependents_bah_monthly_usd: parseMoney(cell("2026 BAH · E-5 with dependents").text),
+      url: cells[0]?.href || `${ORIGIN}/military-bases`,
+    };
+  });
 
   // 6. HUD FY 2026 3BR Fair Market Rent vs. New Construction Asking Prices (from /rent-vs-buy-new-construction SSR table)
-  const rentVsBuy = parseFirstTbody(rentHtml).map((cells) => ({
-    market_name: cells[0]?.text || "",
-    hud_fy2026_3br_fmr_monthly_usd: parseMoney(cells[1]?.text),
-    annual_12mo_rent_outlay_usd: parseMoney(cells[2]?.text),
-    new_homes_for_sale: parseIntCell(cells[3]?.text),
-    lowest_asking_price_usd: parseMoney(cells[4]?.text),
-    homes_under_300k: parseIntCell(cells[5]?.text),
-    url: cells[0]?.href || `${ORIGIN}/rent-vs-buy-new-construction`,
-  }));
+  const rentVsBuy = parseFirstTbody(rentHtml).map((cells) => {
+    const cell = byLabel(cells, "/rent-vs-buy-new-construction");
+    return {
+      market_name: cells[0]?.text || "",
+      hud_fy2026_3br_fmr_monthly_usd: parseMoney(cell("HUD 3-bed rent / mo").text),
+      annual_12mo_rent_outlay_usd: parseMoney(cell("12-mo rent").text),
+      new_homes_for_sale: parseIntCell(cell("New homes").text),
+      lowest_asking_price_usd: parseMoney(cell("Lowest asking").text),
+      homes_under_300k: parseIntCell(cell("Under $300,000").text),
+      url: cells[0]?.href || `${ORIGIN}/rent-vs-buy-new-construction`,
+    };
+  });
+
+  within(builders, "communities", 5000, "/builders");
+  within(builders, "homes_for_sale", 50000, "/builders");
+  within(builders, "metro_areas", 500, "/builders");
+  within(noHoaMarkets, "no_hoa_homes", 50000, "/no-hoa-new-homes");
+  within(militaryBases, "homes_within_35_miles", 50000, "/military-bases");
+  for (const [rows, field, page] of [[builders, "lowest_asking_price_usd", "/builders"], [militaryBases, "lowest_asking_price_usd", "/military-bases"], [markets, "lowest_asking_price_usd", "/new-construction-prices"]]) {
+    if (rows.filter((row) => row[field]).length < rows.length / 2) throw new Error(`Most rows have no ${field} on ${page}; aborting sync.`);
+  }
 
   if (!states.length || !markets.length || !builders.length || !noHoaMarkets.length || !militaryBases.length || !rentVsBuy.length) {
     throw new Error("One or more public tables returned 0 rows; aborting sync.");
