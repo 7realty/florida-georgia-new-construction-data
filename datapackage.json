@@ -72,6 +72,20 @@
       "path": "data/latest/rent-vs-buy.csv",
       "format": "csv",
       "mediatype": "text/csv"
+    },
+    {
+      "name": "floor-plans",
+      "title": "Builder Floor Plans Sold in Several Florida & Georgia Communities",
+      "path": "data/latest/floor-plans.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "cdd-fees",
+      "title": "CDD Fees a Year in Tampa Bay Districts",
+      "path": "data/latest/cdd-fees.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
     }
   ]
 }

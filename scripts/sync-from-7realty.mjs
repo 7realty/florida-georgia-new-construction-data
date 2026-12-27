@@ -47,6 +47,7 @@ const parseIntCell = (s) => {
 };
 
 const fmtMoney = (n) => (typeof n === "number" && n > 0 ? `$${n.toLocaleString("en-US")}` : "—");
+const sqftText = (p) => (p.smallest_sqft === p.largest_sqft ? fmtInt(p.smallest_sqft) : `${fmtInt(p.smallest_sqft)}–${fmtInt(p.largest_sqft)}`);
 const fmtInt = (n) => (typeof n === "number" ? n.toLocaleString("en-US") : "0");
 
 function parseFirstTbody(html) {
@@ -245,6 +246,56 @@ async function main() {
     };
   });
 
+  // 7. Floor plans sold in several communities, from each builder's own list of them (/builders/<builder>/plans)
+  const planPages = [...(await fetchText(`${ORIGIN}/sitemap-builders.xml`)).matchAll(/<loc>([^<]+\/builders\/[^/<]+\/plans)<\/loc>/g)].map((m) => m[1]);
+  const floorPlans = [];
+  for (const url of planPages) {
+    const html = await fetchText(url);
+    const page = url.replace(ORIGIN, "");
+    const builder = / floor plans in /.exec(stripTags((/<caption[^>]*>([\s\S]*?)<\/caption>/i.exec(html) || [])[1]));
+    if (!builder) throw new Error(`No builder in the table's caption on ${page}; aborting sync.`);
+    for (const cells of parseFirstTbody(html)) {
+      const cell = byLabel(cells, page);
+      const [lowSqft = "", highSqft = lowSqft] = [...cell("Size").text.matchAll(/[0-9][0-9,]*/g)].map((m) => parseIntCell(m[0]));
+      floorPlans.push({
+        builder_name: builder.input.slice(0, builder.index),
+        floor_plan: cells[0]?.text || "",
+        bedrooms: cell("Bedrooms").text,
+        baths: cell("Baths").text,
+        smallest_sqft: lowSqft,
+        largest_sqft: highSqft,
+        lowest_asking_price_usd: parseMoney(cell("Price from").text),
+        homes_for_sale: parseIntCell(cell("Homes for sale").text),
+        communities: parseIntCell(cell("Communities").text),
+        url: cells[0]?.href || url,
+      });
+    }
+  }
+  if (floorPlans.some((p) => !p.floor_plan || !p.communities)) throw new Error("A floor plan is missing its name or community count; aborting sync.");
+
+  // 8. What a home owner pays a Tampa Bay community development district each year (/faq/what-is-a-cdd-fee-in-florida)
+  const cddPath = "/faq/what-is-a-cdd-fee-in-florida";
+  const cddTable = (/<table[^>]*>(?:(?!<\/table>)[\s\S])*?CDD fees a year[\s\S]*?<\/table>/i.exec(await fetchText(`${ORIGIN}${cddPath}`)) || [])[0] || "";
+  const cddYear = /, FY ([0-9]{4})/.exec(stripTags((/<caption[^>]*>([\s\S]*?)<\/caption>/i.exec(cddTable) || [])[1]));
+  if (!cddYear) throw new Error(`No fiscal year on the fee table of ${cddPath}; aborting sync.`);
+  const cddFees = parseFirstTbody(cddTable).map((cells) => {
+    const fees = [...(cells[2]?.text || "").matchAll(/\$([0-9,]+)/g)].map((m) => parseIntCell(m[1]));
+    const towns = [...(cells[0]?.html || "").matchAll(/<\/a>, ([^<]+)<\/span>/g)].map((m) => decodeEntities(m[1]));
+    if (!fees.length || !towns.length || !/ CDD$/.test(cells[1]?.text || "")) throw new Error(`Could not read a district's row on ${cddPath}; aborting sync.`);
+    return {
+      district_name: cells[1].text,
+      towns: [...new Set(towns)].join("; "),
+      fiscal_year: Number(cddYear[1]),
+      lowest_annual_fee_usd: Math.min(...fees),
+      highest_annual_fee_usd: Math.max(...fees),
+      district_site: cells[1].href,
+    };
+  });
+
+  within(floorPlans, "homes_for_sale", 50000, "/builders/*/plans");
+  within(floorPlans, "communities", 5000, "/builders/*/plans");
+  within(floorPlans, "largest_sqft", 20000, "/builders/*/plans");
+  within(cddFees, "highest_annual_fee_usd", 25000, cddPath);
   within(builders, "communities", 5000, "/builders");
   within(builders, "homes_for_sale", 50000, "/builders");
   within(builders, "metro_areas", 500, "/builders");
@@ -254,7 +305,7 @@ async function main() {
     if (rows.filter((row) => row[field]).length < rows.length / 2) throw new Error(`Most rows have no ${field} on ${page}; aborting sync.`);
   }
 
-  if (!states.length || !markets.length || !builders.length || !noHoaMarkets.length || !militaryBases.length || !rentVsBuy.length) {
+  if (!states.length || !markets.length || !builders.length || !noHoaMarkets.length || !militaryBases.length || !rentVsBuy.length || !floorPlans.length || !cddFees.length) {
     throw new Error("One or more public tables returned 0 rows; aborting sync.");
   }
 
@@ -281,6 +332,7 @@ async function main() {
       builderComparisons: `${ORIGIN}/builders/compare`,
       militaryBaseGuides: `${ORIGIN}/military-bases`,
       rentVsBuyReport: `${ORIGIN}/rent-vs-buy-new-construction`,
+      tampaBayCddFees: `${ORIGIN}${cddPath}`,
     },
     totals: {
       states: states.length,
@@ -297,6 +349,8 @@ async function main() {
     noHoaMarkets,
     militaryBases,
     rentVsBuy,
+    floorPlans,
+    cddFees,
   };
 
   // Write CSV & JSON files
@@ -314,10 +368,13 @@ async function main() {
     "no-hoa-markets.csv": toCsv(Object.keys(noHoaMarkets[0]), noHoaMarkets),
     "military-bases.csv": toCsv(Object.keys(militaryBases[0]), militaryBases),
     "rent-vs-buy.csv": toCsv(Object.keys(rentVsBuy[0]), rentVsBuy),
+    "floor-plans.csv": toCsv(Object.keys(floorPlans[0]), floorPlans),
+    "cdd-fees.csv": toCsv(Object.keys(cddFees[0]), cddFees),
   };
 
   for (const [name, content] of Object.entries(csvFiles)) {
     writeFileSync(join(latestDir, name), content);
+    writeFileSync(join(snapDir, name), content);
   }
   const datasetJson = JSON.stringify(dataset, null, 2) + "\n";
   writeFileSync(join(latestDir, "dataset.json"), datasetJson);
@@ -334,7 +391,8 @@ Open, machine-readable dataset of **active new-construction homes for sale acros
 - **Snapshot date:** \`${snapshotDay}\` (\`${generatedAt}\`)
 - **Active inventory tracked:** **${fmtInt(totalHomes)}** new-construction homes for sale across **${fmtInt(totalCommunities)}** communities (**${fmtInt(totalUnder300k)}** priced under \$300,000)
 - **Primary live source & daily updates:** [7realty.com/new-construction-prices](https://7realty.com/new-construction-prices)
-- **Downloadable files:** [\`dataset.json\`](data/latest/dataset.json) · [\`states.csv\`](data/latest/states.csv) · [\`markets.csv\`](data/latest/markets.csv) · [\`builders.csv\`](data/latest/builders.csv) · [\`no-hoa-markets.csv\`](data/latest/no-hoa-markets.csv) · [\`military-bases.csv\`](data/latest/military-bases.csv) · [\`rent-vs-buy.csv\`](data/latest/rent-vs-buy.csv)
+- **Downloadable files:** [\`dataset.json\`](data/latest/dataset.json) · [\`states.csv\`](data/latest/states.csv) · [\`markets.csv\`](data/latest/markets.csv) · [\`builders.csv\`](data/latest/builders.csv) · [\`no-hoa-markets.csv\`](data/latest/no-hoa-markets.csv) · [\`military-bases.csv\`](data/latest/military-bases.csv) · [\`rent-vs-buy.csv\`](data/latest/rent-vs-buy.csv) · [\`floor-plans.csv\`](data/latest/floor-plans.csv) · [\`cdd-fees.csv\`](data/latest/cdd-fees.csv)
+- **Figures that do not change:** [\`data/snapshots\`](data/snapshots) keeps the same files for each month. A month's files are last written on its last day, so cite those when a figure has to stay put.
 
 ---
 
@@ -431,6 +489,32 @@ ${rentVsBuy
 
 ---
 
+## 7. The 25 Most Widely Sold Floor Plans (\`data/latest/floor-plans.csv\`)
+
+Each plan has its own page on 7realty.com with every community that sells it, starting from its builder's list (e.g., [D.R. Horton floor plans](https://7realty.com/builders/dr-horton/plans), [Lennar floor plans](https://7realty.com/builders/lennar/plans)).
+
+| Floor plan | Builder | Bedrooms | Baths | Sq ft | Lowest asking price | Homes for sale | Communities |
+|---|---|---:|---:|---:|---:|---:|---:|
+${[...floorPlans]
+  .sort((a, b) => b.communities - a.communities || b.homes_for_sale - a.homes_for_sale)
+  .slice(0, 25)
+  .map((p) => `| [${p.floor_plan}](${p.url}) | ${p.builder_name} | ${p.bedrooms} | ${p.baths} | ${sqftText(p)} | ${fmtMoney(p.lowest_asking_price_usd)} | ${fmtInt(p.homes_for_sale)} | ${fmtInt(p.communities)} |`)
+  .join("\n")}
+
+*(All ${floorPlans.length} plans are included in [\`data/latest/floor-plans.csv\`](data/latest/floor-plans.csv).)*
+
+---
+
+## 8. CDD Fees a Year in ${cddFees.length} Tampa Bay Districts, FY ${cddYear[1]} (\`data/latest/cdd-fees.csv\`)
+
+What a home owner pays a community development district each year, from each district's own published budget: **[What is a CDD fee on a new home in Florida?](${ORIGIN}${cddPath})**
+
+| District | Town | Lowest fee a year | Highest fee a year |
+|---|---|---:|---:|
+${cddFees.map((r) => `| [${r.district_name}](${r.district_site}) | ${r.towns} | ${fmtMoney(r.lowest_annual_fee_usd)} | ${fmtMoney(r.highest_annual_fee_usd)} |`).join("\n")}
+
+---
+
 ## Methodology, Citation & Disclosures
 
 - **Source data:** Compiled from published builder inventory feeds across Florida and Georgia by [7Realty](https://7realty.com/), paired with published U.S. Department of Defense 2026 Basic Allowance for Housing (BAH) tables (E-5 with dependents) and U.S. Department of Housing and Urban Development (HUD) FY 2026 3-Bedroom Fair Market Rents.
@@ -467,6 +551,9 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
 - [$0-HOA & FL $0-CDD Markets CSV](${RAW_BASE}/no-hoa-markets.csv)
 - [12 Military Bases (<=35 mi) & 2026 E-5 BAH CSV](${RAW_BASE}/military-bases.csv)
 - [HUD FY 2026 3BR Fair Market Rent vs. New Builds CSV](${RAW_BASE}/rent-vs-buy.csv)
+- [${floorPlans.length} Builder Floor Plans CSV](${RAW_BASE}/floor-plans.csv)
+- [Tampa Bay CDD Fees a Year CSV](${RAW_BASE}/cdd-fees.csv)
+- [The Same Files, Month by Month](${REPO_URL}/tree/main/data/snapshots)
 `;
   writeFileSync(join(docsDir, "llms.txt"), llmsTxt);
   writeFileSync(
@@ -519,6 +606,8 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
       { "@type": "DataDownload", name: "$0-HOA & FL $0-CDD Markets CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/no-hoa-markets.csv` },
       { "@type": "DataDownload", name: "Military Installations & 2026 BAH CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/military-bases.csv` },
       { "@type": "DataDownload", name: "HUD FY 2026 3BR FMR vs. New Construction CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/rent-vs-buy.csv` },
+      { "@type": "DataDownload", name: "Builder Floor Plans CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/floor-plans.csv` },
+      { "@type": "DataDownload", name: "Tampa Bay CDD Fees a Year CSV", encodingFormat: "text/csv", contentUrl: `${RAW_BASE}/cdd-fees.csv` },
     ],
   };
 
@@ -568,6 +657,9 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
     <a href="${RAW_BASE}/builders.csv">builders.csv</a>
     <a href="${RAW_BASE}/military-bases.csv">military-bases.csv</a>
     <a href="${RAW_BASE}/rent-vs-buy.csv">rent-vs-buy.csv</a>
+    <a href="${RAW_BASE}/floor-plans.csv">floor-plans.csv</a>
+    <a href="${RAW_BASE}/cdd-fees.csv">cdd-fees.csv</a>
+    <a href="${REPO_URL}/tree/main/data/snapshots">Month by month</a>
     <a href="${REPO_URL}">GitHub Repository</a>
   </div>
 
@@ -637,6 +729,28 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
     </table>
   </div>
 
+  <h2>7. The 25 Most Widely Sold Floor Plans (of ${floorPlans.length})</h2>
+  <p>Every plan by builder: <a href="https://7realty.com/builders/dr-horton/plans">D.R. Horton floor plans</a> · <a href="https://7realty.com/builders/lennar/plans">Lennar floor plans</a></p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Floor plan</th><th>Builder</th><th class="num">Bedrooms</th><th class="num">Baths</th><th class="num">Sq ft</th><th class="num">Lowest asking</th><th class="num">Homes</th><th class="num">Communities</th></tr></thead>
+      <tbody>
+        ${[...floorPlans].sort((a, b) => b.communities - a.communities || b.homes_for_sale - a.homes_for_sale).slice(0, 25).map((p) => `<tr><th scope="row"><a href="${escHtml(p.url)}">${escHtml(p.floor_plan)}</a></th><td>${escHtml(p.builder_name)}</td><td class="num">${escHtml(p.bedrooms)}</td><td class="num">${escHtml(p.baths)}</td><td class="num">${sqftText(p)}</td><td class="num">${fmtMoney(p.lowest_asking_price_usd)}</td><td class="num">${fmtInt(p.homes_for_sale)}</td><td class="num">${fmtInt(p.communities)}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>8. CDD Fees a Year in ${cddFees.length} Tampa Bay Districts, FY ${cddYear[1]}</h2>
+  <p>What the fee is and who pays it: <a href="${ORIGIN}${cddPath}">What is a CDD fee on a new home in Florida?</a></p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>District</th><th>Town</th><th class="num">Lowest fee</th><th class="num">Highest fee</th></tr></thead>
+      <tbody>
+        ${cddFees.map((r) => `<tr><th scope="row"><a href="${escHtml(r.district_site)}">${escHtml(r.district_name)}</a></th><td>${escHtml(r.towns)}</td><td class="num">${fmtMoney(r.lowest_annual_fee_usd)}</td><td class="num">${fmtMoney(r.highest_annual_fee_usd)}</td></tr>`).join("")}
+      </tbody>
+    </table>
+  </div>
+
   <footer>
     <p><strong>Publisher &amp; Brokerage Disclosure:</strong> Published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> by <a href="https://7realty.com/">7Realty LLC</a> (Florida licensed real estate brokerage CQ1075172; Georgia real estate firm license 83007 · verified client reviews at <a href="https://7realtyreviews.com/">7realtyreviews.com</a>). 7Realty represents buyers on new-construction homes in Florida and Georgia; on new builds the builder pays 7Realty's fee, and the home's price is the same with or without an agent. 7Realty LLC is not a mortgage lender or mortgage broker, and no mortgage interest rates, APRs, or loan payment quotes appear in this dataset. 7Realty LLC is not affiliated with, sponsored by, or endorsed by the U.S. Department of Defense, Department of Veterans Affairs, or HUD.</p>
   </footer>
@@ -667,6 +781,8 @@ Active homes tracked: ${fmtInt(totalHomes)} homes across ${fmtInt(totalCommuniti
       noHoaMarkets: noHoaMarkets.length,
       militaryBases: militaryBases.length,
       rentVsBuy: rentVsBuy.length,
+      floorPlans: floorPlans.length,
+      cddFees: cddFees.length,
       totalHomes,
       totalCommunities,
     }),

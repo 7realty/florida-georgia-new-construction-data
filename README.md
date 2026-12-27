@@ -2,10 +2,11 @@
 
 Open, machine-readable dataset of **active new-construction homes for sale across 28 Florida and Georgia metro markets and 80 home builders**, published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by **[7Realty](https://7realty.com/)** (Florida licensed real estate brokerage `CQ1075172`, Georgia firm license `83007`).
 
-- **Snapshot date:** `2026-12-27` (`2026-12-27T09:21:13.489Z`)
-- **Active inventory tracked:** **14,707** new-construction homes for sale across **2,942** communities (**2,317** priced under $300,000)
+- **Snapshot date:** `2026-12-27` (`2026-12-27T09:40:00.791Z`)
+- **Active inventory tracked:** **14,728** new-construction homes for sale across **2,946** communities (**2,317** priced under $300,000)
 - **Primary live source & daily updates:** [7realty.com/new-construction-prices](https://7realty.com/new-construction-prices)
-- **Downloadable files:** [`dataset.json`](data/latest/dataset.json) · [`states.csv`](data/latest/states.csv) · [`markets.csv`](data/latest/markets.csv) · [`builders.csv`](data/latest/builders.csv) · [`no-hoa-markets.csv`](data/latest/no-hoa-markets.csv) · [`military-bases.csv`](data/latest/military-bases.csv) · [`rent-vs-buy.csv`](data/latest/rent-vs-buy.csv)
+- **Downloadable files:** [`dataset.json`](data/latest/dataset.json) · [`states.csv`](data/latest/states.csv) · [`markets.csv`](data/latest/markets.csv) · [`builders.csv`](data/latest/builders.csv) · [`no-hoa-markets.csv`](data/latest/no-hoa-markets.csv) · [`military-bases.csv`](data/latest/military-bases.csv) · [`rent-vs-buy.csv`](data/latest/rent-vs-buy.csv) · [`floor-plans.csv`](data/latest/floor-plans.csv) · [`cdd-fees.csv`](data/latest/cdd-fees.csv)
+- **Figures that do not change:** [`data/snapshots`](data/snapshots) keeps the same files for each month. A month's files are last written on its last day, so cite those when a figure has to stay put.
 
 ---
 
@@ -15,14 +16,14 @@ Full interactive report: **[Florida & Georgia New Construction Home Prices](http
 
 | State | Homes for sale | Communities | Starting asking price | Middle asking price | Homes under $300K | Middle $/sq ft |
 |---|---:|---:|---:|---:|---:|---:|
-| [Florida](https://7realty.com/florida) | 11,552 | 2,217 | $156,989 | $399,000 | 1,750 | $202 |
-| [Georgia](https://7realty.com/georgia) | 3,155 | 725 | $199,000 | $404,780 | 567 | $183 |
+| [Florida](https://7realty.com/florida) | 11,572 | 2,221 | $156,989 | $399,000 | 1,750 | $202 |
+| [Georgia](https://7realty.com/georgia) | 3,156 | 725 | $199,000 | $404,787 | 567 | $183 |
 
 ---
 
 ## 2. All 28 Florida & Georgia Metro Markets (`data/latest/markets.csv`)
 
-Each market is the map area on its own 7realty.com page, and its figures match that page and the [price report](https://7realty.com/new-construction-prices) table. The state totals above count every home in the state, including homes outside every market's map area, so these rows add up to 12,054 homes, not 14,707.
+Each market is the map area on its own 7realty.com page, and its figures match that page and the [price report](https://7realty.com/new-construction-prices) table. The state totals above count every home in the state, including homes outside every market's map area, so these rows add up to 12,072 homes, not 14,728.
 
 | Metro market | State | Homes for sale | Communities | Starting price | Under $300K | Middle $/sq ft |
 |---|---|---:|---:|---:|---:|---:|
@@ -33,13 +34,13 @@ Each market is the map area on its own 7realty.com page, and its figures match t
 | [Atlanta East](https://7realty.com/atlanta-east) | GA | 747 | 144 | $259,990 | 29 | $195 |
 | [Port St. Lucie, Jupiter & Fort Pierce](https://7realty.com/port-st-lucie) | FL | 720 | 87 | $219,990 | 32 | $250 |
 | [Fort Myers & Southwest Florida](https://7realty.com/fort-myers) | FL | 641 | 69 | $156,989 | 161 | $205 |
-| [Atlanta North](https://7realty.com/atlanta-north) | GA | 620 | 140 | $219,900 | 44 | $214 |
+| [Atlanta North](https://7realty.com/atlanta-north) | GA | 621 | 140 | $219,900 | 44 | $214 |
 | [Lakeland & Polk County](https://7realty.com/lakeland) | FL | 492 | 82 | $199,990 | 127 | $179 |
 | [Palm Bay](https://7realty.com/palm-bay) | FL | 438 | 42 | $247,755 | 43 | $191 |
 | [Athens & Northeast Georgia](https://7realty.com/athens) | GA | 395 | 68 | $234,888 | 29 | $187 |
 | [Pensacola](https://7realty.com/pensacola) | FL | 393 | 51 | $238,900 | 83 | $183 |
 | [Atlanta South](https://7realty.com/atlanta-south) | GA | 381 | 79 | $240,490 | 66 | $170 |
-| [Panama City & 30A](https://7realty.com/panama-city) | FL | 309 | 48 | $171,888 | 116 | $185 |
+| [Panama City & 30A](https://7realty.com/panama-city) | FL | 326 | 51 | $171,888 | 116 | $186 |
 | [Ocala](https://7realty.com/ocala) | FL | 287 | 41 | $194,390 | 74 | $179 |
 | [Savannah & The Coast](https://7realty.com/savannah) | GA | 286 | 37 | $208,266 | 106 | $178 |
 | [Atlanta West](https://7realty.com/atlanta-west) | GA | 268 | 57 | $224,900 | 64 | $171 |
@@ -126,9 +127,9 @@ Full PCS & VA-eligible base guides: **[New Construction Near Florida & Georgia M
 | [MacDill Air Force Base](https://7realty.com/military-bases/macdill-afb) | Tampa, FL | 1,979 | $202,990 | $449,000 | $2,709/mo |
 | [Naval Air Station Jacksonville](https://7realty.com/military-bases/nas-jacksonville) | Jacksonville, FL | 1,149 | $179,990 | $411,990 | $2,181/mo |
 | [Naval Station Mayport](https://7realty.com/military-bases/naval-station-mayport) | Jacksonville, FL | 1,166 | $179,990 | $409,995 | $2,181/mo |
-| [Eglin Air Force Base](https://7realty.com/military-bases/eglin-afb) | Fort Walton Beach, FL | 437 | $179,888 | $364,900 | $2,433/mo |
+| [Eglin Air Force Base](https://7realty.com/military-bases/eglin-afb) | Fort Walton Beach, FL | 441 | $179,888 | $364,900 | $2,433/mo |
 | [Naval Air Station Pensacola](https://7realty.com/military-bases/nas-pensacola) | Pensacola, FL | 390 | $238,900 | $341,175 | $1,863/mo |
-| [Tyndall Air Force Base](https://7realty.com/military-bases/tyndall-afb) | Panama City, FL | 307 | $171,888 | $327,390 | $2,163/mo |
+| [Tyndall Air Force Base](https://7realty.com/military-bases/tyndall-afb) | Panama City, FL | 328 | $171,888 | $332,211 | $2,163/mo |
 | [Patrick Space Force Base](https://7realty.com/military-bases/patrick-sfb) | Cocoa Beach & Melbourne, FL | 543 | $247,755 | $374,990 | $2,502/mo |
 | [Moody Air Force Base](https://7realty.com/military-bases/moody-afb) | Valdosta, GA | 24 | $239,900 | $301,900 | $1,524/mo |
 | [Fort Stewart & Hunter Army Airfield](https://7realty.com/military-bases/fort-stewart) | Hinesville & Savannah, GA | 202 | $224,900 | $355,696 | $2,310/mo |
@@ -151,13 +152,13 @@ Full report: **[Rent vs. Buying New Construction in Florida & Georgia](https://7
 | [Atlanta East, GA](https://7realty.com/atlanta-east) | $2,182/mo | $26,184/yr | 747 | $259,990 | 29 |
 | [Port St. Lucie, Jupiter & Fort Pierce, FL](https://7realty.com/port-st-lucie) | $2,421/mo | $29,052/yr | 720 | $219,990 | 32 |
 | [Fort Myers & Southwest Florida, FL](https://7realty.com/fort-myers) | $2,560/mo | $30,720/yr | 641 | $156,989 | 161 |
-| [Atlanta North, GA](https://7realty.com/atlanta-north) | $2,182/mo | $26,184/yr | 620 | $219,900 | 44 |
+| [Atlanta North, GA](https://7realty.com/atlanta-north) | $2,182/mo | $26,184/yr | 621 | $219,900 | 44 |
 | [Lakeland & Polk County, FL](https://7realty.com/lakeland) | $2,023/mo | $24,276/yr | 492 | $199,990 | 127 |
 | [Palm Bay, FL](https://7realty.com/palm-bay) | $2,330/mo | $27,960/yr | 438 | $247,755 | 43 |
 | [Athens & Northeast Georgia, GA](https://7realty.com/athens) | $1,734/mo | $20,808/yr | 395 | $234,888 | 29 |
 | [Pensacola, FL](https://7realty.com/pensacola) | $1,952/mo | $23,424/yr | 393 | $238,900 | 83 |
 | [Atlanta South, GA](https://7realty.com/atlanta-south) | $2,182/mo | $26,184/yr | 381 | $240,490 | 66 |
-| [Panama City & 30A, FL](https://7realty.com/panama-city) | $2,169/mo | $26,028/yr | 309 | $171,888 | 116 |
+| [Panama City & 30A, FL](https://7realty.com/panama-city) | $2,169/mo | $26,028/yr | 326 | $171,888 | 116 |
 | [Ocala, FL](https://7realty.com/ocala) | $1,772/mo | $21,264/yr | 287 | $194,390 | 74 |
 | [Savannah & The Coast, GA](https://7realty.com/savannah) | $2,235/mo | $26,820/yr | 286 | $208,266 | 106 |
 | [Atlanta West, GA](https://7realty.com/atlanta-west) | $2,182/mo | $26,184/yr | 268 | $224,900 | 64 |
@@ -172,6 +173,70 @@ Full report: **[Rent vs. Buying New Construction in Florida & Georgia](https://7
 | [Dalton & Northwest Georgia, GA](https://7realty.com/dalton) | $1,461/mo | $17,532/yr | 38 | $229,888 | 27 |
 | [Fort Lauderdale & Boca Raton, FL](https://7realty.com/fort-lauderdale) | $3,216/mo | $38,592/yr | 38 | $522,470 | 0 |
 | [Valdosta, GA](https://7realty.com/valdosta) | $1,583/mo | $18,996/yr | 24 | $239,900 | 12 |
+
+---
+
+## 7. The 25 Most Widely Sold Floor Plans (`data/latest/floor-plans.csv`)
+
+Each plan has its own page on 7realty.com with every community that sells it, starting from its builder's list (e.g., [D.R. Horton floor plans](https://7realty.com/builders/dr-horton/plans), [Lennar floor plans](https://7realty.com/builders/lennar/plans)).
+
+| Floor plan | Builder | Bedrooms | Baths | Sq ft | Lowest asking price | Homes for sale | Communities |
+|---|---|---:|---:|---:|---:|---:|---:|
+| [Cali](https://7realty.com/builders/dr-horton/plans/cali) | D.R. Horton | 4 | 2 | 1,744–2,018 | $246,984 | 227 | 156 |
+| [Hayden](https://7realty.com/builders/dr-horton/plans/hayden) | D.R. Horton | 5 | 3 | 2,499–2,645 | $298,961 | 112 | 116 |
+| [Aria](https://7realty.com/builders/dr-horton/plans/aria) | D.R. Horton | 3 | 2 | 1,618–1,714 | $259,855 | 78 | 96 |
+| [Robie](https://7realty.com/builders/dr-horton/plans/robie) | D.R. Horton | 4–5 | 3 | 2,361–2,499 | $300,000 | 65 | 74 |
+| [Mystique](https://7realty.com/builders/pulte/plans/mystique) | Pulte | 2–5 | 2–4 | 1,808–2,149 | $359,990 | 62 | 67 |
+| [Lakeside](https://7realty.com/builders/dr-horton/plans/lakeside) | D.R. Horton | 5 | 3 | 2,012–2,078 | $295,000 | 63 | 59 |
+| [Harper](https://7realty.com/builders/dr-horton/plans/harper) | D.R. Horton | 4 | 2 | 1,605–1,665 | $259,395 | 60 | 58 |
+| [Drexel](https://7realty.com/builders/maronda-homes/plans/drexel) | Maronda Homes | 3–4 | 2 | 1,971–1,988 | $299,900 | 46 | 47 |
+| [Madison](https://7realty.com/builders/dr-horton/plans/madison) | D.R. Horton | 4 | 3 | 1,940–2,035 | $333,990 | 43 | 46 |
+| [Prestige](https://7realty.com/builders/pulte/plans/prestige) | Pulte | 2–4 | 2–3.5 | 1,987–2,114 | $439,050 | 20 | 45 |
+| [1820](https://7realty.com/builders/adams-homes/plans/1820) | Adams Homes | 4 | 2 | 1,820 | $299,450 | 71 | 44 |
+| [Miramar](https://7realty.com/builders/maronda-homes/plans/miramar) | Maronda Homes | 3–4 | 2–3 | 2,151–2,154 | $339,900 | 28 | 40 |
+| [Camden](https://7realty.com/builders/dr-horton/plans/camden) | D.R. Horton | 4 | 3–3.5 | 2,758–2,894 | $400,000 | 19 | 40 |
+| [Allex](https://7realty.com/builders/dr-horton/plans/allex) | D.R. Horton | 3 | 2 | 1,453–1,504 | $250,000 | 47 | 39 |
+| [Sheffield](https://7realty.com/builders/maronda-homes/plans/sheffield) | Maronda Homes | 4 | 3 | 2,198 | $321,900 | 27 | 37 |
+| [Concord](https://7realty.com/builders/pulte/plans/concord) | Pulte | 4 | 3 | 2,294–2,419 | $439,980 | 5 | 37 |
+| [2117](https://7realty.com/builders/adams-homes/plans/2117) | Adams Homes | 4 | 3 | 2,117 | $321,550 | 31 | 36 |
+| [Stellar](https://7realty.com/builders/pulte/plans/stellar) | Pulte | 2–4 | 2–5 | 2,240–2,523 | $515,070 | 16 | 36 |
+| [Elston](https://7realty.com/builders/dr-horton/plans/elston) | D.R. Horton | 4 | 2.5 | 2,160–2,260 | $303,500 | 38 | 35 |
+| [Palmary](https://7realty.com/builders/pulte/plans/palmary) | Pulte | 2–4 | 2–3 | 1,858–1,981 | $377,000 | 11 | 35 |
+| [2265](https://7realty.com/builders/adams-homes/plans/2265) | Adams Homes | 4 | 3 | 2,265 | $343,950 | 39 | 34 |
+| [Freeport II](https://7realty.com/builders/dr-horton/plans/freeport-ii) | D.R. Horton | 4 | 2 | 1,449–1,499 | $267,990 | 34 | 34 |
+| [Archer II](https://7realty.com/builders/dr-horton/plans/archer-ii) | D.R. Horton | 3 | 2 | 1,306–1,328 | $249,999 | 39 | 33 |
+| [Renown](https://7realty.com/builders/pulte/plans/renown) | Pulte | 3–4 | 3–5.5 | 2,712–2,808 | $566,770 | 7 | 33 |
+| [1755](https://7realty.com/builders/adams-homes/plans/1755) | Adams Homes | 4 | 2 | 1,755 | $285,000 | 38 | 32 |
+
+*(All 454 plans are included in [`data/latest/floor-plans.csv`](data/latest/floor-plans.csv).)*
+
+---
+
+## 8. CDD Fees a Year in 19 Tampa Bay Districts, FY 2027 (`data/latest/cdd-fees.csv`)
+
+What a home owner pays a community development district each year, from each district's own published budget: **[What is a CDD fee on a new home in Florida?](https://7realty.com/faq/what-is-a-cdd-fee-in-florida)**
+
+| District | Town | Lowest fee a year | Highest fee a year |
+|---|---|---:|---:|
+| [Pasadena Ridge CDD](https://pasadenaridgecdd.net) | Dade City | $1,019 | $2,229 |
+| [Woodcreek CDD](https://woodcreekcdd.net) | Wesley Chapel | $1,048 | $2,516 |
+| [Towns at Woodsdale CDD](https://townsatwoodsdalecdd.net) | Wesley Chapel | $1,220 | $2,524 |
+| [North AR-1 of Pasco CDD](https://www.northar1ofpascocdd.org) | Land O’ Lakes | $1,982 | $3,461 |
+| [Northridge CDD](https://www.northridgecdd.com) | Spring Hill | $2,194 | $3,020 |
+| [Balm Grove CDD](https://www.balmgrovecdd.com) | Wimauma | $2,261 | $3,392 |
+| [Westwood of Pasco CDD](https://westwoodofpascocdd.net) | Land O’ Lakes | $2,265 | $2,265 |
+| [Varrea South CDD](https://varreasouthcdd.net) | Plant City | $2,280 | $3,692 |
+| [Waterford CDD](https://waterfordcdd.org) | Brooksville | $2,386 | $2,863 |
+| [Summit View CDD](https://www.summitviewcdd.org) | Dade City | $2,434 | $4,232 |
+| [Berry Bay CDD](https://berrybaycdd.com) | Wimauma | $2,490 | $3,113 |
+| [Two Rivers East CDD](https://www.tworiverseastcdd.com) | Zephyrhills | $2,597 | $3,895 |
+| [Somerset Bay CDD](https://somersetbaycdd.org) | Spring Hill | $2,701 | $4,321 |
+| [Zephyr Lakes CDD](https://www.zephyrlakescdd.org) | Zephyrhills | $2,765 | $3,456 |
+| [Sherwood Manor CDD](https://www.sherwoodmanorcdd.com) | Ruskin | $2,802 | $3,363 |
+| [Two Rivers North CDD](https://www.tworiversnorthcdd.com) | Zephyrhills | $2,849 | $3,561 |
+| [Deerbrook CDD](https://deerbrookcdd.org) | Land O’ Lakes | $3,045 | $4,567 |
+| [Two Rivers West CDD](https://www.tworiverswestcdd.com) | Zephyrhills | $3,534 | $4,948 |
+| [Lake Hideaway CDD](https://www.lakehideawaycdd.com) | Weeki Wachee | $3,566 | $4,457 |
 
 ---
 
