@@ -1,110 +1,110 @@
 builder_name,floor_plan,bedrooms,baths,smallest_sqft,largest_sqft,lowest_asking_price_usd,homes_for_sale,communities,url
-D.R. Horton,Cali,4,2,1744,2018,246984,227,156,https://7realty.com/builders/dr-horton/plans/cali
-D.R. Horton,Hayden,5,3,2499,2645,298961,112,116,https://7realty.com/builders/dr-horton/plans/hayden
-D.R. Horton,Aria,3,2,1618,1714,259855,78,96,https://7realty.com/builders/dr-horton/plans/aria
-D.R. Horton,Pearson B,3,2.5,1458,1464,250000,72,17,https://7realty.com/builders/dr-horton/plans/pearson-b
-D.R. Horton,Pearson,3,2.5,1418,1468,199990,70,13,https://7realty.com/builders/dr-horton/plans/pearson
-D.R. Horton,Robie,4–5,3,2361,2499,300000,65,74,https://7realty.com/builders/dr-horton/plans/robie
-D.R. Horton,Lakeside,5,3,2012,2078,295000,63,59,https://7realty.com/builders/dr-horton/plans/lakeside
-D.R. Horton,Harper,4,2,1605,1665,259395,60,58,https://7realty.com/builders/dr-horton/plans/harper
-D.R. Horton,Allex,3,2,1453,1504,250000,47,39,https://7realty.com/builders/dr-horton/plans/allex
-D.R. Horton,Pearson - Interior Unit,3,2.5,1458,1464,199990,45,11,https://7realty.com/builders/dr-horton/plans/pearson-interior-unit
+D.R. Horton,Cali,4,2,1744,2018,246984,225,156,https://7realty.com/builders/dr-horton/plans/cali
+D.R. Horton,Hayden,5,3,2499,2645,298961,111,116,https://7realty.com/builders/dr-horton/plans/hayden
+D.R. Horton,Aria,3,2,1618,1714,259855,77,96,https://7realty.com/builders/dr-horton/plans/aria
+D.R. Horton,Pearson,3,2.5,1418,1468,199990,73,13,https://7realty.com/builders/dr-horton/plans/pearson
+D.R. Horton,Pearson B,3,2.5,1458,1464,240000,71,17,https://7realty.com/builders/dr-horton/plans/pearson-b
+D.R. Horton,Robie,4–5,3,2361,2499,289900,65,74,https://7realty.com/builders/dr-horton/plans/robie
+D.R. Horton,Lakeside,5,3,2012,2078,283000,63,59,https://7realty.com/builders/dr-horton/plans/lakeside
+D.R. Horton,Harper,4,2,1605,1665,259395,58,58,https://7realty.com/builders/dr-horton/plans/harper
+D.R. Horton,Allex,3,2,1453,1504,250000,46,39,https://7realty.com/builders/dr-horton/plans/allex
+D.R. Horton,Pearson Interior Unit,3,2.5,1458,1464,199990,45,11,https://7realty.com/builders/dr-horton/plans/pearson-interior-unit
 D.R. Horton,Madison,4,3,1940,2035,333990,43,46,https://7realty.com/builders/dr-horton/plans/madison
 D.R. Horton,Archer II,3,2,1306,1328,249999,39,33,https://7realty.com/builders/dr-horton/plans/archer-ii
-D.R. Horton,Elston,4,2.5,2160,2260,303500,38,35,https://7realty.com/builders/dr-horton/plans/elston
-D.R. Horton,Carrington,2–3,2,1503,1564,233990,36,9,https://7realty.com/builders/dr-horton/plans/carrington
-D.R. Horton,Delray,3–4,2–2.5,2018,2044,314990,35,20,https://7realty.com/builders/dr-horton/plans/delray
-D.R. Horton,Freeport II,4,2,1449,1499,267990,34,34,https://7realty.com/builders/dr-horton/plans/freeport-ii
-D.R. Horton,Beau,4,2,1774,1856,297900,30,20,https://7realty.com/builders/dr-horton/plans/beau
-D.R. Horton,Lantana,4,2.5–3,1982,2060,337990,29,26,https://7realty.com/builders/dr-horton/plans/lantana
+D.R. Horton,Elston,4,2.5,2160,2260,303500,37,35,https://7realty.com/builders/dr-horton/plans/elston
+D.R. Horton,Delray,3–4,2–2.5,2018,2044,315990,34,20,https://7realty.com/builders/dr-horton/plans/delray
+D.R. Horton,Carrington,2–3,2,1503,1564,233990,34,9,https://7realty.com/builders/dr-horton/plans/carrington
+D.R. Horton,Freeport II,4,2,1449,1499,267990,32,34,https://7realty.com/builders/dr-horton/plans/freeport-ii
+D.R. Horton,Beau,4,2,1774,1856,299900,30,20,https://7realty.com/builders/dr-horton/plans/beau
+D.R. Horton,Coral,4–5,3–4,2596,2894,365000,28,27,https://7realty.com/builders/dr-horton/plans/coral
+D.R. Horton,Lantana,4,2.5–3,1982,2060,337990,28,25,https://7realty.com/builders/dr-horton/plans/lantana
 D.R. Horton,Salisbury,3,2.5,1830,2026,299990,28,12,https://7realty.com/builders/dr-horton/plans/salisbury
-D.R. Horton,Coral,4–5,3–4,2596,2894,365000,27,28,https://7realty.com/builders/dr-horton/plans/coral
-D.R. Horton,Galen,4,2.5,2338,2506,338849,24,29,https://7realty.com/builders/dr-horton/plans/galen
 D.R. Horton,Clifton,2–3,2,1796,1816,310995,24,19,https://7realty.com/builders/dr-horton/plans/clifton
-D.R. Horton,Holden,4,3,3209,3313,397990,22,26,https://7realty.com/builders/dr-horton/plans/holden
-D.R. Horton,Belfort,4,2.5,2256,2384,309900,22,21,https://7realty.com/builders/dr-horton/plans/belfort
-D.R. Horton,Denham,3–4,3,2273,2336,350000,21,24,https://7realty.com/builders/dr-horton/plans/denham
+D.R. Horton,Holden,4,3,3209,3313,397990,21,25,https://7realty.com/builders/dr-horton/plans/holden
 D.R. Horton,Crestview,4,2.5,1866,1866,306990,21,23,https://7realty.com/builders/dr-horton/plans/crestview
-D.R. Horton,Pearson A,3,2.5,1458,1463,260000,20,17,https://7realty.com/builders/dr-horton/plans/pearson-a
-D.R. Horton,Camden,4,3–3.5,2758,2894,400000,19,40,https://7realty.com/builders/dr-horton/plans/camden
-D.R. Horton,Belhaven,4,2.5,1991,2002,260660,19,21,https://7realty.com/builders/dr-horton/plans/belhaven
+D.R. Horton,Belfort,4,2.5,2256,2384,309900,21,20,https://7realty.com/builders/dr-horton/plans/belfort
+D.R. Horton,Galen,4,2.5,2338,2506,338849,20,28,https://7realty.com/builders/dr-horton/plans/galen
+D.R. Horton,Denham,3–4,3,2273,2336,345000,20,24,https://7realty.com/builders/dr-horton/plans/denham
+D.R. Horton,Pearson A,3,2.5,1458,1463,255000,20,17,https://7realty.com/builders/dr-horton/plans/pearson-a
 D.R. Horton,Sudbury,3–4,2.5,1859,2125,314990,19,14,https://7realty.com/builders/dr-horton/plans/sudbury
-D.R. Horton,Hanover,4–5,2.5–3.5,2804,2818,322745,18,20,https://7realty.com/builders/dr-horton/plans/hanover
-D.R. Horton,Freeport,3–4,2,1392,1499,269999,18,16,https://7realty.com/builders/dr-horton/plans/freeport
-D.R. Horton,Cameron,4,2,1560,1560,246990,18,11,https://7realty.com/builders/dr-horton/plans/cameron
+D.R. Horton,Camden,4,3–3.5,2758,2894,400000,18,40,https://7realty.com/builders/dr-horton/plans/camden
+D.R. Horton,Belhaven,4,2.5,1991,2002,260660,18,21,https://7realty.com/builders/dr-horton/plans/belhaven
 D.R. Horton,Elston II,4,2.5,2305,2305,290000,17,31,https://7realty.com/builders/dr-horton/plans/elston-ii
-D.R. Horton,Jemison,3,2,1550,1637,279999,17,10,https://7realty.com/builders/dr-horton/plans/jemison
-D.R. Horton,Fletcher,4,2,1574,1574,275000,16,17,https://7realty.com/builders/dr-horton/plans/fletcher
-D.R. Horton,Allex II,3,2,1560,1560,265000,16,12,https://7realty.com/builders/dr-horton/plans/allex-ii
-D.R. Horton,Dundee,5,2,1657,1708,278990,15,23,https://7realty.com/builders/dr-horton/plans/dundee
+D.R. Horton,Hanover,4–5,2.5–3.5,2804,2818,322745,17,20,https://7realty.com/builders/dr-horton/plans/hanover
+D.R. Horton,Freeport,3–4,2,1392,1499,272990,17,16,https://7realty.com/builders/dr-horton/plans/freeport
+D.R. Horton,Cameron,4,2,1560,1560,246990,16,11,https://7realty.com/builders/dr-horton/plans/cameron
+D.R. Horton,Jemison,3,2,1550,1637,279999,16,10,https://7realty.com/builders/dr-horton/plans/jemison
+D.R. Horton,Dundee,5,2,1657,1708,278990,15,22,https://7realty.com/builders/dr-horton/plans/dundee
+D.R. Horton,Fletcher,4,2,1574,1574,275000,15,17,https://7realty.com/builders/dr-horton/plans/fletcher
 D.R. Horton,Greenbriar,3,2,1151,1223,240000,15,13,https://7realty.com/builders/dr-horton/plans/greenbriar
-D.R. Horton,Covington,5,3,2427,2490,385000,14,26,https://7realty.com/builders/dr-horton/plans/covington
-D.R. Horton,Lakeside with MultiGen Option,5,3,2077,2077,389994,14,8,https://7realty.com/builders/dr-horton/plans/lakeside-with-multigen-option
-D.R. Horton,Hawthorne,4,3,2460,2537,375000,12,15,https://7realty.com/builders/dr-horton/plans/hawthorne
+D.R. Horton,Allex II,3,2,1560,1560,265000,15,12,https://7realty.com/builders/dr-horton/plans/allex-ii
+D.R. Horton,Covington,5,3,2427,2490,380000,14,26,https://7realty.com/builders/dr-horton/plans/covington
 D.R. Horton,Carol,5,3,2499,2550,348900,12,14,https://7realty.com/builders/dr-horton/plans/carol
 D.R. Horton,Rhett,4,2,1774,1799,328900,12,12,https://7realty.com/builders/dr-horton/plans/rhett
 D.R. Horton,Palm Exterior,3,2.5,1449,1553,239900,12,8,https://7realty.com/builders/dr-horton/plans/palm-exterior
+D.R. Horton,Destin,4,3,2265,2377,374900,11,22,https://7realty.com/builders/dr-horton/plans/destin
 D.R. Horton,Embry,5,3.5,2890,2995,364900,11,18,https://7realty.com/builders/dr-horton/plans/embry
+D.R. Horton,Hawthorne,4,3,2460,2537,375000,11,15,https://7realty.com/builders/dr-horton/plans/hawthorne
 D.R. Horton,Ozark,4,3,2414,2560,379900,11,11,https://7realty.com/builders/dr-horton/plans/ozark
+D.R. Horton,Lakeside with MultiGen Option,5,3,2077,2077,389994,11,8,https://7realty.com/builders/dr-horton/plans/lakeside-with-multigen-option
+D.R. Horton,Sawyer,3–5,2.5–3,2105,2595,319990,11,8,https://7realty.com/builders/dr-horton/plans/sawyer
 D.R. Horton,Shelby,3–4,2–2.5,1512,2221,264900,11,8,https://7realty.com/builders/dr-horton/plans/shelby
 D.R. Horton,Creekside,5,3,2043,2107,319900,10,16,https://7realty.com/builders/dr-horton/plans/creekside
 D.R. Horton,Halton,5,3,3209,3227,408649,10,14,https://7realty.com/builders/dr-horton/plans/halton
 D.R. Horton,Aisle,4,2.5,1927,2046,323741,10,13,https://7realty.com/builders/dr-horton/plans/aisle
 D.R. Horton,Elle,5,3.5,2711,2807,422075,10,10,https://7realty.com/builders/dr-horton/plans/elle
-D.R. Horton,Sawyer,3–5,2.5–3,2105,2595,319990,10,8,https://7realty.com/builders/dr-horton/plans/sawyer
-D.R. Horton,Stratford,3,2.5,1489,2060,239900,10,8,https://7realty.com/builders/dr-horton/plans/stratford
-D.R. Horton,Destin,4,3,2265,2377,369900,9,21,https://7realty.com/builders/dr-horton/plans/destin
 D.R. Horton,Penwell,3–4,2.5,2164,2284,277975,9,15,https://7realty.com/builders/dr-horton/plans/penwell
 D.R. Horton,Kerry,3,2,1475,1475,259990,9,10,https://7realty.com/builders/dr-horton/plans/kerry
 D.R. Horton,Alford,5,2,1739,1739,250000,9,9,https://7realty.com/builders/dr-horton/plans/alford
+D.R. Horton,Stratford,3,2.5,1489,2060,239900,9,8,https://7realty.com/builders/dr-horton/plans/stratford
 D.R. Horton,Darwin,3,2.5,1749,1961,264770,8,12,https://7realty.com/builders/dr-horton/plans/darwin
 D.R. Horton,Denton,3–4,2–2.5,2250,2319,383300,8,12,https://7realty.com/builders/dr-horton/plans/denton
 D.R. Horton,Mansfield,5,3.5–4.5,3389,3481,430749,8,10,https://7realty.com/builders/dr-horton/plans/mansfield
 D.R. Horton,Lismore,3,2,1568,1580,269900,7,10,https://7realty.com/builders/dr-horton/plans/lismore
+D.R. Horton,Alabaster,4,3.5,2219,2245,334900,7,8,https://7realty.com/builders/dr-horton/plans/alabaster
 D.R. Horton,Hemingway,5,3,2836,2934,380000,6,13,https://7realty.com/builders/dr-horton/plans/hemingway
-D.R. Horton,Alabaster,4,3.5,2219,2245,334900,6,8,https://7realty.com/builders/dr-horton/plans/alabaster
-D.R. Horton,Ansley,3,2.5,1663,1663,249900,6,8,https://7realty.com/builders/dr-horton/plans/ansley
 D.R. Horton,Walker,3,2,1580,1631,279900,5,16,https://7realty.com/builders/dr-horton/plans/walker
-D.R. Horton,Mckenzie,5,3,3010,3129,439900,5,12,https://7realty.com/builders/dr-horton/plans/mckenzie
+D.R. Horton,Mckenzie,5,3,3010,3129,437900,5,12,https://7realty.com/builders/dr-horton/plans/mckenzie
+D.R. Horton,Ansley,3,2.5,1663,1663,249900,5,8,https://7realty.com/builders/dr-horton/plans/ansley
 D.R. Horton,Downing II,3,2,1302,1302,259999,4,10,https://7realty.com/builders/dr-horton/plans/downing-ii
-D.R. Horton,Robie II,5,3,2453,2453,410000,2,9,https://7realty.com/builders/dr-horton/plans/robie-ii
+D.R. Horton,Robie II,5,3,2453,2453,405000,2,9,https://7realty.com/builders/dr-horton/plans/robie-ii
 D.R. Horton,Torino,5,4.5–5,3975,3975,645000,2,9,https://7realty.com/builders/dr-horton/plans/torino
 D.R. Horton,Jordyn II,4,3–3.5,3278,3278,522990,2,8,https://7realty.com/builders/dr-horton/plans/jordyn-ii
 D.R. Horton,Somerset,4,2.5,1976,2061,299900,2,8,https://7realty.com/builders/dr-horton/plans/somerset
 D.R. Horton,Riviera,4–5,3,2215,2215,361250,1,9,https://7realty.com/builders/dr-horton/plans/riviera
 D.R. Horton,Vale,3,2.5,1758,1758,296990,0,8,https://7realty.com/builders/dr-horton/plans/vale
 Lennar,Trevi,4,3,2028,2032,331990,21,13,https://7realty.com/builders/lennar/plans/trevi
-Lennar,Hendrix,4,3,2142,2207,317999,19,26,https://7realty.com/builders/lennar/plans/hendrix
-Lennar,Mccartney,4,3,2294,2366,343999,19,25,https://7realty.com/builders/lennar/plans/mccartney
-Lennar,Celeste,4,2,1821,1824,280990,18,22,https://7realty.com/builders/lennar/plans/celeste
+Lennar,Mccartney,4,3,2294,2366,343999,20,25,https://7realty.com/builders/lennar/plans/mccartney
+Lennar,Celeste,4,2,1821,1824,279990,18,22,https://7realty.com/builders/lennar/plans/celeste
+Lennar,Hendrix,4,3,2142,2207,317999,17,26,https://7realty.com/builders/lennar/plans/hendrix
 Lennar,Dylan,5,4,3011,3037,416990,15,21,https://7realty.com/builders/lennar/plans/dylan
 Lennar,Bloom,3,2,1487,1487,260790,14,13,https://7realty.com/builders/lennar/plans/bloom
 Lennar,Cobb,5,3,2238,2265,289990,14,13,https://7realty.com/builders/lennar/plans/cobb
 Lennar,Morrow,4,2.5,1910,1930,279240,14,13,https://7realty.com/builders/lennar/plans/morrow
-Lennar,Columbus,4,2.5,1874,1880,309499,13,15,https://7realty.com/builders/lennar/plans/columbus
+Lennar,Carson,4,3,1933,1933,326999,14,10,https://7realty.com/builders/lennar/plans/carson
 Lennar,Dawn II,4,3,2171,2173,284990,13,14,https://7realty.com/builders/lennar/plans/dawn-ii
 Lennar,Edison,5,2.5,2112,2112,275990,13,13,https://7realty.com/builders/lennar/plans/edison
-Lennar,Carson,4,3,1933,1933,326999,13,10,https://7realty.com/builders/lennar/plans/carson
 Lennar,Victoria,2–6,2–6.5,1850,4735,324364,13,9,https://7realty.com/builders/lennar/plans/victoria
-Lennar,Crestone,3,2.5,1386,1386,199990,12,13,https://7realty.com/builders/lennar/plans/crestone
+Lennar,Columbus,4,2.5,1874,1880,309390,12,15,https://7realty.com/builders/lennar/plans/columbus
 Lennar,Osprey,2–3,2,1494,1715,259999,12,8,https://7realty.com/builders/lennar/plans/osprey
+Lennar,Napali,5,3,2534,2546,368490,11,21,https://7realty.com/builders/lennar/plans/napali
 Lennar,Gehrig,4,2,1731,1733,258740,11,20,https://7realty.com/builders/lennar/plans/gehrig
+Lennar,Crestone,3,2.5,1386,1386,199990,11,13,https://7realty.com/builders/lennar/plans/crestone
+Lennar,Aaron,4,2,1985,2043,267490,11,12,https://7realty.com/builders/lennar/plans/aaron
 Lennar,Belmont,3,2,1429,1429,260990,11,10,https://7realty.com/builders/lennar/plans/belmont
-Lennar,Davidson,4,3,2170,2184,297107,11,8,https://7realty.com/builders/lennar/plans/davidson
-Lennar,Napali,5,3,2534,2546,368490,10,21,https://7realty.com/builders/lennar/plans/napali
+Lennar,Davidson,4,3,2170,2184,301900,11,8,https://7realty.com/builders/lennar/plans/davidson
 Lennar,Summit,3–6,2–3,1423,2950,213990,10,15,https://7realty.com/builders/lennar/plans/summit
 Lennar,Celeste II,4,2,1821,1824,274990,10,13,https://7realty.com/builders/lennar/plans/celeste-ii
 Lennar,Richmond,4–6,2.5–3,2233,3092,388400,10,12,https://7realty.com/builders/lennar/plans/richmond
 Lennar,Columbus II,4,2.5,1875,1880,279990,10,9,https://7realty.com/builders/lennar/plans/columbus-ii
+Lennar,Columbia,5,2.5,2338,2389,345500,9,15,https://7realty.com/builders/lennar/plans/columbia
 Lennar,Hartford,4,2,1886,1937,336990,9,14,https://7realty.com/builders/lennar/plans/hartford
-Lennar,Aaron,4,2,1985,2043,267490,9,12,https://7realty.com/builders/lennar/plans/aaron
 Lennar,Whitetail,4,2.5,2034,2084,293990,8,12,https://7realty.com/builders/lennar/plans/whitetail
-Lennar,Langford,3,2–2.5,1416,1671,259990,8,11,https://7realty.com/builders/lennar/plans/langford
 Lennar,Honor II,5,3,2750,2753,396990,8,10,https://7realty.com/builders/lennar/plans/honor-ii
-Lennar,Pauling,4,3,2391,2391,386990,8,8,https://7realty.com/builders/lennar/plans/pauling
-Lennar,Columbia,5,2.5,2338,2389,345500,7,15,https://7realty.com/builders/lennar/plans/columbia
+Lennar,Pauling,4,3,2391,2391,401990,8,8,https://7realty.com/builders/lennar/plans/pauling
 Lennar,Dover,3,2,1453,1555,246820,7,12,https://7realty.com/builders/lennar/plans/dover
 Lennar,Jagger,4,3,2692,2801,391990,7,12,https://7realty.com/builders/lennar/plans/jagger
+Lennar,Langford,3,2–2.5,1416,1671,259990,7,11,https://7realty.com/builders/lennar/plans/langford
 Lennar,Sentosa,4,2,1600,1625,263740,7,11,https://7realty.com/builders/lennar/plans/sentosa
 Lennar,Raleigh,5,2.5,2896,2901,393240,7,9,https://7realty.com/builders/lennar/plans/raleigh
 Lennar,DiMaggio,4,2,1810,1811,264999,7,8,https://7realty.com/builders/lennar/plans/dimaggio
@@ -112,35 +112,35 @@ Lennar,Atlanta,4,2.5,1853,1870,328740,6,13,https://7realty.com/builders/lennar/p
 Lennar,Honor,5,3,2753,2754,368150,6,13,https://7realty.com/builders/lennar/plans/honor
 Lennar,Boston,5,2.5,2177,2218,337490,6,12,https://7realty.com/builders/lennar/plans/boston
 Lennar,Concord,6,3,2580,2585,371740,6,12,https://7realty.com/builders/lennar/plans/concord
+Lennar,Delray,4–5,3,2165,2455,374190,6,10,https://7realty.com/builders/lennar/plans/delray
 Lennar,Mays,3,2,1569,1570,249999,6,10,https://7realty.com/builders/lennar/plans/mays
 Lennar,Armstrong,3,2,1635,1635,302999,6,8,https://7realty.com/builders/lennar/plans/armstrong
 Lennar,Marsala,3,3,2197,2201,337990,6,8,https://7realty.com/builders/lennar/plans/marsala
+Lennar,Eclipse,3–5,2.5–3,1615,2451,329000,5,14,https://7realty.com/builders/lennar/plans/eclipse
 Lennar,Santo,5,3,2601,2645,443990,5,11,https://7realty.com/builders/lennar/plans/santo
-Lennar,Delray,4–5,3,2165,2455,374190,5,10,https://7realty.com/builders/lennar/plans/delray
 Lennar,Key Largo,3–5,3–3.5,2389,2587,436606,5,10,https://7realty.com/builders/lennar/plans/key-largo
 Lennar,Steely,5,4,3195,3290,453490,5,10,https://7realty.com/builders/lennar/plans/steely
 Lennar,Jefferson,6,3,2458,2463,285990,5,9,https://7realty.com/builders/lennar/plans/jefferson
-Lennar,Venice,2–3,2–3.5,1713,2807,308990,5,8,https://7realty.com/builders/lennar/plans/venice
-Lennar,Eclipse,3–5,2.5–3,1615,2451,329000,4,14,https://7realty.com/builders/lennar/plans/eclipse
 Lennar,Nova,6,3,3041,3041,356490,4,10,https://7realty.com/builders/lennar/plans/nova
-Lennar,Capri,4,2.5,2081,2122,406990,4,9,https://7realty.com/builders/lennar/plans/capri
 Lennar,Providence,4,2.5,2542,2595,391900,4,9,https://7realty.com/builders/lennar/plans/providence
 Lennar,Trenton,6,3,3326,3326,420990,4,8,https://7realty.com/builders/lennar/plans/trenton
-Lennar,Dawn,4,3,2172,2174,309990,3,15,https://7realty.com/builders/lennar/plans/dawn
+Lennar,Venice,2–3,2–3.5,1713,2807,371990,4,8,https://7realty.com/builders/lennar/plans/venice
+Lennar,Dawn,4,3,2172,2174,299590,3,15,https://7realty.com/builders/lennar/plans/dawn
 Lennar,Amalfi,3–4,2.5–3,1689,2536,386990,3,10,https://7realty.com/builders/lennar/plans/amalfi
 Lennar,Annapolis,3,2,1421,1449,303490,3,10,https://7realty.com/builders/lennar/plans/annapolis
+Lennar,Capri,4,2.5,2081,2122,406990,3,9,https://7realty.com/builders/lennar/plans/capri
 Lennar,Harrisburg,4,2,1779,1817,304990,3,9,https://7realty.com/builders/lennar/plans/harrisburg
 Lennar,Palm Bay,4,3.5,2836,2836,419090,3,8,https://7realty.com/builders/lennar/plans/palm-bay
 Lennar,Georgia,5,2.5,2326,2344,323499,2,8,https://7realty.com/builders/lennar/plans/georgia
 Pulte,Mystique,2–5,2–4,1808,2149,359990,62,67,https://7realty.com/builders/pulte/plans/mystique
 Pulte,Pinecrest,3–5,2–3.5,2262,2262,338700,23,14,https://7realty.com/builders/pulte/plans/pinecrest
-Pulte,Medina,3–4,2.5–3,2124,2230,344640,22,20,https://7realty.com/builders/pulte/plans/medina
+Pulte,Medina,3–4,2.5–3,2124,2230,344640,21,20,https://7realty.com/builders/pulte/plans/medina
 Pulte,Prestige,2–4,2–3.5,1987,2114,439050,20,45,https://7realty.com/builders/pulte/plans/prestige
 Pulte,Heston,4,2,1775,1860,328270,20,23,https://7realty.com/builders/pulte/plans/heston
 Pulte,Crestmere,3,2,1590,1662,299700,20,19,https://7realty.com/builders/pulte/plans/crestmere
 Pulte,Continental,4–5,2–4.5,2841,2983,474790,18,12,https://7realty.com/builders/pulte/plans/continental
 Pulte,Stellar,2–4,2–5,2240,2523,515070,16,36,https://7realty.com/builders/pulte/plans/stellar
-Pulte,Coral,2–5,2–3,1935,3100,399600,15,22,https://7realty.com/builders/pulte/plans/coral
+Pulte,Coral,2–5,2–3,1935,3100,399600,16,23,https://7realty.com/builders/pulte/plans/coral
 Pulte,Flagstone,2–3,2–2.5,1511,1518,341730,15,17,https://7realty.com/builders/pulte/plans/flagstone
 Pulte,Riverton,4–5,2.5–5,3135,3140,561572,14,9,https://7realty.com/builders/pulte/plans/riverton
 Pulte,Highgate,4,2,1775,1850,324500,13,24,https://7realty.com/builders/pulte/plans/highgate
@@ -150,34 +150,34 @@ Pulte,Palmary,2–4,2–3,1858,1981,377000,11,35,https://7realty.com/builders/pu
 Pulte,Contour,2–3,2–3,1343,1507,339990,11,22,https://7realty.com/builders/pulte/plans/contour
 Pulte,Talon,5,3,2615,2615,389790,10,11,https://7realty.com/builders/pulte/plans/talon
 Pulte,Valen,4–5,2.5–3,2659,2789,399360,10,11,https://7realty.com/builders/pulte/plans/valen
-Pulte,Prosperity,2–4,2–3,1600,1670,437850,9,29,https://7realty.com/builders/pulte/plans/prosperity
 Pulte,Roseland,3–6,3–6.5,4117,4398,759630,9,27,https://7realty.com/builders/pulte/plans/roseland
 Pulte,Yellowstone,5,4.5,3265,3416,477600,9,14,https://7realty.com/builders/pulte/plans/yellowstone
+Pulte,Renown,3–4,3–5.5,2712,2808,566770,8,33,https://7realty.com/builders/pulte/plans/renown
+Pulte,Prosperity,2–4,2–3,1600,1670,437850,8,29,https://7realty.com/builders/pulte/plans/prosperity
 Pulte,Newlyn,4–6,2.5–5.5,3119,3252,618763,8,13,https://7realty.com/builders/pulte/plans/newlyn
 Pulte,Mill Run,4,3,2203,2203,356100,8,8,https://7realty.com/builders/pulte/plans/mill-run
-Pulte,Renown,3–4,3–5.5,2712,2808,566770,7,33,https://7realty.com/builders/pulte/plans/renown
 Pulte,Whitestone,4–5,2–4.5,2782,2894,409990,7,32,https://7realty.com/builders/pulte/plans/whitestone
 Pulte,Mahogany,3–5,2–4.5,2289,2547,469000,7,22,https://7realty.com/builders/pulte/plans/mahogany
 Pulte,Winthrop,4–5,3–4.5,2782,2894,512930,7,19,https://7realty.com/builders/pulte/plans/winthrop
 Pulte,Cedar,3,2,1590,1662,334990,7,16,https://7realty.com/builders/pulte/plans/cedar
 Pulte,Wynfield,4–5,2.5–4,2913,3061,539540,7,9,https://7realty.com/builders/pulte/plans/wynfield
 Pulte,Merlot,3–4,2.5–4.5,2527,2635,532000,6,19,https://7realty.com/builders/pulte/plans/merlot
-Pulte,Layton,3–5,3.5–5,2898,2994,849990,6,15,https://7realty.com/builders/pulte/plans/layton
 Pulte,Haddock,3–4,2.5,1896,1896,394390,6,8,https://7realty.com/builders/pulte/plans/haddock
 Pulte,Sonora,4,2.5,2294,2294,394260,6,8,https://7realty.com/builders/pulte/plans/sonora
 Pulte,Concord,4,3,2294,2419,439980,5,37,https://7realty.com/builders/pulte/plans/concord
 Pulte,Stardom,2–4,2–4.5,2174,2269,507760,5,30,https://7realty.com/builders/pulte/plans/stardom
 Pulte,Ashby,3–5,2–4.5,2204,3204,539715,5,19,https://7realty.com/builders/pulte/plans/ashby
 Pulte,Mainstay,2–4,2–3,1871,2095,399990,5,19,https://7realty.com/builders/pulte/plans/mainstay
+Pulte,Layton,3–5,3.5–5,2898,2994,1045000,5,15,https://7realty.com/builders/pulte/plans/layton
 Pulte,Whitmore,5,4,3162,3267,443690,5,8,https://7realty.com/builders/pulte/plans/whitmore
 Pulte,Yorkshire,5–6,3.5–5.5,3265,3459,532500,4,18,https://7realty.com/builders/pulte/plans/yorkshire
 Pulte,Imperial,5,3.5,2454,2631,430590,4,13,https://7realty.com/builders/pulte/plans/imperial
 Pulte,Easley,3–4,2.5–4.5,2600,2685,624700,4,12,https://7realty.com/builders/pulte/plans/easley
 Pulte,Trailside,5,3,2483,2615,394800,4,8,https://7realty.com/builders/pulte/plans/trailside
 Pulte,Serena,5,3.5–4.5,3423,3567,645430,3,26,https://7realty.com/builders/pulte/plans/serena
+Pulte,Scarlett,5,3.5–4.5,3575,3643,596850,3,17,https://7realty.com/builders/pulte/plans/scarlett
 Pulte,Tilden,4–5,2.5–3,2266,2503,385500,3,13,https://7realty.com/builders/pulte/plans/tilden
 Pulte,Compass,2–4,2–3.5,1403,1550,349301,3,9,https://7realty.com/builders/pulte/plans/compass
-Pulte,Scarlett,5,3.5–4.5,3575,3643,596850,2,17,https://7realty.com/builders/pulte/plans/scarlett
 Pulte,Oakhurst,4–5,2.5–5.5,3692,3820,674000,2,14,https://7realty.com/builders/pulte/plans/oakhurst
 Pulte,Daylen,4,2,1580,1580,347910,2,10,https://7realty.com/builders/pulte/plans/daylen
 Pulte,Ruby,4–5,2.5–4.5,2883,2960,638480,2,9,https://7realty.com/builders/pulte/plans/ruby
@@ -195,20 +195,20 @@ Pulte,Monroe,4–5,2.5–4.5,2959,3079,515990,0,8,https://7realty.com/builders/p
 Pulte,Woodward,4–6,2.5–5,2960,3027,477990,0,8,https://7realty.com/builders/pulte/plans/woodward
 Adams Homes,1820,4,2,1820,1820,299450,71,44,https://7realty.com/builders/adams-homes/plans/1820
 Adams Homes,2265,4,3,2265,2265,343950,39,34,https://7realty.com/builders/adams-homes/plans/2265
-Adams Homes,1755,4,2,1755,1755,285000,38,32,https://7realty.com/builders/adams-homes/plans/1755
+Adams Homes,1755,4,2,1755,1755,285000,39,32,https://7realty.com/builders/adams-homes/plans/1755
 Adams Homes,1970,3,2,1970,1970,286300,33,24,https://7realty.com/builders/adams-homes/plans/1970
-Adams Homes,2117,4,3,2117,2117,321550,31,36,https://7realty.com/builders/adams-homes/plans/2117
+Adams Homes,2117,4,3,2117,2117,321550,32,36,https://7realty.com/builders/adams-homes/plans/2117
 Adams Homes,2200,4,3,2200,2200,309900,27,24,https://7realty.com/builders/adams-homes/plans/2200
 Adams Homes,2169,4,2,2169,2169,322100,26,29,https://7realty.com/builders/adams-homes/plans/2169
-Adams Homes,2628,5,3.5,2628,2628,356261,26,14,https://7realty.com/builders/adams-homes/plans/2628
-Adams Homes,1540,3,2,1540,1540,279900,24,25,https://7realty.com/builders/adams-homes/plans/1540
+Adams Homes,1540,3,2,1540,1540,279900,25,25,https://7realty.com/builders/adams-homes/plans/1540
+Adams Homes,2628,5,3.5,2628,2628,356261,25,14,https://7realty.com/builders/adams-homes/plans/2628
 Adams Homes,2010,3,2,2010,2010,312750,17,24,https://7realty.com/builders/adams-homes/plans/2010
 Adams Homes,1512,3,2,1512,1512,250000,16,30,https://7realty.com/builders/adams-homes/plans/1512
 Adams Homes,2330,4,2,2330,2330,347319,16,19,https://7realty.com/builders/adams-homes/plans/2330
 Adams Homes,1635-B,4,2,1711,1711,284900,16,13,https://7realty.com/builders/adams-homes/plans/1635-b
-Adams Homes,2604,4,3,2604,2604,409150,15,13,https://7realty.com/builders/adams-homes/plans/2604
 Adams Homes,1780,3,2,1780,1780,304000,15,12,https://7realty.com/builders/adams-homes/plans/1780
 Adams Homes,2508,4,3,2508,2508,348850,13,14,https://7realty.com/builders/adams-homes/plans/2508
+Adams Homes,2604,4,3,2604,2604,409150,13,13,https://7realty.com/builders/adams-homes/plans/2604
 Adams Homes,1817,4,2.5,1817,1817,307644,13,9,https://7realty.com/builders/adams-homes/plans/1817
 Adams Homes,1717,3,2,1717,1717,280707,12,8,https://7realty.com/builders/adams-homes/plans/1717
 Adams Homes,2705,5,3.5,2705,2705,350000,11,22,https://7realty.com/builders/adams-homes/plans/2705
@@ -235,8 +235,8 @@ Adams Homes,1635,4,2,1635,1635,255250,3,14,https://7realty.com/builders/adams-ho
 Adams Homes,2030,4,2,2030,2030,299900,3,8,https://7realty.com/builders/adams-homes/plans/2030
 Adams Homes,2405,4,2.5,2405,2405,388150,3,8,https://7realty.com/builders/adams-homes/plans/2405
 Adams Homes,2505,4,2.5,2505,2505,336150,3,8,https://7realty.com/builders/adams-homes/plans/2505
+Adams Homes,1485,3,2,1485,1485,279900,2,8,https://7realty.com/builders/adams-homes/plans/1485
 Adams Homes,2316,4,3,2316,2316,389550,1,10,https://7realty.com/builders/adams-homes/plans/2316
-Adams Homes,1485,3,2,1485,1485,279900,1,8,https://7realty.com/builders/adams-homes/plans/1485
 Adams Homes,2320,4,2,2320,2320,387950,1,8,https://7realty.com/builders/adams-homes/plans/2320
 Adams Homes,2202,4,2.5,2202,2202,,0,8,https://7realty.com/builders/adams-homes/plans/2202
 Taylor Morrison,Anastasia,4,3.5,2582,2652,469999,11,8,https://7realty.com/builders/taylor-morrison/plans/anastasia
@@ -269,12 +269,12 @@ Taylor Morrison,Biloxi,3,2,1898,1971,489999,1,9,https://7realty.com/builders/tay
 Taylor Morrison,Ravenna,5,5.5,4221,4221,622499,0,10,https://7realty.com/builders/taylor-morrison/plans/ravenna
 Taylor Morrison,Carmel,4,2.5,3152,3152,553999,0,9,https://7realty.com/builders/taylor-morrison/plans/carmel
 Taylor Morrison,Sereno,3,2,1843,1843,353499,0,8,https://7realty.com/builders/taylor-morrison/plans/sereno
-KB Home,1989,3–4,2,1989,1989,308812,11,22,https://7realty.com/builders/kb-home/plans/1989
+KB Home,1989,3–4,2,1989,1989,308812,10,22,https://7realty.com/builders/kb-home/plans/1989
 KB Home,2566,4–5,2.5–3,2566,2566,356990,6,30,https://7realty.com/builders/kb-home/plans/2566
 KB Home,2168,3–4,2,2168,2168,443237,5,24,https://7realty.com/builders/kb-home/plans/2168
 KB Home,1707,3–4,2,1707,1707,363630,4,26,https://7realty.com/builders/kb-home/plans/1707
-KB Home,1541,3,2,1541,1541,262580,3,20,https://7realty.com/builders/kb-home/plans/1541
 KB Home,1511,3,2,1511,1511,356712,3,10,https://7realty.com/builders/kb-home/plans/1511
+KB Home,1541,3,2,1541,1541,298726,2,20,https://7realty.com/builders/kb-home/plans/1541
 KB Home,2333,3–4,2–3,2333,2333,403120,2,15,https://7realty.com/builders/kb-home/plans/2333
 KB Home,1286,3,2,1286,1286,274990,2,11,https://7realty.com/builders/kb-home/plans/1286
 KB Home,1637,3–4,2,1637,1637,275094,2,11,https://7realty.com/builders/kb-home/plans/1637
@@ -298,62 +298,62 @@ Meritage Homes,Foxglove,4,2,1840,1840,294000,37,21,https://7realty.com/builders/
 Meritage Homes,Orchid,4,2.5–3,2193,2503,340850,27,15,https://7realty.com/builders/meritage-homes/plans/orchid
 Meritage Homes,Acadia,4,2,1607,1607,278100,25,19,https://7realty.com/builders/meritage-homes/plans/acadia
 Meritage Homes,Hibiscus,4,3,1988,1988,300000,22,15,https://7realty.com/builders/meritage-homes/plans/hibiscus
-Meritage Homes,Yellowstone,4,2.5,2168,2168,319480,21,19,https://7realty.com/builders/meritage-homes/plans/yellowstone
+Meritage Homes,Yellowstone,4,2.5,2168,2168,319480,20,19,https://7realty.com/builders/meritage-homes/plans/yellowstone
 Meritage Homes,Daphne,3,2,1695,1708,290000,19,14,https://7realty.com/builders/meritage-homes/plans/daphne
-Meritage Homes,Everglade,3,2,1483,1483,265000,15,15,https://7realty.com/builders/meritage-homes/plans/everglade
-Meritage Homes,Bluebell,3,2,1491,1491,269000,13,14,https://7realty.com/builders/meritage-homes/plans/bluebell
+Meritage Homes,Everglade,3,2,1483,1483,265000,14,15,https://7realty.com/builders/meritage-homes/plans/everglade
+Meritage Homes,Bluebell,3,2,1491,1491,269000,12,14,https://7realty.com/builders/meritage-homes/plans/bluebell
 Meritage Homes,Dakota,4,2.5,2479,2479,372990,10,11,https://7realty.com/builders/meritage-homes/plans/dakota
 Meritage Homes,Lotus,4,3,2618,2633,390000,10,10,https://7realty.com/builders/meritage-homes/plans/lotus
-Meritage Homes,Davenport,4,3,1842,1842,330990,9,10,https://7realty.com/builders/meritage-homes/plans/davenport
-Meritage Homes,Denali,3,2,1269,1269,270000,9,10,https://7realty.com/builders/meritage-homes/plans/denali
+Meritage Homes,Davenport,4,3,1842,1842,329990,9,10,https://7realty.com/builders/meritage-homes/plans/davenport
 Meritage Homes,Primrose,4,3,2631,2631,350000,8,11,https://7realty.com/builders/meritage-homes/plans/primrose
+Meritage Homes,Denali,3,2,1269,1269,270000,8,10,https://7realty.com/builders/meritage-homes/plans/denali
 Meritage Homes,Lantana,4–5,3,2133,2133,376850,8,8,https://7realty.com/builders/meritage-homes/plans/lantana
 Meritage Homes,Daisy,5,3.5,2828,2828,409990,5,8,https://7realty.com/builders/meritage-homes/plans/daisy
 Meritage Homes,Chatham,5,3,2674,2674,391990,4,11,https://7realty.com/builders/meritage-homes/plans/chatham
 Meritage Homes,Johnson,5,3–4,2950,3008,394990,3,10,https://7realty.com/builders/meritage-homes/plans/johnson
 Meritage Homes,Taylorsville,5,3.5–4.5,3252,3252,404990,3,9,https://7realty.com/builders/meritage-homes/plans/taylorsville
-Maronda Homes,Drexel,3–4,2,1971,1988,299900,46,47,https://7realty.com/builders/maronda-homes/plans/drexel
+Maronda Homes,Drexel,3–4,2,1971,1988,299900,45,47,https://7realty.com/builders/maronda-homes/plans/drexel
 Maronda Homes,Miramar,3–4,2–3,2151,2154,339900,28,40,https://7realty.com/builders/maronda-homes/plans/miramar
-Maronda Homes,Sheffield,4,3,2198,2198,321900,27,37,https://7realty.com/builders/maronda-homes/plans/sheffield
+Maronda Homes,Sheffield,4,3,2198,2198,321900,27,38,https://7realty.com/builders/maronda-homes/plans/sheffield
 Maronda Homes,Maple,4,2,1876,1876,289900,22,30,https://7realty.com/builders/maronda-homes/plans/maple
 Maronda Homes,Sierra,4,3,2427,2436,399900,21,24,https://7realty.com/builders/maronda-homes/plans/sierra
-Maronda Homes,Iris,4–5,2,2052,2052,274900,16,15,https://7realty.com/builders/maronda-homes/plans/iris
+Maronda Homes,Iris,4–5,2,2052,2052,274900,16,16,https://7realty.com/builders/maronda-homes/plans/iris
 Maronda Homes,Violet,3,2,1443,1443,249900,15,18,https://7realty.com/builders/maronda-homes/plans/violet
-Maronda Homes,Huntington,4–5,3,2286,2286,334900,14,27,https://7realty.com/builders/maronda-homes/plans/huntington
+Maronda Homes,Huntington,4–5,3,2286,2286,334900,14,28,https://7realty.com/builders/maronda-homes/plans/huntington
 Maronda Homes,Venice,4,3,2675,3130,399900,14,26,https://7realty.com/builders/maronda-homes/plans/venice
 Maronda Homes,Carlisle,4–6,2.5–4.5,1876,3059,389900,12,23,https://7realty.com/builders/maronda-homes/plans/carlisle
 Maronda Homes,Ashton,3,2,1760,1760,309900,12,21,https://7realty.com/builders/maronda-homes/plans/ashton
-Maronda Homes,Harmony,4,3,2471,2471,399900,11,21,https://7realty.com/builders/maronda-homes/plans/harmony
-Maronda Homes,Livorno,4–5,3,3130,3282,449900,10,20,https://7realty.com/builders/maronda-homes/plans/livorno
+Maronda Homes,Harmony,4,3,2471,2471,399900,11,22,https://7realty.com/builders/maronda-homes/plans/harmony
+Maronda Homes,Livorno,4–5,3,3130,3282,449900,9,20,https://7realty.com/builders/maronda-homes/plans/livorno
 Maronda Homes,Mesquite,4,2,1867,1867,289900,9,14,https://7realty.com/builders/maronda-homes/plans/mesquite
-Maronda Homes,Melody,3,2,2061,2068,369900,8,14,https://7realty.com/builders/maronda-homes/plans/melody
+Maronda Homes,Melody,3,2,2061,2068,369900,8,15,https://7realty.com/builders/maronda-homes/plans/melody
 Maronda Homes,Oak,3,2,1443,1443,249990,8,12,https://7realty.com/builders/maronda-homes/plans/oak
 Maronda Homes,Marigold,4,2,1876,1876,269900,7,14,https://7realty.com/builders/maronda-homes/plans/marigold
 Maronda Homes,Wilmington,3–4,2,2044,2044,319900,6,16,https://7realty.com/builders/maronda-homes/plans/wilmington
-Maronda Homes,Lexington,4–5,2.5,2072,2072,324900,6,12,https://7realty.com/builders/maronda-homes/plans/lexington
+Maronda Homes,Lexington,4–5,2.5,2072,2072,324900,6,13,https://7realty.com/builders/maronda-homes/plans/lexington
 Maronda Homes,Orchid,4,2,1867,1867,294900,6,8,https://7realty.com/builders/maronda-homes/plans/orchid
 Maronda Homes,Sienna,4,3–4,3029,3579,539900,4,15,https://7realty.com/builders/maronda-homes/plans/sienna
 Maronda Homes,Willow,4–5,2,2052,2052,349900,4,12,https://7realty.com/builders/maronda-homes/plans/willow
 Maronda Homes,Memphis,3,2,1602,1602,299900,3,10,https://7realty.com/builders/maronda-homes/plans/memphis
 Maronda Homes,Naples,4–5,3–4,2434,2434,569900,1,11,https://7realty.com/builders/maronda-homes/plans/naples
 Century Communities,Century Complete Cabot,4,2,1684,1684,229888,29,13,https://7realty.com/builders/century-communities/plans/century-complete-cabot
+Century Communities,Century Complete Quail Ridge,3–4,2,1666,1673,238888,27,24,https://7realty.com/builders/century-communities/plans/century-complete-quail-ridge
 Century Communities,Birch,4–5,3–4,2987,3200,429990,27,9,https://7realty.com/builders/century-communities/plans/birch
-Century Communities,Century Complete Quail Ridge,3–4,2,1666,1673,239888,26,24,https://7realty.com/builders/century-communities/plans/century-complete-quail-ridge
 Century Communities,Century Complete Biscayne,4,2,1808,1808,288888,23,11,https://7realty.com/builders/century-communities/plans/century-complete-biscayne
 Century Communities,Century Complete Roanoke,4,2,1773,1773,240888,23,8,https://7realty.com/builders/century-communities/plans/century-complete-roanoke
 Century Communities,Century Complete Prescott,3,2,1477,1477,239888,19,23,https://7realty.com/builders/century-communities/plans/century-complete-prescott
 Century Communities,Sapling,5,4,3403,3403,469990,18,8,https://7realty.com/builders/century-communities/plans/sapling
 Century Communities,Century Complete Beaumont,3,2,1416,1416,219888,15,9,https://7realty.com/builders/century-communities/plans/century-complete-beaumont
-Century Communities,Century Complete Braselton,3–4,2,1811,1811,255888,12,13,https://7realty.com/builders/century-communities/plans/century-complete-braselton
+Century Communities,Century Complete Braselton,3–4,2,1811,1811,268888,11,13,https://7realty.com/builders/century-communities/plans/century-complete-braselton
 Century Communities,Century Complete Gardner,5,3,2180,2180,259888,10,10,https://7realty.com/builders/century-communities/plans/century-complete-gardner
 Century Communities,Century Complete Alton,3,2,1263,1263,227888,8,14,https://7realty.com/builders/century-communities/plans/century-complete-alton
 Highland Homes,Serendipity,3,2,2005,2005,306900,17,19,https://7realty.com/builders/highland-homes/plans/serendipity
-Highland Homes,Parsyn,3,2,1545,1545,261900,16,15,https://7realty.com/builders/highland-homes/plans/parsyn
-Highland Homes,Raychel,4,2,1819,1819,296800,14,18,https://7realty.com/builders/highland-homes/plans/raychel
+Highland Homes,Parsyn,3,2,1545,1545,261900,17,15,https://7realty.com/builders/highland-homes/plans/parsyn
+Highland Homes,Raychel,4,2,1819,1819,296800,13,18,https://7realty.com/builders/highland-homes/plans/raychel
 Highland Homes,Parker,4,2,1715,1715,279900,12,18,https://7realty.com/builders/highland-homes/plans/parker
+Highland Homes,Summerlyn II,4,2.5,2356,2356,404900,7,12,https://7realty.com/builders/highland-homes/plans/summerlyn-ii
 Highland Homes,Westin II,4,3,2314,2314,364900,7,12,https://7realty.com/builders/highland-homes/plans/westin-ii
 Highland Homes,Shelby II,3,2.5,2029,2029,314900,6,16,https://7realty.com/builders/highland-homes/plans/shelby-ii
-Highland Homes,Summerlyn II,4,2.5,2356,2356,404900,6,12,https://7realty.com/builders/highland-homes/plans/summerlyn-ii
 Highland Homes,Aubrey II,3,2.5,2137,2137,371900,6,8,https://7realty.com/builders/highland-homes/plans/aubrey-ii
 Highland Homes,Wesley II,4,3.5,2587,2587,358900,4,12,https://7realty.com/builders/highland-homes/plans/wesley-ii
 Highland Homes,Begonia,3,2,1486,1486,263900,4,8,https://7realty.com/builders/highland-homes/plans/begonia
@@ -368,10 +368,10 @@ Neal Communities,Heritage 2,4,2,2428,2429,506990,7,8,https://7realty.com/builder
 Neal Communities,Sea Mist,3,2,2427,2427,617462,6,8,https://7realty.com/builders/neal-communities/plans/sea-mist
 Neal Communities,Brilliance,3,2,2079,2079,466393,5,8,https://7realty.com/builders/neal-communities/plans/brilliance
 Neal Communities,Captiva,3,3,2698,2698,811295,4,8,https://7realty.com/builders/neal-communities/plans/captiva
-Starlight Homes,Hawking,3,2,1761,1769,318240,15,9,https://7realty.com/builders/starlight-homes/plans/hawking
+Starlight Homes,Hawking,3,2,1761,1769,318240,14,9,https://7realty.com/builders/starlight-homes/plans/hawking
 Starlight Homes,Beacon,4,2.5,2095,2095,349900,11,9,https://7realty.com/builders/starlight-homes/plans/beacon
-Starlight Homes,Glimmer,3,2,1536,1536,314990,10,9,https://7realty.com/builders/starlight-homes/plans/glimmer
-Starlight Homes,Equinox,4,2,1877,1914,342490,4,8,https://7realty.com/builders/starlight-homes/plans/equinox
+Starlight Homes,Glimmer,3,2,1536,1536,314990,9,9,https://7realty.com/builders/starlight-homes/plans/glimmer
+Starlight Homes,Equinox,4,2,1877,1914,342490,3,8,https://7realty.com/builders/starlight-homes/plans/equinox
 Stanley Martin Homes,Juniper,4,2,1839,1839,282985,13,14,https://7realty.com/builders/stanley-martin-homes/plans/juniper
 Stanley Martin Homes,Webber,4,2–3,2210,2210,309490,12,14,https://7realty.com/builders/stanley-martin-homes/plans/webber
 Stanley Martin Homes,Linden,5,3–3.5,2434,2437,339990,10,13,https://7realty.com/builders/stanley-martin-homes/plans/linden
@@ -380,7 +380,7 @@ Stanley Martin Homes,Chester,5,3–4.5,2856,2856,384990,9,11,https://7realty.com
 Stanley Martin Homes,Seaton II,4,2–3,2004,2004,329190,7,12,https://7realty.com/builders/stanley-martin-homes/plans/seaton-ii
 DSLD Homes,Comstock III G,4,2,2314,2314,421814,5,10,https://7realty.com/builders/dsld-homes/plans/comstock-iii-g
 DSLD Homes,Roses V G,3,2,1925,1925,377845,5,10,https://7realty.com/builders/dsld-homes/plans/roses-v-g
-DSLD Homes,Rodessa IV G,4,2,1986,1986,359990,4,8,https://7realty.com/builders/dsld-homes/plans/rodessa-iv-g
+DSLD Homes,Rodessa IV G,4,2,1986,1986,359990,3,8,https://7realty.com/builders/dsld-homes/plans/rodessa-iv-g
 DSLD Homes,Comstock III H,4,2,2314,2314,379990,0,9,https://7realty.com/builders/dsld-homes/plans/comstock-iii-h
 Ryan Homes,Sandalwood,4,3,2551,2551,359990,5,8,https://7realty.com/builders/ryan-homes/plans/sandalwood
 Ryan Homes,Palm,4,2,1722,1722,269990,3,10,https://7realty.com/builders/ryan-homes/plans/palm
@@ -398,11 +398,11 @@ Casa Fresca Homes,Turquesa,4,2.5,2039,2039,325120,13,10,https://7realty.com/buil
 Casa Fresca Homes,Valencia,5,3,3011,3011,366033,8,8,https://7realty.com/builders/casa-fresca-homes/plans/valencia
 Casa Fresca Homes,Magenta,3,2,1615,1615,296520,3,9,https://7realty.com/builders/casa-fresca-homes/plans/magenta
 Holiday Builders,Foxtail,3,2,1552,1552,269990,40,17,https://7realty.com/builders/holiday-builders/plans/foxtail
-Holiday Builders,Majestic,4,2,2134,2134,292990,36,16,https://7realty.com/builders/holiday-builders/plans/majestic
-Holiday Builders,Sylvester,4,2,1806,1806,278990,32,15,https://7realty.com/builders/holiday-builders/plans/sylvester
-Holiday Builders,Alexander,3,2,1552,1552,264990,25,16,https://7realty.com/builders/holiday-builders/plans/alexander
-Holiday Builders,Royal,4,2,1806,1806,258990,21,16,https://7realty.com/builders/holiday-builders/plans/royal
-Holiday Builders,Siesta,3,2,1864,1864,284990,21,15,https://7realty.com/builders/holiday-builders/plans/siesta
+Holiday Builders,Majestic,4,2,2134,2134,279990,36,16,https://7realty.com/builders/holiday-builders/plans/majestic
+Holiday Builders,Sylvester,4,2,1806,1806,269990,32,15,https://7realty.com/builders/holiday-builders/plans/sylvester
+Holiday Builders,Alexander,3,2,1552,1552,255990,25,16,https://7realty.com/builders/holiday-builders/plans/alexander
+Holiday Builders,Royal,4,2,1806,1806,249990,21,16,https://7realty.com/builders/holiday-builders/plans/royal
+Holiday Builders,Siesta,3,2,1864,1864,279990,21,15,https://7realty.com/builders/holiday-builders/plans/siesta
 Holiday Builders,Sanibel,4,3,2381,2381,394100,20,16,https://7realty.com/builders/holiday-builders/plans/sanibel
 Holiday Builders,Delray,3,2,2044,2044,319990,20,15,https://7realty.com/builders/holiday-builders/plans/delray
 Holiday Builders,Indigo,3,2,1309,1309,259000,20,15,https://7realty.com/builders/holiday-builders/plans/indigo
@@ -434,25 +434,26 @@ Homes by WestBay,Key Largo II,4–5,4,3559,3569,713990,0,11,https://7realty.com/
 Homes by WestBay,Bayport II,4,4.5,3460,3460,665990,0,9,https://7realty.com/builders/homes-by-westbay/plans/bayport-ii
 Homes by WestBay,Granada I,7,5–6,4828,4846,742990,0,9,https://7realty.com/builders/homes-by-westbay/plans/granada-i
 Homes by WestBay,Longboat I,3–4,3–4,2529,2529,572990,0,9,https://7realty.com/builders/homes-by-westbay/plans/longboat-i
-Smith Douglas Homes,Coleman,4,2.5,2053,2053,258030,19,19,https://7realty.com/builders/smith-douglas-homes/plans/coleman
+Smith Douglas Homes,Coleman,4,2.5,2053,2053,258030,18,19,https://7realty.com/builders/smith-douglas-homes/plans/coleman
 Smith Douglas Homes,Ellison II,3,2.5,1912,1912,282990,18,11,https://7realty.com/builders/smith-douglas-homes/plans/ellison-ii
-Smith Douglas Homes,Maddux II,3,2.5,1710,1725,261990,15,11,https://7realty.com/builders/smith-douglas-homes/plans/maddux-ii
+Smith Douglas Homes,Maddux II,3,2.5,1710,1725,261990,14,11,https://7realty.com/builders/smith-douglas-homes/plans/maddux-ii
 Smith Douglas Homes,McGinnis,4,2.5,2372,2372,297215,13,19,https://7realty.com/builders/smith-douglas-homes/plans/mcginnis
 Smith Douglas Homes,Norwood II,3,2.5,1807,1807,281990,11,11,https://7realty.com/builders/smith-douglas-homes/plans/norwood-ii
 Smith Douglas Homes,Harrington,4,2.5,2565,2565,311990,9,14,https://7realty.com/builders/smith-douglas-homes/plans/harrington
-Smith Douglas Homes,Benson II,3,2.5,1813,1813,267990,8,8,https://7realty.com/builders/smith-douglas-homes/plans/benson-ii
+Smith Douglas Homes,Benson II,3,2.5,1813,1813,267990,7,8,https://7realty.com/builders/smith-douglas-homes/plans/benson-ii
 Smith Douglas Homes,Caldwell,3,2.5,2231,2231,289990,6,18,https://7realty.com/builders/smith-douglas-homes/plans/caldwell
 Smith Douglas Homes,James,3–5,2.5–4,3005,3005,404990,5,8,https://7realty.com/builders/smith-douglas-homes/plans/james
 Smith Douglas Homes,Crawford,3,2,1826,1826,281455,4,9,https://7realty.com/builders/smith-douglas-homes/plans/crawford
-Smith Douglas Homes,Bradley,3,2,1679,1679,283925,2,12,https://7realty.com/builders/smith-douglas-homes/plans/bradley
 Smith Douglas Homes,Braselton II,3,2.5,1933,1933,279990,2,10,https://7realty.com/builders/smith-douglas-homes/plans/braselton-ii
 Smith Douglas Homes,Buford II,3,2.5,1909,1909,248280,2,10,https://7realty.com/builders/smith-douglas-homes/plans/buford-ii
+Smith Douglas Homes,Bradley,3,2,1679,1679,283925,1,12,https://7realty.com/builders/smith-douglas-homes/plans/bradley
 Smith Douglas Homes,Pearson,3,2,1701,1701,299990,1,8,https://7realty.com/builders/smith-douglas-homes/plans/pearson
-Southern Homes,Newport,3,2,1447,1586,239374,5,9,https://7realty.com/builders/southern-homes/plans/newport
-Southern Homes,Charlotte,3,2,1266,1266,233278,5,8,https://7realty.com/builders/southern-homes/plans/charlotte
-Southern Homes,Westminster,3,2,1727,1787,311900,4,9,https://7realty.com/builders/southern-homes/plans/westminster
-Southern Homes,Dalton,3,2,1586,1586,286762,3,9,https://7realty.com/builders/southern-homes/plans/dalton
+Southern Homes,Newport,3,2,1447,1586,239374,5,10,https://7realty.com/builders/southern-homes/plans/newport
+Southern Homes,Charlotte,3,2,1266,1266,233278,5,9,https://7realty.com/builders/southern-homes/plans/charlotte
+Southern Homes,Westminster,3,2,1727,1787,311900,4,10,https://7realty.com/builders/southern-homes/plans/westminster
+Southern Homes,Dalton,3,2,1586,1586,286762,3,10,https://7realty.com/builders/southern-homes/plans/dalton
 Southern Homes,Cambridge,4,2,1945,1946,334924,2,10,https://7realty.com/builders/southern-homes/plans/cambridge
+Southern Homes,Belmont,4,2,1807,1816,341066,1,8,https://7realty.com/builders/southern-homes/plans/belmont
 Richmond American Homes,Slate,4,3,2070,2080,319999,13,9,https://7realty.com/builders/richmond-american-homes/plans/slate
 Richmond American Homes,Lynwood,4,2.5–3,2110,2130,299999,13,8,https://7realty.com/builders/richmond-american-homes/plans/lynwood
 Richmond American Homes,Ammolite,4–5,3–3.5,3030,3037,359999,12,10,https://7realty.com/builders/richmond-american-homes/plans/ammolite

@@ -2,8 +2,8 @@
 
 > Open CSV and JSON dataset of active new-construction home asking prices, $0-HOA / $0-CDD inventory, builder comparisons, military base 35-mile supply, and HUD FY 2026 Fair Market Rent benchmarks across Florida and Georgia, published under CC BY 4.0 by 7Realty LLC (https://7realty.com).
 
-Snapshot date: 2026-12-27 (2026-12-27T16:43:01.500Z)
-Active homes tracked: 16,364 homes across 3,300 communities and 128 builders (Florida: 12,009 homes, middle asking price $399,900, $203/sq ft; Georgia: 4,355 homes, middle asking price $402,990, $183/sq ft).
+Snapshot date: 2026-12-28 (2026-12-28T20:43:51.746Z)
+Active homes tracked: 16,363 homes across 3,307 communities and 131 builders (Florida: 11,976 homes, middle asking price $399,900, $203/sq ft; Georgia: 4,387 homes, middle asking price $403,700, $183/sq ft).
 
 ## Canonical Live Reports (Updated Daily on 7realty.com)
 - [Florida & Georgia New Construction Home Prices](https://7realty.com/new-construction-prices)
@@ -22,6 +22,6 @@ Active homes tracked: 16,364 homes across 3,300 communities and 128 builders (Fl
 - [$0-HOA & FL $0-CDD Markets CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/no-hoa-markets.csv)
 - [12 Military Bases (<=35 mi) & 2026 E-5 BAH CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/military-bases.csv)
 - [HUD FY 2026 3BR Fair Market Rent vs. New Builds CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/rent-vs-buy.csv)
-- [457 Builder Floor Plans CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/floor-plans.csv)
+- [458 Builder Floor Plans CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/floor-plans.csv)
 - [Tampa Bay CDD Fees a Year CSV](https://raw.githubusercontent.com/7realty/florida-georgia-new-construction-data/main/data/latest/cdd-fees.csv)
 - [The Same Files, Month by Month](https://github.com/7realty/florida-georgia-new-construction-data/tree/main/data/snapshots)
